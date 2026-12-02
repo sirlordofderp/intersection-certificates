@@ -23,7 +23,8 @@
     "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82",
     "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
-    "AffineElimination": "5d189c12ddce40c270b9bb9a7f60ba34c2527a95815632505d4f8065043c312d"
+    "AffineElimination": "5d189c12ddce40c270b9bb9a7f60ba34c2527a95815632505d4f8065043c312d",
+    "QuadraticWitness": "833d3db79579b6018621aa7b3c4763b8a1d251705749467730fa9d5b863c8d2e"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -898,6 +899,40 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "QuadraticWitness.isotropic_rank_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.section_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.low_weight_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.observed_identity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.cube_polar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.cube_second_difference": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.cube_polar_ne": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -915,6 +950,7 @@
     "check_probe_degree.py": "matched",
     "check_weighted_evaluation.py": "matched",
     "check_face_probe.py": "matched",
-    "check_affine_elimination.py": "matched"
+    "check_affine_elimination.py": "matched",
+    "check_quadratic_witness.py": "matched"
   }
 }

@@ -1,0 +1,120 @@
+{
+  "maps": {
+    "exhaustive": {
+      "SAT": 700,
+      "UNSAT": 324
+    },
+    "seeded": {
+      "SAT": 302,
+      "UNSAT": 112
+    }
+  },
+  "products": [
+    {
+      "blocks": 1,
+      "free_bits": 0,
+      "affine_patch_rank": 1,
+      "necessary_uniform_affine_patches": 4,
+      "recovered_fiber_dimension": 0,
+      "recovery_rounds": 0,
+      "all_decoded_targets": 8
+    },
+    {
+      "blocks": 3,
+      "free_bits": 4,
+      "affine_patch_rank": 3,
+      "necessary_uniform_affine_patches": 64,
+      "recovered_fiber_dimension": 4,
+      "recovery_rounds": 1,
+      "all_decoded_targets": 512
+    },
+    {
+      "blocks": 5,
+      "free_bits": 0,
+      "affine_patch_rank": 5,
+      "necessary_uniform_affine_patches": 1024,
+      "recovered_fiber_dimension": 0,
+      "recovery_rounds": 1,
+      "all_decoded_targets": 32768
+    }
+  ],
+  "high_rank": [
+    {
+      "inputs": 2,
+      "outputs": 1,
+      "minimum_polar_rank": 2,
+      "simultaneously_recovered_targets": 2
+    },
+    {
+      "inputs": 12,
+      "outputs": 2,
+      "minimum_polar_rank": 6,
+      "simultaneously_recovered_targets": 4
+    },
+    {
+      "inputs": 42,
+      "outputs": 3,
+      "minimum_polar_rank": 14,
+      "simultaneously_recovered_targets": 8
+    },
+    {
+      "inputs": 104,
+      "outputs": 4,
+      "minimum_polar_rank": 26,
+      "simultaneously_recovered_targets": 16
+    }
+  ],
+  "triangular": [
+    {
+      "inputs": 7,
+      "inverse_degree_at_least": 4,
+      "restrictions": 1
+    },
+    {
+      "inputs": 15,
+      "inverse_degree_at_least": 8,
+      "restrictions": 1
+    },
+    {
+      "inputs": 31,
+      "inverse_degree_at_least": 16,
+      "restrictions": 1
+    }
+  ],
+  "signed": {
+    "seeded": {
+      "SAT": 48,
+      "UNSAT": 12
+    },
+    "old_probe": [
+      "SAT",
+      21
+    ]
+  },
+  "crossing": {
+    "target": 42,
+    "actual_witness": 1370,
+    "models": 57,
+    "status": "OUTSIDE",
+    "section_rank": 3,
+    "stalled_character": 2,
+    "stalled_polar_rank": 4
+  },
+  "projected_inner_products": [
+    {
+      "r": 1,
+      "forbidden_boundary_points": 3,
+      "necessary_affine_flats": 2
+    },
+    {
+      "r": 2,
+      "forbidden_boundary_points": 10,
+      "necessary_affine_flats": 3
+    },
+    {
+      "r": 3,
+      "forbidden_boundary_points": 36,
+      "necessary_affine_flats": 5
+    }
+  ]
+}

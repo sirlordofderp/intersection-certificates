@@ -1,0 +1,222 @@
+"""Coordinated witnesses for explicit vector quadratic maps over GF(2)."""
+from itertools import combinations
+
+from affine_elimination import flat
+from affine_shortfall import satisfies
+from parity_sat import indices, insert, parity, reduce_row
+
+
+def compose(mask, columns):
+    value = 0
+    for i in indices(mask):
+        value ^= columns[i]
+    return value
+
+
+def small_masks(n, degree):
+    for k in range(min(n, degree)+1):
+        for subset in combinations(range(n), k):
+            yield sum(1 << i for i in subset)
+
+
+class QuadraticMap:
+    """Coefficients are output bit masks in squarefree algebraic normal form."""
+    def __init__(self, n, m, constant, linear, pairs):
+        self.n, self.m, self.constant = n, m, constant
+        self.linear = tuple(linear)
+        self.pairs = {(i, j): a for (i, j), a in pairs.items() if a}
+        if (n < 0 or m < 0 or len(self.linear) != n
+                or any(a < 0 or a.bit_length() > m for a in (constant, *self.linear, *pairs.values()))
+                or any(not 0 <= i < j < n for i, j in pairs)):
+            raise ValueError("invalid quadratic coefficients")
+
+    def value(self, x):
+        y = self.constant ^ compose(x, self.linear)
+        for (i, j), a in self.pairs.items():
+            if x >> i & 1 and x >> j & 1:
+                y ^= a
+        return y
+
+    @classmethod
+    def interpolate(cls, n, m, value):
+        """The supplied function must have coordinate degree at most two."""
+        base = value(0)
+        linear = [value(1 << i) ^ base for i in range(n)]
+        pairs = {(i, j): value((1 << i) | (1 << j)) ^ base ^ linear[i] ^ linear[j]
+                 for i, j in combinations(range(n), 2)}
+        return cls(n, m, base, linear, pairs)
+
+    def polar_rows(self, h):
+        columns = [0]*self.n
+        for (i, j), a in self.pairs.items():
+            if h >> i & 1:
+                columns[j] ^= a
+            if h >> j & 1:
+                columns[i] ^= a
+        rows = [0]*self.m
+        for i, column in enumerate(columns):
+            for j in indices(column):
+                rows[j] |= 1 << i
+        return rows
+
+
+def kernel(n, masks):
+    rows = flat((v, 0) for v in masks)
+    pivots = {v.bit_length()-1 for v, _ in rows}
+    return [(1 << j) | sum(1 << (v.bit_length()-1) for v, _ in rows if v >> j & 1)
+            for j in range(n) if j not in pivots]
+
+
+def section(F):
+    """Pairs (independent output increment, physical input direction) at origin."""
+    restrictions, pivots, patch = [], {}, []
+    while len(patch) < F.m:
+        basis = kernel(F.n, restrictions)
+        for mask in small_masks(len(basis), 2):
+            h = compose(mask, basis)
+            a = F.value(h) ^ F.constant
+            if reduce_row(a, 0, pivots)[0]:
+                insert(a, h, pivots)
+                patch.append((a, h))
+                restrictions.extend(F.polar_rows(h))
+                break
+        else:
+            break
+    return patch
+
+
+def blocked_polar(F, patch):
+    """A scalar output combination constant on the failed extension space."""
+    character = kernel(F.m, [a for a, _ in patch])[0]
+    rows = [0]*F.n
+    for (i, j), a in F.pairs.items():
+        if parity(a & character):
+            rows[i] ^= 1 << j
+            rows[j] ^= 1 << i
+    return character, len(flat((v, 0) for v in rows))
+
+
+def feature(y, m):
+    bits = [*indices(y)]
+    value = 1 | (y << 1)
+    for i, j in combinations(bits, 2):
+        value |= 1 << (1+m+j*(j-1)//2+i)
+    return value
+
+
+def quadratic_decoder(F):
+    """Return a certified right inverse for *all* targets, or None.
+
+    Gaussian reduction extends the input label linearly to output features.
+    The degree-four check certifies the resulting polynomial on its whole cube.
+    """
+    pivots = {}
+    for x in small_masks(F.n, 4):
+        insert(feature(F.value(x), F.m), x, pivots)
+    decoder = QuadraticMap.interpolate(F.m, F.n,
+        lambda y: reduce_row(feature(y, F.m), 0, pivots)[1])
+    if all(F.value(decoder.value(y)) == y for y in small_masks(F.m, 4)):
+        return decoder
+    return None
+
+
+def _sample_graph(F, target, mixed, stop_on_witness):
+    outputs, ambiguity = {}, {}
+    width = 1+F.m+F.m*(F.m-1)//2
+    for x in small_masks(F.n, 4):
+        y = F.value(x)
+        if stop_on_witness and y == target:
+            return x, None
+        encoding = feature(y, F.m)
+        if mixed:
+            for i in indices(x):
+                encoding |= (y ^ target) << (width+i*F.m)
+        rem, label = insert(encoding, x, outputs)
+        if not rem:
+            insert(label, 0, ambiguity)
+    rem, point = reduce_row(feature(target, F.m), 0, outputs)
+    return None, None if rem else (point, [v for v, _ in ambiguity.values()])
+
+
+def affine_fiber_bound(F, target, *, mixed=True):
+    """Keep quadratic output features and target-vanishing input/output products."""
+    return _sample_graph(F, target, mixed, False)[1]
+
+
+def solve(F, target):
+    if target < 0 or target.bit_length() > F.m:
+        raise ValueError("invalid output target")
+    original, base, columns = F, 0, [1 << j for j in range(F.n)]
+    stats = dict(restrictions=0, last_section_rank=0, sampled_witness=False)
+    while True:
+        pivots = {}
+        patch = section(F)
+        for a, h in patch:
+            insert(a, h, pivots)
+        stats["last_section_rank"] = len(pivots)
+        rem, point = reduce_row(target ^ F.constant, 0, pivots)
+        if rem:
+            point, allowed = _sample_graph(F, target, True, True)
+            stats["sampled_witness"] = point is not None
+        if not rem or point is not None:
+            witness = base ^ compose(point, columns)
+            if original.value(witness) != target:
+                raise ArithmeticError("invalid quadratic witness")
+            return "SAT", witness, stats
+        if allowed is None:
+            return "UNSAT", None, stats
+        offset, directions = allowed
+        if len(directions) == F.n:
+            decoder = quadratic_decoder(F)
+            if decoder is not None:
+                witness = base ^ compose(decoder.value(target), columns)
+                if original.value(witness) != target:
+                    raise ArithmeticError("decoder lift failed")
+                return "SAT", witness, stats
+            character, rank = blocked_polar(F, patch)
+            stats.update(stalled_character=character, stalled_polar_rank=rank)
+            return "OUTSIDE", None, stats
+        base ^= compose(offset, columns)
+        columns = [compose(v, columns) for v in directions]
+        F = QuadraticMap.interpolate(len(columns), original.m,
+                                     lambda x: original.value(base ^ compose(x, columns)))
+        stats["restrictions"] += 1
+
+
+def compile_clauses(n, clauses):
+    """Quadratize the product of false literal bits; new gate outputs must be zero."""
+    dimension, gates = n, []
+    if n < 0:
+        raise ValueError("negative dimension")
+    for clause in clauses:
+        literals = tuple(clause)
+        if any(v < 0 or v.bit_length() > n or b not in (0, 1) for v, b in literals):
+            raise ValueError("invalid literal")
+        if not literals:
+            gates.append(((0, 1), (0, 1), 0))
+            continue
+        acc = literals[0]
+        for lit in literals[1:-1]:
+            out = 1 << dimension
+            dimension += 1
+            gates.append((acc, lit, out))
+            acc = (out, 0)
+        gates.append((acc, literals[-1] if len(literals) > 1 else (0, 1), 0))
+
+    def value(x):
+        y = 0
+        for i, ((a, b), (c, d), out) in enumerate(gates):
+            bit = ((parity(a & x) ^ b) & (parity(c & x) ^ d)) ^ int(bool(out & x))
+            y |= bit << i
+        return y
+    return QuadraticMap.interpolate(dimension, len(gates), value)
+
+
+def solve_clauses(n, clauses):
+    clauses = [tuple(c) for c in clauses]
+    status, x, stats = solve(compile_clauses(n, clauses), 0)
+    if x is not None:
+        x &= (1 << n)-1
+        if not satisfies(clauses, x):
+            raise ArithmeticError("lift failed original affine clauses")
+    return status, x, stats

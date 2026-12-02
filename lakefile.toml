@@ -5,6 +5,7 @@ defaultTargets = [
   "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit", "Rigidity",
   "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation", "FaceProbe",
   "AffineElimination",
+  "QuadraticWitness",
 ]
 
 [[require]]
@@ -101,4 +102,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "AffineElimination"
+srcDir = "research"
+
+[[lean_lib]]
+name = "QuadraticWitness"
 srcDir = "research"

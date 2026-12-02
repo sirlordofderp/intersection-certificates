@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+Can one polynomial-size formula produce witnesses for exponentially many prescribed outputs? For a class of binary quadratic maps we construct and certify one such formula, even on families where serving all targets with affine pieces requires exponentially many pieces. A separate deterministic solver recognizes affine clauses admitting a nested elimination order hidden by a change of parity coordinates. The general SAT reduction is implemented; completeness for every reduced input remains open. [Quadratic witness theorems and reproducible obstruction](research/QUADRATIC-WITNESSES.md) · [Hidden affine elimination](research/AFFINE-ELIMINATION.md)
+
 For a fixed directed matrix and an input-prescribed parity test, a deterministic solver now recovers an odd model when a supplied polynomial bound controls the distinct edge directions of one minimum-cost face. The permitted face can have exponentially many models. A strongly connected construction shows where this bound fails and why a bounded number of coordinate choices can leave an exponential obstruction. [The theorem, counterexamples and reproduction](research/FACE-PROBE.md) · [Evaluation at unbounded original deficiency](research/WEIGHTED-EVALUATION.md) · [Standing SAT objective](RESEARCH-DIRECTIVE.md)
 
 ## Small witness families for directed parity constraints
