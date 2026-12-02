@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+The [roadmap to unrestricted SAT](research/ROADMAP-TO-UNRESTRICTED-SAT.md) audits the signed-CNF reduction, explains why every compiler row fits the flat-conversion budget, and identifies the missing polynomial bound for successive eliminations.
+
 Low-rank quadratic tests can also be compiled into forbidden affine flats while dense tests are solved on a certified affine slice. This recovers a previously missed 57-model example. A larger positive fixture records exactly how a single choice of slice can still lose the target. [Mixed witness theorem and bit bound](research/GUARDED-QUADRATICS.md)
 
 Can one polynomial-size formula produce witnesses for exponentially many prescribed outputs? For a class of binary quadratic maps we construct and certify one such formula, even on families where serving all targets with affine pieces requires exponentially many pieces. A separate deterministic solver recognizes affine clauses admitting a nested elimination order hidden by a change of parity coordinates. The general SAT reduction is implemented; completeness for every reduced input remains open. [Quadratic witness theorems and reproducible obstruction](research/QUADRATIC-WITNESSES.md) · [Hidden affine elimination](research/AFFINE-ELIMINATION.md)
