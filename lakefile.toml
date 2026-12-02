@@ -4,6 +4,7 @@ defaultTargets = [
   "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull", "DirectedProbe",
   "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit", "Rigidity",
   "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation", "FaceProbe",
+  "AffineElimination",
 ]
 
 [[require]]
@@ -96,4 +97,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "FaceProbe"
+srcDir = "research"
+
+[[lean_lib]]
+name = "AffineElimination"
 srcDir = "research"

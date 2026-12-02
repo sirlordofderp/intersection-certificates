@@ -1,0 +1,61 @@
+{
+  "fibers": {
+    "SAT": 215,
+    "UNSAT": 1833
+  },
+  "recognition": {
+    "families": 16384,
+    "recognized": 680
+  },
+  "pyramids": [
+    {
+      "d": 2,
+      "variables": 8,
+      "clauses": 14,
+      "deficiency_at_least": 6,
+      "model_count": 5,
+      "peak": 14,
+      "mixed_peak": 14
+    },
+    {
+      "d": 5,
+      "variables": 17,
+      "clauses": 32,
+      "deficiency_at_least": 15,
+      "model_count": 33,
+      "peak": 32,
+      "mixed_peak": 32
+    },
+    {
+      "d": 12,
+      "variables": 38,
+      "clauses": 74,
+      "deficiency_at_least": 36,
+      "model_count": 4097,
+      "peak": 74,
+      "mixed_peak": 74
+    },
+    {
+      "d": 24,
+      "variables": 74,
+      "clauses": 146,
+      "deficiency_at_least": 72,
+      "model_count": 16777217,
+      "peak": 146,
+      "mixed_peak": 146
+    }
+  ],
+  "other": {
+    "seeded": {
+      "SAT": 236,
+      "UNSAT": 124
+    },
+    "old_cancellation_witness": 14,
+    "old_fixture_steps": {
+      "unit": 1,
+      "nested": 2,
+      "signed": 1,
+      "peak": 6
+    }
+  }
+}
