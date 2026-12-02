@@ -1,0 +1,45 @@
+{
+  "exhaustive_orders_zero_through_four": {
+    "candidate_and_invariant": 142836,
+    "candidate_but_odd": 18656,
+    "constructed_invariant_labelings": 16347,
+    "diagonal_pairs": 493337,
+    "graphs_with_uniform_list": 3119,
+    "graphs_without_uniform_list": 1047,
+    "matrix_probe_pairs": 1052741,
+    "path_hits": 891249,
+    "strong_packing_equalities": 44,
+    "strongly_connected_graphs": 1626,
+    "strongly_connected_pairs": 193231,
+    "two_context_witnesses": 1794601,
+    "uniform_list_diagonals": 49720
+  },
+  "seeded_larger": {
+    "cases": 120,
+    "two_context_witnesses": 793
+  },
+  "multi_choice": {
+    "families": 55,
+    "diagonal_pairs": 29500,
+    "matrix_probe_pairs": 12947,
+    "two_context_witnesses": 55248
+  },
+  "order_three_up_to_two_distinct_options": {
+    "families": 1331,
+    "families_with_uniform_list": 697,
+    "labelings": 35937
+  },
+  "sharp_cycle_bound_and_hulls": {
+    "orders": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "diagonals": 1016,
+    "disjoint_contexts": 49
+  }
+}

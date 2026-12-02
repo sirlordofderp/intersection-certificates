@@ -1,4 +1,14 @@
-# How much intersection data does exact counting need?
+# Intersection certificates and affine SAT
+
+## Small witness families for directed parity constraints
+
+Give each vertex of a directed graph a parity label. A selected set of vertices is feasible when each selected vertex has the required number of selected successors modulo two. Can we choose a parity test and a short list of candidate sets *before seeing the labels*, so that every labeling makes at least one candidate feasible and odd on the test?
+
+On a strongly connected graph the answer is yes exactly when some arc has no reverse arc. On any graph we characterize exactly when such a list exists and construct one in polynomial time whenever it does. With $n$ vertices, at most $n+1$ candidates suffice. Directed cycles require all $n+1$, even with the best choice of test. The classification and size bound also extend to several alternative constraints at each vertex. [Theorems and examples](research/PATH-PROBE.md) · [Lean classification](research/ChoiceRigidity.lean) · [Lean size bound](research/UniformCertificates.lean) · [Sharp cycle example](research/CycleUpper.lean)
+
+For SAT with a **given** parity test, a second theorem constructs a basis of actual solutions on any strongly connected block whose parity conditions change between two actual downstream assignments. Fixed blocks have an exact fallback with exponential worst-case time. [SAT application and reproduction](research/DIRECTED-PROBE.md) · [Lean span theorem](research/ExceptionalDiagonal.lean) · [Solver](research/selector_probe.py)
+
+## How much intersection data does exact counting need?
 
 Suppose you know how many points lie in each of several events and in their labelled intersections. How many events must you intersect at a time to count the points outside their union?
 
@@ -26,7 +36,7 @@ The [SAT decision study](research/PARITY-DECISION.md) gives a deterministic solv
 
 ## Parity equations shared by admissible induced subgraphs
 
-The newest [graph theorem and SAT application](research/RECIPROCAL-HULL.md) describes every parity equation shared by induced subgraphs whose vertices have prescribed degree parities. There is exactly one independent equation per connected component containing a vertex labelled odd. A constructive basis gives deterministic SAT decisions for a class of cyclic affine formulas with one extra clause. The [Lean proof](research/ReciprocalHull.lean) covers the full characterization and its parity-query consequence. A [companion construction](research/ORDERED-AFFINE.md) produces reusable witnesses on ordered matched formulas and proves a worst-case lower bound on the number required.
+The [undirected graph theorem and SAT application](research/RECIPROCAL-HULL.md) describes every parity equation shared by induced subgraphs whose vertices have prescribed degree parities. There is exactly one independent equation per connected component containing a vertex labelled odd. A constructive basis gives deterministic SAT decisions for a class of cyclic affine formulas with one extra clause. The [Lean proof](research/ReciprocalHull.lean) covers the full characterization and its parity-query consequence. A [companion construction](research/ORDERED-AFFINE.md) produces reusable witnesses on ordered matched formulas and proves a worst-case lower bound on the number required.
 
 ## Reproduce the results
 
@@ -34,9 +44,9 @@ Use Python 3.10 or newer, Git, and [Elan](https://github.com/leanprover/elan). F
 
     python verify.py --fetch-cache
 
-The script fetches the required Mathlib modules, builds with the pinned Lean 4.36.0 toolchain, inspects the axioms of the public research theorems, and replays eight Python experiment suites against their recorded outputs. On a prepared checkout, `python verify.py` skips the cache download. For the new graph result alone, run `python -B research/check_reciprocal_affine.py`. The notes give time and space bounds for the algorithms. The exhaustive test oracles intentionally enumerate small populations.
+The script fetches the required Mathlib modules, builds with the pinned Lean 4.36.0 toolchain, inspects the axioms of the public research theorems, and replays the Python experiment suites against their recorded outputs. On a prepared checkout, `python verify.py` skips the cache download. For the directed graph results alone, run `python -B research/check_path_probe.py`. The notes give time and space bounds for the algorithms. The exhaustive test oracles intentionally enumerate small populations.
 
-[Local verification record](verification.json) · [Public verification runs](https://github.com/sirlordofderp/intersection-certificates/actions/workflows/verify.yml) · [New experiment output](research/order-experiments.json)
+[Local verification record](verification.json) · [Public verification runs](https://github.com/sirlordofderp/intersection-certificates/actions/workflows/verify.yml) · [Directed solver experiment output](research/component-probe-experiments.json)
 
 ## Related results in this repository
 

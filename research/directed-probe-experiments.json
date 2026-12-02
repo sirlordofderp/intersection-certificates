@@ -1,0 +1,44 @@
+{
+  "single": {
+    "order": 4,
+    "matrices": 65536,
+    "probes": 1048576,
+    "attainable_probes": 906944,
+    "models": 331776,
+    "rainbow_circuits": 242264,
+    "model_span_dimension": {
+      "0": 543,
+      "1": 2748,
+      "2": 9035,
+      "3": 21610,
+      "4": 31600
+    }
+  },
+  "multi": {
+    "signed_systems": 132,
+    "affine_probes": 4224
+  },
+  "color_obstruction": {
+    "matrix": [
+      3,
+      5,
+      7
+    ],
+    "probe": 1,
+    "updated_row": 2,
+    "models": [
+      0,
+      2
+    ],
+    "uncolored_minor_before": [
+      2,
+      5,
+      7
+    ],
+    "uncolored_minor_after": [
+      2,
+      5,
+      6
+    ]
+  }
+}

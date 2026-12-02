@@ -1,0 +1,70 @@
+{
+  "component_hulls": {
+    "order_four": 65536,
+    "full_directed_hulls": 65536,
+    "matrices_with_changing_block": 29408,
+    "accepted": 27008,
+    "accepted_by_basis_dimension": {
+      "0": 543,
+      "1": 2042,
+      "2": 5085,
+      "3": 9930,
+      "4": 9408
+    },
+    "larger_dags": 320
+  },
+  "selector_lifts": {
+    "systems": 138,
+    "selector_assignments": 13963,
+    "original_model_count": 439,
+    "projected_model_count": 439
+  },
+  "varying_option_fibers": {
+    "2": 6561,
+    "3": 40,
+    "4": 40,
+    "5": 40,
+    "6": 40,
+    "7": 40,
+    "8": 40
+  },
+  "geodesics": {
+    "matrix_probe_pairs": 1052741,
+    "one_forest_hits": 891249,
+    "additional_shortest_path_hits": 12312,
+    "remaining_positive_pairs": 6344,
+    "multichoice_truth_tables": 224,
+    "layered_dag_shortest_paths": 4294967296
+  },
+  "compression": {
+    "systems": 769,
+    "probes": 5441,
+    "decision_oracle_calls": 11042,
+    "varying_blocks_in_small_systems": 315,
+    "large_directed_cycle": {
+      "vertices": 80,
+      "rank": 81,
+      "enumerated_points": 2
+    },
+    "multichoice_star": {
+      "vertices": 73,
+      "center_options": 72,
+      "rank": 74,
+      "enumerated_points": 2
+    }
+  },
+  "fixed_horn": {
+    "exhaustive_through_order_three": 748,
+    "signed_cycles": 504,
+    "large_fixed_cycle": {
+      "order": 96,
+      "rank": 1,
+      "enumerated_points": 0
+    }
+  },
+  "signed_solver": {
+    "OUTSIDE_PROMISE": 4347,
+    "SAT": 538,
+    "UNSAT": 229
+  }
+}

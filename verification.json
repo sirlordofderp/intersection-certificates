@@ -10,7 +10,17 @@
     "ParityDecision": "947bb5131f3a23535bcbcd12d9288775f5fae5f7229828227bd55a5cbc17019c",
     "AffineShortfall": "28466c5d6425b8120229a9a940ae0ccd6acb83f6a6461fb2088b805efd7076af",
     "OrderedAffine": "2576c4d74dea061a3fdb1a052d1a74c925c009e4e74b79d4b57142ba1a5758f7",
-    "ReciprocalHull": "e7a9f075edafb085dd16f19e6efb8a532f56871016dda1ee1022ad8cfae43c86"
+    "ReciprocalHull": "e7a9f075edafb085dd16f19e6efb8a532f56871016dda1ee1022ad8cfae43c86",
+    "DirectedProbe": "4354ed4c9f46c1c3696e8a761b106541bc2f92736bbdaf27081d917aad3b6859",
+    "RainbowProbe": "f43bdd179c553ecc3f70df8c45a2e18a97f959c5f6facf5cf38f09267af11aa6",
+    "SelectorLift": "be832f77ece6ceef8b6eff31274accc6aa702ddbe376fc13e9d3bdab64c38884",
+    "ExceptionalDiagonal": "09d652795564d342cc7475b21133a2e936f53e34d6544c2df84469e85bf65a03",
+    "TerminalCircuit": "e1ca28cdc4d85bb8a7cd764e80bf3e10a35052cba52b805752a707da9417f24e",
+    "Rigidity": "a3af6aa9e250f8942a01c348664fd116fb1c8aa40854680a9bc1c8e9212f55f4",
+    "ChoiceRigidity": "546310d7927fe491748cdc0504ab7169566c0320c327ecc69494e5ca9138453b",
+    "CycleList": "1da4a955726b3ef32b7c090c53f72f6c1fbc32d7f853f85e8bf283637c249d97",
+    "CycleUpper": "b47de47c019237a3046f40c5277ce39b68361dc5de739fd18b730ed5185960e3",
+    "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -545,6 +555,291 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "DirectedProbe.mem_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.pad_inside": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.dot_pad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.restrict_mul_pad": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.pad_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.update_detects_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.minimal_support_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.odd_iff_created_minor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.invariant_iff_containment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.choice_odd_iff_created_minor": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.tag_apply": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.tag_injective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.tagged_det": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.tagged_coeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.principal_coeff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.tagged_containment_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DirectedProbe.choice_invariant_iff_tagged_containment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RainbowProbe.exists_affine_section": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "RainbowProbe.hits_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.dot_project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.matrix_mul": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.project_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.model_iff_exists_sparse_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.exists_model_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SelectorLift.invariant_iff_selector_containment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ExceptionalDiagonal.labels_agree_of_common_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ExceptionalDiagonal.odd_of_reachable_change": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ExceptionalDiagonal.common_invariant_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ExceptionalDiagonal.joint_span_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TerminalCircuit.exists_circuit_through": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TerminalCircuit.top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TerminalCircuit.bottom": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "TerminalCircuit.odd_iff_colorful_terminal_circuit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.alternating": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.shielding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.pair_model": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.fork_always_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.regular_cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.cycle_always_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.always_odd_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Rigidity.strongly_connected_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.arc_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.model_of_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.of_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.select_loop": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.split_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.split_always_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.cycle_selection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.cycle_always_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.shielding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ChoiceRigidity.always_odd_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleList.distinct_contexts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleList.card_ge_of_uniform": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CycleUpper.exists_optimal_family": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformCertificates.fork": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformCertificates.cycle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "UniformCertificates.choice_uniform_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -555,6 +850,10 @@
     "check_parity_sat.py": "matched",
     "check_affine_shortfall.py": "matched",
     "check_ordered_affine.py": "matched",
-    "check_reciprocal_affine.py": "matched"
+    "check_reciprocal_affine.py": "matched",
+    "check_directed_probe.py": "matched",
+    "check_component_probe.py": "matched",
+    "check_path_probe.py": "matched",
+    "check_probe_degree.py": "matched"
   }
 }

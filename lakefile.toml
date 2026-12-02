@@ -1,5 +1,10 @@
 name = "intersection_certificates"
-defaultTargets = ["ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", "CutDegree", "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull"]
+defaultTargets = [
+  "ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", "CutDegree",
+  "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull", "DirectedProbe",
+  "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit", "Rigidity",
+  "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates",
+]
 
 [[require]]
 name = "mathlib"
@@ -43,4 +48,44 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "ReciprocalHull"
+srcDir = "research"
+
+[[lean_lib]]
+name = "DirectedProbe"
+srcDir = "research"
+
+[[lean_lib]]
+name = "RainbowProbe"
+srcDir = "research"
+
+[[lean_lib]]
+name = "SelectorLift"
+srcDir = "research"
+
+[[lean_lib]]
+name = "ExceptionalDiagonal"
+srcDir = "research"
+
+[[lean_lib]]
+name = "TerminalCircuit"
+srcDir = "research"
+
+[[lean_lib]]
+name = "Rigidity"
+srcDir = "research"
+
+[[lean_lib]]
+name = "ChoiceRigidity"
+srcDir = "research"
+
+[[lean_lib]]
+name = "CycleList"
+srcDir = "research"
+
+[[lean_lib]]
+name = "CycleUpper"
+srcDir = "research"
+
+[[lean_lib]]
+name = "UniformCertificates"
 srcDir = "research"

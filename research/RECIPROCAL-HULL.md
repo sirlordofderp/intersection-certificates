@@ -28,6 +28,8 @@ This result handles examples with an unbounded number of independent cyclic depe
 
 ## The directed problem and a determinant criterion
 
+The subsequent directed study verifies the principal-minor criterion below in Lean, handles several alternatives by a linear projection, and constructs full bases on asymmetric blocks with changing boundaries. [Directed results](DIRECTED-PROBE.md)
+
 For arbitrary N, the matrix criterion still makes sense. A directed cycle with rows eᵢ+eᵢ₊₁ requires that the support of any nonzero model contain the entire cycle. In dimension three the only models are 000 and 111. The component parity rule for the undirected case fails here. In any dimension an odd probe x₁=1 on this family can require the full support.
 
 There is an exact algebraic reduction for arbitrary, possibly nonsymmetric N. For a matrix M let F(M) be the family of index sets S such that the principal matrix M[S] is invertible over the binary field. For a binary probe a, the following are equivalent.
@@ -49,6 +51,6 @@ Equality of two rank-one-generated symbolic determinants has a deterministic pol
 
 The graph object already appears in extremal combinatorics under the name ℓ-admissible induced subgraph. Ai and coauthors and Guo and coauthors study how *large* a single such set can be. Our question asks which binary linear equations hold on their entire family. The degree-sum argument and the linear algebra are classical. The exact hull classification, its constructive basis, and its use for deterministic affine SAT are the contribution proposed for review. The literature search located no earlier statement of that classification. Historical priority remains unconfirmed. [Ai et al.](https://arxiv.org/abs/2509.01428) · [Guo et al.](https://arxiv.org/abs/2608.02339)
 
-Lean checks the full dual characterization, including the shortest-path converse, and the odd-probe equivalence in `invariant_iff` and `odd_probe_iff`. The primal dimension follows by finite-dimensional duality. The nonsymmetric determinant reduction above has a written proof and exhaustive small tests. The executable solvers were differentially tested. [Lean source](ReciprocalHull.lean) · [Deterministic solver](reciprocal_affine.py) · [Experiment source](check_reciprocal_affine.py)
+Lean checks the full dual characterization, including the shortest-path converse, and the odd-probe equivalence in `invariant_iff` and `odd_probe_iff`. The primal dimension follows by finite-dimensional duality. The subsequent directed study also supplies a Lean proof of the nonsymmetric determinant reduction. The executable solvers were differentially tested. [Undirected Lean source](ReciprocalHull.lean) · [Directed Lean source](DirectedProbe.lean) · [Deterministic solver](reciprocal_affine.py) · [Experiment source](check_reciprocal_affine.py)
 
 Run `python -B research/check_reciprocal_affine.py` from the repository root. It checks all 33,867 symmetric binary matrices of orders zero through five, covering 254,254 admissible supports. It also checks 400 signed solver instances, every binary matrix and probe through order three (4,165 pairs), and 1,024 probes on multi-option directed systems. The complete repository check is `python verify.py --fetch-cache`. [Recorded output](reciprocal-experiments.json) · [Verification record](../verification.json)

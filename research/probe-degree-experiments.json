@@ -1,0 +1,42 @@
+{
+  "matrix": [
+    259,
+    390,
+    140,
+    152,
+    432,
+    352,
+    193,
+    23,
+    23
+  ],
+  "probe": 23,
+  "models": 36,
+  "model_span_dimension": 8,
+  "closed_spaces": [
+    {
+      "degree": 2,
+      "joint_cancellation": false,
+      "dimension": 9,
+      "contains_probe": false
+    },
+    {
+      "degree": 3,
+      "joint_cancellation": false,
+      "dimension": 72,
+      "contains_probe": false
+    },
+    {
+      "degree": 4,
+      "joint_cancellation": false,
+      "dimension": 220,
+      "contains_probe": true
+    },
+    {
+      "degree": 3,
+      "joint_cancellation": true,
+      "dimension": 94,
+      "contains_probe": true
+    }
+  ]
+}

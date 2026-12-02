@@ -13,7 +13,9 @@ import sys
 ROOT = Path(__file__).resolve().parent
 RESEARCH = ROOT / "research"
 MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", "CutDegree",
-           "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull")
+           "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull",
+           "DirectedProbe", "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit",
+           "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -23,6 +25,10 @@ EXPERIMENTS = {
     "check_affine_shortfall.py": "affine-shortfall-experiments.json",
     "check_ordered_affine.py": "ordered-affine-experiments.json",
     "check_reciprocal_affine.py": "reciprocal-experiments.json",
+    "check_directed_probe.py": "directed-probe-experiments.json",
+    "check_component_probe.py": "component-probe-experiments.json",
+    "check_path_probe.py": "path-probe-experiments.json",
+    "check_probe_degree.py": "probe-degree-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
