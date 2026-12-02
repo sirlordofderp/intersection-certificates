@@ -1,9 +1,9 @@
 """Coordinated witnesses for explicit vector quadratic maps over GF(2)."""
 from itertools import combinations
 
-from affine_elimination import flat
+from affine_elimination import flat, solve as solve_flats
 from affine_shortfall import satisfies
-from parity_sat import indices, insert, parity, reduce_row
+from parity_sat import indices, insert, lift, parity, reduce_row
 
 
 def compose(mask, columns):
@@ -143,7 +143,7 @@ def affine_fiber_bound(F, target, *, mixed=True):
     return _sample_graph(F, target, mixed, False)[1]
 
 
-def solve(F, target):
+def algebraic_search(F, target):
     if target < 0 or target.bit_length() > F.m:
         raise ValueError("invalid output target")
     original, base, columns = F, 0, [1 << j for j in range(F.n)]
@@ -181,6 +181,79 @@ def solve(F, target):
         F = QuadraticMap.interpolate(len(columns), original.m,
                                      lambda x: original.value(base ^ compose(x, columns)))
         stats["restrictions"] += 1
+
+
+def _partition_flats(F, target, budget):
+    if target < 0 or target.bit_length() > F.m or budget < 0:
+        raise ValueError("invalid quadratic target or flat budget")
+    prepared, deferred, needed = [], [], 0
+    for j in range(F.m):
+        q = QuadraticMap(F.n, 1, (F.constant >> j) & 1, [(a >> j) & 1 for a in F.linear],
+                         {ij: 1 for ij, a in F.pairs.items() if (a >> j) & 1})
+        cuts = []
+        while True:
+            directions = kernel(F.n, cuts)
+            row = None
+            for h in directions:
+                form, = q.polar_rows(h)
+                if any(parity(form & v) for v in directions):
+                    row = form
+                    break
+            if row is None:
+                break
+            cuts.append(row)
+        pieces = 1 << len(cuts)
+        if needed + pieces > budget:
+            deferred.append(j)
+            continue
+        needed += pieces
+        prepared.append((q, (target >> j) & 1, cuts, directions))
+    clauses = []
+    for q, rhs, cuts, directions in prepared:
+        for syndrome in range(1 << len(cuts)):
+            coset = [(v, (syndrome >> i) & 1) for i, v in enumerate(cuts)]
+            base = lift(coset)
+            value = q.value(base)
+            normal = lift([(v, value ^ q.value(base ^ v)) for v in directions])
+            bad = flat([*coset, (normal, value ^ rhs ^ 1 ^ parity(normal & base))])
+            if bad is not None:
+                clauses.append([(v, b ^ 1) for v, b in bad])
+    return clauses, deferred
+
+
+def flat_presentation(F, target, budget):
+    """Return a full flat presentation if the sum of the scalar piece bounds fits."""
+    clauses, deferred = _partition_flats(F, target, budget)
+    return None if deferred else clauses
+
+
+def solve(F, target):
+    status, witness, stats = algebraic_search(F, target)
+    if status != "OUTSIDE":
+        return status, witness, stats
+    clauses, deferred = _partition_flats(F, target, (F.n+F.m+1)**2)
+    if len(deferred) == F.m:
+        stats["conversion"] = "PIECE_LIMIT"
+        return "OUTSIDE", None, stats
+    status, witness, elimination = solve_flats(F.n, clauses)
+    stats.update(conversion=len(clauses), elimination=elimination, deferred=len(deferred))
+    if status == "SAT" and deferred:
+        # Keep one true literal of every converted clause throughout this affine slice.
+        guards = [next(v for v, b in clause if parity(v & witness) == b) for clause in clauses]
+        directions = kernel(F.n, guards)
+        stats["safe_slice_codimension"] = F.n-len(directions)
+        def pack(y):
+            return sum(((y >> j) & 1) << i for i, j in enumerate(deferred))
+        residual = QuadraticMap.interpolate(len(directions), len(deferred),
+            lambda u: pack(F.value(witness ^ compose(u, directions))))
+        residual_status, local, _ = algebraic_search(residual, pack(target))
+        if residual_status != "SAT":
+            # Other witnesses of the converted subsystem may give different slices.
+            return "OUTSIDE", None, stats
+        witness ^= compose(local, directions)
+    if witness is not None and F.value(witness) != target:
+        raise ArithmeticError("flat bridge failed original quadratic equations")
+    return status, witness, stats
 
 
 def compile_clauses(n, clauses):

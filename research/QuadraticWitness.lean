@@ -50,6 +50,15 @@ theorem section_sum {K V W I : Type*} [Field K] [AddCommGroup V] [Module K V]
       exact orth i j (fun he => hi (he ▸ hj))
     rw [hz, add_zero]
 
+/-- Every translate of an isotropic binary subspace has a single affine
+formula, including its offset. This is the scalar-to-flat conversion identity. -/
+theorem shifted_section {K V W I : Type*} [Field K] [AddCommGroup V] [Module K V]
+    [AddCommGroup W] [Module K W] (q : V → W) (q0 : q 0 = 0)
+    (b : V →ₗ[K] V →ₗ[K] W) (polar : ∀ x y, q (x+y) = q x + q y + b x y)
+    (h : I → V) (orth : ∀ i j, i ≠ j → b (h i) (h j) = 0) (z : V) (s : Finset I) :
+    q (z + ∑ i ∈ s, h i) = q z + ∑ i ∈ s, (q (h i) + b z (h i)) := by
+  rw [polar, section_sum q q0 b polar h orth, map_sum, sum_add_distrib, add_assoc]
+
 /-- Low-weight samples span the full evaluation range of a squarefree
 polynomial with vector coefficients. The subgroup can in particular be the
 binary span of augmented input/output samples. -/

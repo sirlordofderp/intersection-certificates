@@ -5,7 +5,9 @@ import json
 from random import Random
 
 from affine_shortfall import BinaryField
-from quadratic_witness import (QuadraticMap, affine_fiber_bound, compile_clauses, quadratic_decoder,
+from affine_elimination import solve as solve_flats
+from quadratic_witness import (QuadraticMap, affine_fiber_bound, algebraic_search, compile_clauses,
+                               flat_presentation, kernel, quadratic_decoder,
                                compose, section, small_masks, solve, solve_clauses)
 
 
@@ -35,6 +37,11 @@ def check_map(F):
         else:
             check(status == "OUTSIDE" and x is None)
         allowed = affine_fiber_bound(F, y)
+        presentation = flat_presentation(F, y, (F.n+F.m+1)**2)
+        if presentation is not None:
+            for i, actual in enumerate(values):
+                check((actual == y) ==
+                      all(any((v & i).bit_count() % 2 == b for v,b in c) for c in presentation))
         if allowed is None:
             check(y not in values)
         else:
@@ -167,12 +174,22 @@ def crossing_case():
     ps = {(4*k+i,4*k+j): a << (2*k) for k in range(3) for (i,j),a in pairs.items()}
     ps.update({(0,4):64, (5,8):64, (3,9):64})
     F = QuadraticMap(12, 7, 0, [0]*12, ps)
-    s, _, stat = solve(F, 42)
+    s, _, stat = algebraic_search(F, 42)
+    result, x, complete = solve(F, 42)
     actual = [x for x in range(1<<12) if F.value(x) == 42]
     check(s == "OUTSIDE" and len(truth) == 5 and len(actual) == 57 and min(x.bit_count() for x in actual) > 4)
-    return dict(target=42, actual_witness=actual[0], models=len(actual), status=s,
+    check(result == "SAT" and x in actual)
+    for i in range(10):
+        edge = (i, i+10)
+        ps[edge] = ps.get(edge, 0) ^ 128
+    G = QuadraticMap(20, 8, 0, [0]*20, ps)
+    lifted_status, lifted, mixed = solve(G, 170)
+    check(lifted_status == "SAT" and G.value(lifted) == 170 and mixed["deferred"] == 1)
+    return dict(target=42, witness=x, models=len(actual), algebraic_status=s, combined_status=result,
+                converted_flats=complete["conversion"], elimination=complete["elimination"],
                 section_rank=stat["last_section_rank"], stalled_character=stat["stalled_character"],
-                stalled_polar_rank=stat["stalled_polar_rank"])
+                stalled_polar_rank=stat["stalled_polar_rank"], mixed_rank_target=170,
+                mixed_rank_witness=lifted, safe_slice_codimension=mixed["safe_slice_codimension"])
 
 
 def projected_inner_products():
@@ -199,7 +216,39 @@ def projected_inner_products():
     return result
 
 
+def guarded_miss():
+    local = {(0,1):1, (0,2):2, (0,3):2, (1,3):2, (2,3):2}
+    pairs = {(4*k+i,4*k+j): a << (2*k) for k in range(3) for (i,j),a in local.items()}
+    pairs.update({(0,4):64, (5,8):64, (3,9):64})
+    small = QuadraticMap(12,7,0,[0]*12,pairs)
+    anchor = 5612890
+    masks = [1,8,4,3,32,64,16,512,1024,256,4096,32768,16384,12288,131072,262144,
+             65536,2097152,4194304,1048576,128,2048,524288,8388608]
+    def mapping(x):
+        u = anchor ^ x
+        bit = sum((u & a).bit_count()*(u & b).bit_count()
+                  for a,b in zip(masks[:12], masks[12:])) % 2
+        return small.value(x & 4095) | (small.value(x >> 12) << 7) | (bit << 14)
+    target = 42 | (42 << 7) | (1 << 14)
+    G = QuadraticMap.interpolate(24,15,mapping)
+    status, _, stats = solve(G, target)
+    known = 6051162
+    check(mapping(known) == G.value(known) == target and status == "OUTSIDE")
+    low = QuadraticMap.interpolate(24,14,lambda x: mapping(x) & 16383)
+    cs = flat_presentation(low, target & 16383, 1600)
+    low_status, w, _ = solve_flats(24, cs)
+    check(low_status == "SAT" and w == anchor)
+    guards = [next(v for v,b in c if (v & w).bit_count() % 2 == b) for c in cs]
+    safe = kernel(24, guards)
+    check(len(safe) == 4 and all(mapping(w ^ compose(i,safe)) == (target & 16383)
+                                 for i in range(1 << len(safe))))
+    return dict(inputs=24, outputs=15, certified_witness=known, target=target, status=status,
+                guard_codimension=stats["safe_slice_codimension"], inspected_safe_slice=1<<len(safe),
+                deferred=stats["deferred"])
+
+
 if __name__ == "__main__":
     print(json.dumps(dict(maps=maps(), products=cube_products(), high_rank=high_rank(),
                           triangular=triangular(), signed=signed_inputs(), crossing=crossing_case(),
-                          projected_inner_products=projected_inner_products()), indent=2))
+                          projected_inner_products=projected_inner_products(),
+                          guarded_miss=guarded_miss()), indent=2))

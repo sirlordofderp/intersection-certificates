@@ -93,12 +93,23 @@
   },
   "crossing": {
     "target": 42,
-    "actual_witness": 1370,
+    "witness": 1370,
     "models": 57,
-    "status": "OUTSIDE",
+    "algebraic_status": "OUTSIDE",
+    "combined_status": "SAT",
+    "converted_flats": 22,
+    "elimination": {
+      "unit": 0,
+      "nested": 6,
+      "signed": 5,
+      "peak": 27
+    },
     "section_rank": 3,
     "stalled_character": 2,
-    "stalled_polar_rank": 4
+    "stalled_polar_rank": 4,
+    "mixed_rank_target": 170,
+    "mixed_rank_witness": 3418,
+    "safe_slice_codimension": 10
   },
   "projected_inner_products": [
     {
@@ -116,5 +127,15 @@
       "forbidden_boundary_points": 36,
       "necessary_affine_flats": 5
     }
-  ]
+  ],
+  "guarded_miss": {
+    "inputs": 24,
+    "outputs": 15,
+    "certified_witness": 6051162,
+    "target": 21802,
+    "status": "OUTSIDE",
+    "guard_codimension": 20,
+    "inspected_safe_slice": 16,
+    "deferred": 1
+  }
 }

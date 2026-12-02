@@ -24,7 +24,7 @@
     "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
     "AffineElimination": "5d189c12ddce40c270b9bb9a7f60ba34c2527a95815632505d4f8065043c312d",
-    "QuadraticWitness": "833d3db79579b6018621aa7b3c4763b8a1d251705749467730fa9d5b863c8d2e"
+    "QuadraticWitness": "f3d64149a10e55fc27374d357c69b6845a093fd62b736cdde511e666308e0c74"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -906,6 +906,11 @@
       "propext"
     ],
     "QuadraticWitness.section_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.shifted_section": [
       "Classical.choice",
       "Quot.sound",
       "propext"
