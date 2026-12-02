@@ -20,7 +20,8 @@
     "ChoiceRigidity": "546310d7927fe491748cdc0504ab7169566c0320c327ecc69494e5ca9138453b",
     "CycleList": "1da4a955726b3ef32b7c090c53f72f6c1fbc32d7f853f85e8bf283637c249d97",
     "CycleUpper": "b47de47c019237a3046f40c5277ce39b68361dc5de739fd18b730ed5185960e3",
-    "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82"
+    "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82",
+    "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -840,6 +841,30 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "WeightedEvaluation.support_expansion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeightedEvaluation.gate_value": [
+      "Quot.sound",
+      "propext"
+    ],
+    "WeightedEvaluation.edge_moment": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeightedEvaluation.scalar_slice": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WeightedEvaluation.nonzero_literal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -854,6 +879,7 @@
     "check_directed_probe.py": "matched",
     "check_component_probe.py": "matched",
     "check_path_probe.py": "matched",
-    "check_probe_degree.py": "matched"
+    "check_probe_degree.py": "matched",
+    "check_weighted_evaluation.py": "matched"
   }
 }

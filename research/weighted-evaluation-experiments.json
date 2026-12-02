@@ -1,0 +1,62 @@
+{
+  "numeric": {
+    "exhaustive": 8256,
+    "larger_seeded": 550
+  },
+  "original_clauses": {
+    "satisfiable_miss": 363,
+    "recovered": 170,
+    "unsatisfiable": 187
+  },
+  "graph_weights": 608,
+  "growing_deficiency": [
+    {
+      "variables": 8,
+      "clauses": 14,
+      "original_deficiency": 6,
+      "free_dimension": 4,
+      "residual_rows": 4,
+      "moment": 1
+    },
+    {
+      "variables": 24,
+      "clauses": 90,
+      "original_deficiency": 66,
+      "free_dimension": 12,
+      "residual_rows": 12,
+      "moment": 1
+    },
+    {
+      "variables": 48,
+      "clauses": 324,
+      "original_deficiency": 276,
+      "free_dimension": 24,
+      "residual_rows": 24,
+      "moment": 1
+    }
+  ],
+  "ordinary_binary_clauses": [
+    {
+      "variables": 6,
+      "clauses": 7,
+      "original_deficiency": 1,
+      "residual_surplus": 0,
+      "moment": 3
+    },
+    {
+      "variables": 18,
+      "clauses": 43,
+      "original_deficiency": 25,
+      "residual_surplus": 0,
+      "moment": 3
+    },
+    {
+      "variables": 51,
+      "clauses": 307,
+      "original_deficiency": 256,
+      "residual_surplus": 0,
+      "moment": 3
+    }
+  ],
+  "ternary_prescribed_probe_instances": 364
+}
