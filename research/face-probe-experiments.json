@@ -1,0 +1,62 @@
+{
+  "finite_families_and_costs": 765,
+  "exhaustive_blocks": {
+    "sat": 33,
+    "empty": 36
+  },
+  "order_three": {
+    "positive": 2928,
+    "empty": 1168,
+    "full_search_sample": 35
+  },
+  "previous_collision_witness": 21,
+  "layered_families": [
+    {
+      "layers": 1,
+      "cube_minima": 2,
+      "cube_directions": 1,
+      "pyramid_exposed_apex_edges": 2,
+      "coordinate_search_hit": true
+    },
+    {
+      "layers": 2,
+      "cube_minima": 4,
+      "cube_directions": 2,
+      "pyramid_exposed_apex_edges": 4,
+      "coordinate_search_hit": true
+    },
+    {
+      "layers": 3,
+      "cube_minima": 8,
+      "cube_directions": 3,
+      "pyramid_exposed_apex_edges": 8,
+      "coordinate_search_hit": true
+    },
+    {
+      "layers": 4,
+      "cube_minima": 16,
+      "cube_directions": 4,
+      "pyramid_exposed_apex_edges": 16,
+      "coordinate_search_hit": true
+    },
+    {
+      "layers": 5,
+      "cube_minima": 32,
+      "cube_directions": 5,
+      "pyramid_exposed_apex_edges": 32,
+      "coordinate_search_hit": true
+    }
+  ],
+  "two_modules": [
+    {
+      "layers": 1,
+      "vertices": 12,
+      "minimum_models": 9
+    },
+    {
+      "layers": 2,
+      "vertices": 18,
+      "minimum_models": 25
+    }
+  ]
+}

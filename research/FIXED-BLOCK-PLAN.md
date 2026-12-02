@@ -2,6 +2,8 @@
 
 Subsequent work verifies the normalized expansion, derives a residual bound that survives recovery, and identifies separate barriers to arbitrary evaluation and sparse substitutions. [Weighted evaluations](WEIGHTED-EVALUATION.md) · [Standing SAT objective](../RESEARCH-DIRECTIVE.md)
 
+The deterministic weight step now succeeds under an explicit bound on edge directions of an optimal face of the odd models. Strongly connected examples give both an exponential solution family within the guarantee and an exponential direction obstruction to bounded coordinate refinement. [Constructive result and revised next question](FACE-PROBE.md)
+
 The baseline is public commit [1030ef1](https://github.com/sirlordofderp/intersection-certificates/commit/1030ef1e7abdfbcd6716a72f044a5b9bb252c4ee). Its verification run passed 167 Lean theorem audits and 12 experiment suites. The next target is a deterministic polynomial-time witness-or-invariance algorithm on one fixed asymmetric block with a *supplied* probe. For binary matrix $N$ and vector $a$, return $x$ with $x_i(Nx)_i=0$ for every $i$ and $a^\top x=1$, or correctly decide that all models have even probe. A solution transfers to arbitrary explicit option lists by the polynomial selector projection. The shortfall-one promise still limits the resulting SAT algorithm. [Baseline verification](https://github.com/sirlordofderp/intersection-certificates/actions/runs/46874657053) · [Directed reduction](DIRECTED-PROBE.md) · [Selector projection](SelectorLift.lean)
 
 ## What the attached paper changes

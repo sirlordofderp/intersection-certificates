@@ -23,6 +23,8 @@ The maintainer has licensed the original contributions in this repository under 
 
 ## Evidence and review
 
+Under the user's research direction, Codex developed the optimal-face specialization and the strongly connected examples, implemented the search and residual evaluator, and checked their algebra in Lean. The notes attribute the underlying affine-clause encoding, deterministic isolation ideas, and parity-counting hardness to their respective sources. The written geometry and running-time arguments remain open to independent mathematical review. [Optimal-face isolation](research/FACE-PROBE.md) · [Residual evaluation](research/WEIGHTED-EVALUATION.md)
+
 The [verification script](verify.py) reports the axioms of public research theorems from their built Lean modules and replays the Python suites. Its [recorded local run](verification.json) includes normalized source hashes and dependency versions. [CI](https://github.com/sirlordofderp/intersection-certificates/actions/workflows/verify.yml) runs the same checks on a clean Linux runner. The mathematical note identifies the theorem statements that Lean checks. The executable algorithms and complexity analyses have separate experimental and mathematical support.
 
 Literature pointers are given alongside the corresponding claims in the notes. Corrections, references to prior results, and independent reproductions are welcome through the repository's issues.

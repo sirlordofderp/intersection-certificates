@@ -15,7 +15,8 @@ RESEARCH = ROOT / "research"
 MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", "CutDegree",
            "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull",
            "DirectedProbe", "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit",
-           "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation")
+           "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
+           "FaceProbe")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -30,6 +31,7 @@ EXPERIMENTS = {
     "check_path_probe.py": "path-probe-experiments.json",
     "check_probe_degree.py": "probe-degree-experiments.json",
     "check_weighted_evaluation.py": "weighted-evaluation-experiments.json",
+    "check_face_probe.py": "face-probe-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 

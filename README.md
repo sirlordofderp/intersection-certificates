@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+For a fixed directed matrix and an input-prescribed parity test, a deterministic solver now recovers an odd model when a supplied polynomial bound controls the distinct edge directions of one minimum-cost face. The permitted face can have exponentially many models. A strongly connected construction shows where this bound fails and why a bounded number of coordinate choices can leave an exponential obstruction. [The theorem, counterexamples and reproduction](research/FACE-PROBE.md) · [Evaluation at unbounded original deficiency](research/WEIGHTED-EVALUATION.md) · [Standing SAT objective](RESEARCH-DIRECTIVE.md)
+
 ## Small witness families for directed parity constraints
 
 Give each vertex of a directed graph a parity label. A selected set of vertices is feasible when each selected vertex has the required number of selected successors modulo two. Can we choose a parity test and a short list of candidate sets *before seeing the labels*, so that every labeling makes at least one candidate feasible and odd on the test?

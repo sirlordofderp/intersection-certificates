@@ -21,7 +21,8 @@
     "CycleList": "1da4a955726b3ef32b7c090c53f72f6c1fbc32d7f853f85e8bf283637c249d97",
     "CycleUpper": "b47de47c019237a3046f40c5277ce39b68361dc5de739fd18b730ed5185960e3",
     "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82",
-    "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1"
+    "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
+    "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -865,6 +866,21 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "FaceProbe.separate_directions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FaceProbe.unique_minimum_detects": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FaceProbe.isolated_support_sum": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -880,6 +896,7 @@
     "check_component_probe.py": "matched",
     "check_path_probe.py": "matched",
     "check_probe_degree.py": "matched",
-    "check_weighted_evaluation.py": "matched"
+    "check_weighted_evaluation.py": "matched",
+    "check_face_probe.py": "matched"
   }
 }

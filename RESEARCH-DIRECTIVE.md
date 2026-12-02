@@ -1,6 +1,6 @@
 # Standing objective for SAT research
 
-Seek a deterministic algorithm for unrestricted Boolean satisfiability that decides correctly and recovers a satisfying input assignment on positive instances. A sufficient result is a total worst-case bit bound (O(L^c)) for explicit input length (L) and one fixed constant (c). Accept loose exponents, redundant states, and supersets of candidates when construction and use fit that bound.
+Seek a deterministic algorithm for unrestricted Boolean satisfiability that decides correctly and recovers a satisfying input assignment on positive instances. A sufficient result is a total worst-case bit bound $O(L^c)$ for explicit input length $L$ and one fixed constant $c$. Accept loose exponents, redundant states, and supersets of candidates when construction and use fit that bound.
 
 Track both the prescribed-probe problem on fixed asymmetric blocks and the case of unbounded simultaneous constraints or rank deficiency. Pursue them jointly when a representation allows it. Assess graph, algebraic, and other representations by their ability to eliminate exponential work.
 

@@ -3,7 +3,7 @@ defaultTargets = [
   "ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", "CutDegree",
   "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull", "DirectedProbe",
   "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit", "Rigidity",
-  "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
+  "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation", "FaceProbe",
 ]
 
 [[require]]
@@ -92,4 +92,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "WeightedEvaluation"
+srcDir = "research"
+
+[[lean_lib]]
+name = "FaceProbe"
 srcDir = "research"
