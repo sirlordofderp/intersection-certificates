@@ -5,6 +5,7 @@ import json
 from unittest.mock import patch
 
 import affine_elimination as elim
+import quadratic_witness as quadratic
 from quadratic_witness import solve_clauses
 
 
@@ -107,9 +108,13 @@ def raw_miss():
                      maximal=len(elim.maximal_flats(fs)))
         return None
     # This hook is called only at the previous version's unconditional OUTSIDE.
-    with patch.object(elim, "_compact_projection", old_exit), patch.object(elim, "project_bad", traced_project):
+    with (patch.object(elim, "_compact_projection", old_exit),
+          patch.object(elim, "_guarded_residual", return_value=("OUTSIDE", None, {})),
+          patch.object(elim, "project_bad", traced_project),
+          patch.object(quadratic, "solve", quadratic._solve_before_guarded_projection)):
         s, _, old = run(7, MISS)
     check(s == "OUTSIDE" and old["deferred"] == 0 and old["conversion"] == 31)
+    old["elimination"].pop("guarded_residual")  # Historical report predates this attempt.
     check(len(trace["candidates"]) == 10 and min(v for _, v in trace["candidates"]) > trace["budget"])
     s, witness, new = run(7, MISS)
     check(s == "SAT" and witness in models and new["elimination"]["compacted"] == 1)
@@ -120,7 +125,9 @@ def raw_miss():
     variants += [MISS[:i] + (c[:j] + c[j+1:],) + MISS[i+1:]
                  for i, c in enumerate(MISS) for j in range(len(c))]
     counts = Counter()
-    with patch.object(elim, "_compact_projection", return_value=None):
+    with (patch.object(elim, "_compact_projection", return_value=None),
+          patch.object(elim, "_guarded_residual", return_value=("OUTSIDE", None, {})),
+          patch.object(quadratic, "solve", quadratic._solve_before_guarded_projection)):
         for cnf in variants:
             status, _, _ = run(7, cnf)
             check(status == ("SAT" if any(holds(cnf, x) for x in range(128)) else "UNSAT"))

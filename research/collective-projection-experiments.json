@@ -1,0 +1,176 @@
+{
+  "single_rows": {
+    "guards": 51,
+    "scalar_maps": 128,
+    "projected_rows": 45696
+  },
+  "flags": {
+    "cases": 320,
+    "private_flags": 16,
+    "sats": 21,
+    "outside": 296
+  },
+  "geometry": [
+    {
+      "pairs": 2,
+      "directions": 15,
+      "reachable": 7
+    },
+    {
+      "pairs": 3,
+      "directions": 63,
+      "reachable": 26
+    },
+    {
+      "pairs": 4,
+      "directions": 255,
+      "reachable": 100
+    }
+  ],
+  "all_subspaces": [
+    {
+      "pairs": 2,
+      "subspaces": 67,
+      "isotropic": 31,
+      "nonempty_boundaries": 16
+    },
+    {
+      "pairs": 3,
+      "subspaces": 2825,
+      "isotropic": 514,
+      "nonempty_boundaries": 379
+    }
+  ],
+  "covers": {
+    "controlled_covers": [
+      {
+        "clauses": 7,
+        "target_redundant": false,
+        "distinct_forbidden": 35
+      },
+      {
+        "clauses": 8,
+        "target_redundant": true,
+        "distinct_forbidden": 40
+      }
+    ],
+    "incomparable_point_cover": {
+      "steps": 0,
+      "switches": 1
+    }
+  },
+  "joint": {
+    "random_counts": {
+      "SAT": 130,
+      "UNSAT": 50
+    },
+    "simultaneous_targets": 32,
+    "required_changes": 64,
+    "sparse_peak": 1,
+    "capped_dense_chart": "OUTSIDE"
+  },
+  "regressions": {
+    "first_target": 21802,
+    "first_witness": 5613978,
+    "first_probe": {
+      "line": 16384,
+      "local_trials_bound": 8192,
+      "block_sizes": [
+        12,
+        12
+      ]
+    },
+    "second_target": 21802,
+    "second_witness": 6051164,
+    "joint": {
+      "threshold": 4,
+      "local_models": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "peak_terms": 1396
+    },
+    "hidden_witness": 4894390,
+    "hidden_original_witness": 13478349,
+    "hidden_chart": {
+      "cutoff": 6,
+      "block_sizes": [
+        12,
+        12
+      ],
+      "local_models": [
+        57,
+        57
+      ],
+      "combinations_bound": 3249
+    },
+    "hidden_path": {
+      "intrinsic": {
+        "cutoff": 6,
+        "block_sizes": [
+          12,
+          12
+        ],
+        "local_models": [
+          57,
+          57
+        ],
+        "combinations_bound": 3249
+      }
+    },
+    "dense_output_chart": {
+      "cutoff": 3,
+      "block_sizes": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "local_models": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "combinations_bound": 15625
+    },
+    "dense_output_witness": 15144079
+  },
+  "open_case": {
+    "seed": 40,
+    "variables": 24,
+    "outputs": 18,
+    "witness": 11718426,
+    "target": 211615,
+    "status": "OUTSIDE",
+    "solver": {
+      "restrictions": 0,
+      "last_section_rank": 2,
+      "sampled_witness": false,
+      "stalled_character": 131073,
+      "stalled_polar_rank": 22,
+      "conversion": "PIECE_LIMIT",
+      "guarded_projection": {
+        "steps": 0,
+        "switches": 1
+      },
+      "product_probe": {},
+      "joint_product": {}
+    },
+    "probe_dimension": 6,
+    "skipped_directions": 0,
+    "ranks_of_candidates": [
+      22,
+      22,
+      22
+    ]
+  }
+}

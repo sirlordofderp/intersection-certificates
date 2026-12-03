@@ -137,11 +137,18 @@ def _compact_projection(flats, n, budget):
     return None
 
 
+def _guarded_residual(n, flats):
+    from guarded_projection import guarded_solve
+    from quadratic_witness import QuadraticMap
+    one = QuadraticMap(n, 1, 1, [0]*n, {})
+    return guarded_solve(n, ((f, one) for f in flats))
+
+
 def solve(n, clauses, *, signed_fallback=True, max_flats=None):
     """Return status, physical witness, and elimination statistics.
 
-    OUTSIDE means all eligible trials, including the compacted fallback,
-    failed the budget. Both SAT and UNSAT are conclusive on every input.
+    OUTSIDE means the enabled projection and representation trials were
+    inconclusive. Both SAT and UNSAT are conclusive on every input.
     """
     clauses = [tuple(clause) for clause in clauses]
     if n < 0 or any(v < 0 or v.bit_length() > n or b not in (0, 1)
@@ -153,6 +160,7 @@ def solve(n, clauses, *, signed_fallback=True, max_flats=None):
     if budget < len(flats) or budget < 0:
         raise ValueError("flat budget must cover the initial family")
     history = []
+    x = 0
     stats = dict(unit=0, nested=0, signed=0, peak=len(flats))
     while flats:
         if () in flats:
@@ -182,14 +190,17 @@ def solve(n, clauses, *, signed_fallback=True, max_flats=None):
                 else:
                     compacted = _compact_projection(flats, n, budget)
                     if compacted is None:
-                        return "OUTSIDE", None, stats
+                        status, x, details = _guarded_residual(n, sorted(flats))
+                        stats["guarded_residual"] = details
+                        if status != "SAT":
+                            return status, None, stats
+                        break
                     d, after = compacted
                     stats["compacted"] = stats.get("compacted", 0) + 1
         history.append((flats, d))
         flats = after
         stats[method] += 1
         stats["peak"] = max(stats["peak"], len(flats))
-    x = 0
     for before, d in reversed(history):
         if not _allowed(before, x):
             x ^= d

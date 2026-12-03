@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+Can a solver keep all feasible witnesses when incomparable forbidden regions proliferate? Exact collective redundancy is coNP-complete even for codimension-two flats. For a family requiring exponentially many flats, one affine guard and one quadratic equation describe every projection exactly. The new target-specific solver recovers the previous 24-variable miss, including a version with a second prescribed bit and hidden coordinates. A different positive input exposes the limit of low-rank search. [Proofs, bounds, and replayable cases](research/COLLECTIVE-PROJECTION.md)
+
 A seven-variable signed CNF with 29 models made the previous solver return `OUTSIDE`. Removing contained forbidden regions recovers a checked model at the same budget. A direct bit count gives $O((L+2)^{28})$ for the signed-CNF procedure, including inconclusive exits. Completeness remains open. [Counterexample, repair and bound audit](research/SIGNED-BOUND-AUDIT.md)
 
 The [roadmap to unrestricted SAT](research/ROADMAP-TO-UNRESTRICTED-SAT.md) audits the signed-CNF reduction, explains why every compiler row fits the flat-conversion budget, and identifies the missing polynomial bound for successive eliminations.

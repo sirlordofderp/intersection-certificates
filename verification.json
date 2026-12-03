@@ -24,7 +24,7 @@
     "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
     "AffineElimination": "239fbe55ec23f1f57785f5cba4914293bee42f150594175c94b65f18c4ea656f",
-    "QuadraticWitness": "f3d64149a10e55fc27374d357c69b6845a093fd62b736cdde511e666308e0c74"
+    "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -948,6 +948,42 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "QuadraticWitness.product_probe_invariant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.private_joint_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.privateFlag_project": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.guarded_bad_fiber": [],
+    "QuadraticWitness.inner_block_fiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.anchored_min_term": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.probe_hits_kernel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuadraticWitness.missing_corner": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -967,6 +1003,7 @@
     "check_face_probe.py": "matched",
     "check_affine_elimination.py": "matched",
     "check_quadratic_witness.py": "matched",
-    "check_signed_bounds.py": "matched"
+    "check_signed_bounds.py": "matched",
+    "check_collective_projection.py": "matched"
   }
 }

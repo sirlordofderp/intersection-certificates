@@ -1,5 +1,7 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+**Current checkpoint.** Full collective redundancy is coNP-complete even for incomparable codimension-two flats. Guarded quadratics can preserve exact projections that require exponentially many flats. Target-specific product tests resolve the previous 24-variable miss and a second simultaneous target. A new positive 24-by-18 system has no nonzero scalar output combination of polar rank below six and still exhausts the current methods. Two routes remain distinct: exploit the original signed gates before projection, or find a target-aware operation that works directly on coupled high-rank equations. [Precise theorems, scope, and adversarial tests](COLLECTIVE-PROJECTION.md)
+
 **Subsequent checkpoint.** A signed CNF with seven variables refutes completeness of the solver at `51ddc6d`. Signed subsumption resolves this case. Direct accounting gives a smaller polynomial bound on the three-outcome procedure. The first outstanding target now concerns the growth of incomparable projected regions. [Counterexample and audited bounds](SIGNED-BOUND-AUDIT.md)
 
 **Planning baseline** · Local commit `047ba47db4701231270aa719a94d0aa829be8075`. The project has a polynomial reduction from unrestricted signed CNF and several deterministic solvers with polynomial guarantees on identified classes. The missing result is a *complete* decision procedure on the image of that reduction. No bound on the remaining research effort follows from the number of theorems or examples.

@@ -6,7 +6,7 @@ from random import Random
 
 from affine_shortfall import BinaryField
 from affine_elimination import solve as solve_flats
-from quadratic_witness import (QuadraticMap, affine_fiber_bound, algebraic_search, compile_clauses,
+from quadratic_witness import (QuadraticMap, _solve_before_guarded_projection, affine_fiber_bound, algebraic_search, compile_clauses,
                                flat_presentation, kernel, quadratic_decoder,
                                compose, section, small_masks, solve, solve_clauses)
 
@@ -216,7 +216,7 @@ def projected_inner_products():
     return result
 
 
-def guarded_miss():
+def guarded_fixture():
     local = {(0,1):1, (0,2):2, (0,3):2, (1,3):2, (2,3):2}
     pairs = {(4*k+i,4*k+j): a << (2*k) for k in range(3) for (i,j),a in local.items()}
     pairs.update({(0,4):64, (5,8):64, (3,9):64})
@@ -231,7 +231,12 @@ def guarded_miss():
         return small.value(x & 4095) | (small.value(x >> 12) << 7) | (bit << 14)
     target = 42 | (42 << 7) | (1 << 14)
     G = QuadraticMap.interpolate(24,15,mapping)
-    status, _, stats = solve(G, target)
+    return G, target, anchor, small, mapping
+
+
+def guarded_miss():
+    G, target, anchor, small, mapping = guarded_fixture()
+    status, _, stats = _solve_before_guarded_projection(G, target)
     known = 6051162
     check(mapping(known) == G.value(known) == target and status == "OUTSIDE")
     low = QuadraticMap.interpolate(24,14,lambda x: mapping(x) & 16383)

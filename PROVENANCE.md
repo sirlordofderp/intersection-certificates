@@ -23,6 +23,8 @@ The maintainer has licensed the original contributions in this repository under 
 
 ## Evidence and review
 
+Under the maintainer's research directive, Codex developed the collective-redundancy reduction, analyzed projections of the binary inner product, implemented guarded and product-based recovery, and constructed the positive instances used to falsify successive generalizations. The note attributes classical quadratic-form and SAT preprocessing techniques and identifies the eight Lean-checked statements. The full classification, recognition and complexity proofs are available for independent review. [Collective projection research](research/COLLECTIVE-PROJECTION.md)
+
 Under the maintainer's direction, Codex searched signed inputs, minimized and replayed the counterexample, implemented the signed containment rescue and audited the direct bit bound. Subsumption has a long history in SAT. The note attributes that prior work and identifies the two new Lean-checked statements and the separate written cost analysis. [Signed bound audit](research/SIGNED-BOUND-AUDIT.md)
 
 Codex developed the nested parity-coordinate recognition proof and the coordinated quadratic witness experiments under the user's research directive. The research notes distinguish the Lean-checked algebra, written complexity and completeness arguments, exhaustive comparisons, prior literature, and remaining positive instances missed by the implementation. [Affine elimination](research/AFFINE-ELIMINATION.md) · [Quadratic witnesses](research/QUADRATIC-WITNESSES.md)

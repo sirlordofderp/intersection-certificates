@@ -35,6 +35,7 @@ EXPERIMENTS = {
     "check_affine_elimination.py": "affine-elimination-experiments.json",
     "check_quadratic_witness.py": "quadratic-witness-experiments.json",
     "check_signed_bounds.py": "signed-bound-experiments.json",
+    "check_collective_projection.py": "collective-projection-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 

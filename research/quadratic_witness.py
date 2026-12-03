@@ -227,7 +227,7 @@ def flat_presentation(F, target, budget):
     return None if deferred else clauses
 
 
-def solve(F, target):
+def _solve_before_guarded_projection(F, target):
     status, witness, stats = algebraic_search(F, target)
     if status != "OUTSIDE":
         return status, witness, stats
@@ -253,6 +253,23 @@ def solve(F, target):
         witness ^= compose(local, directions)
     if witness is not None and F.value(witness) != target:
         raise ArithmeticError("flat bridge failed original quadratic equations")
+    return status, witness, stats
+
+
+def solve(F, target):
+    status, witness, stats = _solve_before_guarded_projection(F, target)
+    if status == "OUTSIDE":
+        from guarded_projection import guarded_solve, joint_product, map_rows, product_probe
+        status, witness, projection = guarded_solve(F.n, map_rows(F, target))
+        stats["guarded_projection"] = projection
+        if status == "OUTSIDE":
+            status, witness, product = product_probe(F, target)
+            stats["product_probe"] = product
+        if status == "OUTSIDE":
+            status, witness, chart = joint_product(F, target)
+            stats["joint_product"] = chart
+        if witness is not None and F.value(witness) != target:
+            raise ArithmeticError("guarded projection failed original target")
     return status, witness, stats
 
 
