@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+A seven-variable signed CNF with 29 models made the previous solver return `OUTSIDE`. Removing contained forbidden regions recovers a checked model at the same budget. A direct bit count gives $O((L+2)^{28})$ for the signed-CNF procedure, including inconclusive exits. Completeness remains open. [Counterexample, repair and bound audit](research/SIGNED-BOUND-AUDIT.md)
+
 The [roadmap to unrestricted SAT](research/ROADMAP-TO-UNRESTRICTED-SAT.md) audits the signed-CNF reduction, explains why every compiler row fits the flat-conversion budget, and identifies the missing polynomial bound for successive eliminations.
 
 Low-rank quadratic tests can also be compiled into forbidden affine flats while dense tests are solved on a certified affine slice. This recovers a previously missed 57-model example. A larger positive fixture records exactly how a single choice of slice can still lose the target. [Mixed witness theorem and bit bound](research/GUARDED-QUADRATICS.md)

@@ -23,7 +23,7 @@
     "UniformCertificates": "42a5abc9ecc0ceb7aebd3bad20fcbc717e5c5e6e17e9b16ffe83ff0fc2badc82",
     "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
-    "AffineElimination": "5d189c12ddce40c270b9bb9a7f60ba34c2527a95815632505d4f8065043c312d",
+    "AffineElimination": "239fbe55ec23f1f57785f5cba4914293bee42f150594175c94b65f18c4ea656f",
     "QuadraticWitness": "f3d64149a10e55fc27374d357c69b6845a093fd62b736cdde511e666308e0c74"
   },
   "axioms": {
@@ -890,6 +890,16 @@
       "propext"
     ],
     "AffineElimination.inherited_fibers": [],
+    "AffineElimination.pruneCovered_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineElimination.pruneCovered_fiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
     "AffineElimination.crossing_containment": [
       "Classical.choice",
       "Quot.sound",
@@ -956,6 +966,7 @@
     "check_weighted_evaluation.py": "matched",
     "check_face_probe.py": "matched",
     "check_affine_elimination.py": "matched",
-    "check_quadratic_witness.py": "matched"
+    "check_quadratic_witness.py": "matched",
+    "check_signed_bounds.py": "matched"
   }
 }

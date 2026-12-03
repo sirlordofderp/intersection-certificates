@@ -109,11 +109,39 @@ def _allowed(flats, x):
     return all(any(parity(v & x) != b for v, b in f) for f in flats)
 
 
+def maximal_flats(flats):
+    """Keep the inclusion-maximal forbidden sets. Inputs are canonical nonempty flats."""
+    kept = []
+    for f in sorted(flats, key=lambda item: (len(item), item)):
+        table = _pivots(f)
+        # A lower-codimension parent contains f iff every signed parent
+        # equation is implied by f. Distinct equal-codimension flats cannot contain it.
+        if any(len(parent) < len(f) and
+               all(reduce_row(v, b, table) == (0, 0) for v, b in parent)
+               for parent in kept):
+            continue
+        kept.append(f)
+    return set(kept)
+
+
+def _compact_projection(flats, n, budget):
+    parents = maximal_flats(flats)
+    for i in range(n):
+        d = 1 << i
+        if any(v & d for f in parents for v, _ in f):
+            after = project_bad(parents, d)
+            if len(after) > budget:
+                after = maximal_flats(after)
+            if len(after) <= budget:
+                return d, after
+    return None
+
+
 def solve(n, clauses, *, signed_fallback=True, max_flats=None):
     """Return status, physical witness, and elimination statistics.
 
-    OUTSIDE means that every direction tried exceeded the budget or was
-    ineligible. Both SAT and UNSAT are conclusive on every input.
+    OUTSIDE means all eligible trials, including the compacted fallback,
+    failed the budget. Both SAT and UNSAT are conclusive on every input.
     """
     clauses = [tuple(clause) for clause in clauses]
     if n < 0 or any(v < 0 or v.bit_length() > n or b not in (0, 1)
@@ -152,7 +180,11 @@ def solve(n, clauses, *, signed_fallback=True, max_flats=None):
                     if len(after) <= budget:
                         break
                 else:
-                    return "OUTSIDE", None, stats
+                    compacted = _compact_projection(flats, n, budget)
+                    if compacted is None:
+                        return "OUTSIDE", None, stats
+                    d, after = compacted
+                    stats["compacted"] = stats.get("compacted", 0) + 1
         history.append((flats, d))
         flats = after
         stats[method] += 1

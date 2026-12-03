@@ -35,6 +35,47 @@ theorem inherited_fibers (inv : Function.Involutive flip)
     · exact ⟨j,i,by simpa [inv x] using h (flip x) hi,hi⟩
 end Fiber
 
+section Pruning
+variable {I X Y : Type*}
+
+/-- Scan in increasing codimension for maximal flats. Correctness only needs
+    sound containment tests and does not depend on that ordering. -/
+def pruneCovered (sub : I → I → Bool) (kept : List I) : List I → List I
+  | [] => kept
+  | i :: tail =>
+    if kept.any (sub i) then pruneCovered sub kept tail
+    else pruneCovered sub (i :: kept) tail
+
+theorem pruneCovered_union (sub : I → I → Bool) (bad : I → X → Prop)
+    (sound : ∀ i j, sub i j = true → ∀ x, bad i x → bad j x)
+    (kept todo : List I) (x : X) :
+    (∃ i ∈ pruneCovered sub kept todo, bad i x) ↔
+      (∃ i ∈ kept, bad i x) ∨ ∃ i ∈ todo, bad i x := by
+  induction todo generalizing kept with
+  | nil => simp [pruneCovered]
+  | cons i tail ih =>
+    rw [pruneCovered]
+    split
+    · rename_i h
+      obtain ⟨j, hj, hij⟩ := List.any_eq_true.mp h
+      have cover := sound i j hij x
+      rw [ih]
+      simp only [List.mem_cons]
+      grind
+    · rw [ih]
+      simp only [List.mem_cons]
+      grind
+
+/-- Every projected value has the same genuine lifts after signed subsumption,
+    even in the presence of an arbitrary remaining test. -/
+theorem pruneCovered_fiber (sub : I → I → Bool) (bad : I → X → Prop)
+    (sound : ∀ i j, sub i j = true → ∀ x, bad i x → bad j x)
+    (todo : List I) (project : X → Y) (test : X → Prop) (y : Y) :
+    (∃ x, project x = y ∧ test x ∧ ¬ ∃ i ∈ pruneCovered sub [] todo, bad i x) ↔
+      ∃ x, project x = y ∧ test x ∧ ¬ ∃ i ∈ todo, bad i x := by
+  simp [pruneCovered_union sub bad sound]
+end Pruning
+
 section Linear
 variable {K V W Z : Type*} [Field K] [AddCommGroup V] [Module K V]
   [AddCommGroup W] [Module K W] [AddCommGroup Z] [Module K Z]

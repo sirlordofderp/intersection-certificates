@@ -23,6 +23,8 @@ The maintainer has licensed the original contributions in this repository under 
 
 ## Evidence and review
 
+Under the maintainer's direction, Codex searched signed inputs, minimized and replayed the counterexample, implemented the signed containment rescue and audited the direct bit bound. Subsumption has a long history in SAT. The note attributes that prior work and identifies the two new Lean-checked statements and the separate written cost analysis. [Signed bound audit](research/SIGNED-BOUND-AUDIT.md)
+
 Codex developed the nested parity-coordinate recognition proof and the coordinated quadratic witness experiments under the user's research directive. The research notes distinguish the Lean-checked algebra, written complexity and completeness arguments, exhaustive comparisons, prior literature, and remaining positive instances missed by the implementation. [Affine elimination](research/AFFINE-ELIMINATION.md) · [Quadratic witnesses](research/QUADRATIC-WITNESSES.md)
 
 Under the user's research direction, Codex developed the optimal-face specialization and the strongly connected examples, implemented the search and residual evaluator, and checked their algebra in Lean. The notes attribute the underlying affine-clause encoding, deterministic isolation ideas, and parity-counting hardness to their respective sources. The written geometry and running-time arguments remain open to independent mathematical review. [Optimal-face isolation](research/FACE-PROBE.md) · [Residual evaluation](research/WEIGHTED-EVALUATION.md)

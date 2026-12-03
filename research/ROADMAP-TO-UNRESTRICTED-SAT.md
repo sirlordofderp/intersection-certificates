@@ -1,5 +1,7 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+**Subsequent checkpoint.** A signed CNF with seven variables refutes completeness of the solver at `51ddc6d`. Signed subsumption resolves this case. Direct accounting gives a smaller polynomial bound on the three-outcome procedure. The first outstanding target now concerns the growth of incomparable projected regions. [Counterexample and audited bounds](SIGNED-BOUND-AUDIT.md)
+
 **Planning baseline** · Local commit `047ba47db4701231270aa719a94d0aa829be8075`. The project has a polynomial reduction from unrestricted signed CNF and several deterministic solvers with polynomial guarantees on identified classes. The missing result is a *complete* decision procedure on the image of that reduction. No bound on the remaining research effort follows from the number of theorems or examples.
 
 **Most consequential audit finding.** Every individual equation emitted by the SAT compiler has polar rank at most two. All its rows fit the existing flat-conversion budget simultaneously, even on unrestricted signed SAT. The 24-variable example breaks a single guarded slice on a mixed quadratic map. On the direct compiler path the outstanding issue is already visible with no deferred equations at all. It is the cost of preserving the *joint* feasible set through elimination. This changes which experiment deserves to come first.

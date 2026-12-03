@@ -1,5 +1,7 @@
 # Recognizing a nested elimination order in unknown parity coordinates
 
+When every original direction trial exceeds the live-flat budget, the current solver also removes contained flats and retries exact projection. The historical nested-class guarantee below still applies. [Signed containment proof and cost](SIGNED-BOUND-AUDIT.md)
+
 Given disjunctions of affine Boolean equations, represent each clause by the affine flat where all its literals are false. Gaussian elimination discards empty flats. The formula asks for a point outside their union. This representation accepts arbitrary prescribed affine tests as unit clauses. Ordinary signed CNF uses coordinate masks. A normalized fixed block gives the clauses $(x_i=0)\lor((Nx)_i=0)$ plus its supplied probe.
 
 **Theorem.** There is a deterministic polynomial-time recognition algorithm for families of normal spaces that, in some common parity basis, are coordinate spans whose scopes have a beta-elimination order. For affine clauses with those normal spaces and arbitrary right-hand sides, there is a deterministic polynomial-time decision and original-assignment algorithm. Neither a basis nor an order must be supplied. The bound is independent of rank deficiency, width, model count, or the geometry of minimum models.
