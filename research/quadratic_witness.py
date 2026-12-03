@@ -273,7 +273,7 @@ def _solve_before_norm_contraction(F, target, initial=None):
     return status, witness, stats
 
 
-def solve(F, target):
+def _solve_before_pfaffian(F, target):
     initial = algebraic_search(F, target)
     if initial[0] != "OUTSIDE":
         return initial
@@ -289,6 +289,46 @@ def solve(F, target):
     status, witness, stats = _solve_before_norm_contraction(F, target, initial)
     if removed:
         stats["norm_contraction"] = dict(removed=removed, residual=details)
+    return status, witness, stats
+
+
+def solve(F, target, *, degree=3):
+    """Use a fixed maximum consequence degree on each unresolved residual."""
+    if degree < 3:
+        raise ValueError("degree must be at least three")
+    status, witness, stats = _solve_before_pfaffian(F, target)
+    if status != "OUTSIDE":
+        return status, witness, stats
+    from cubic_slice import degree_slice
+    from pfaffian_slice import pfaffian_slice
+    current, offset, columns = F, 0, [1 << i for i in range(F.n)]
+    steps = []
+    while status == "OUTSIDE":
+        step = pfaffian_slice(current, target)
+        method = "pfaffian"
+        if step is None:
+            step = degree_slice(current, target, degree)
+            method = "cubic" if degree == 3 else f"degree_{degree}"
+        if step is None:
+            break
+        point, basis = step
+        if point is None:
+            steps.append((method, "contradiction"))
+            status = "UNSAT"
+            break
+        steps.append((method, current.n-len(basis)))
+        reduced = QuadraticMap.interpolate(len(basis), current.m,
+                       lambda x: current.value(point ^ compose(x,basis)))
+        offset ^= compose(point, columns)
+        columns = [compose(b, columns) for b in basis]
+        current = reduced
+        status, local, _ = _solve_before_pfaffian(current, target)
+        if local is not None:
+            witness = offset ^ compose(local, columns)
+            if F.value(witness) != target:
+                raise ArithmeticError("quadratic slice failed original target")
+    if steps:
+        stats["coefficient_steps"] = steps
     return status, witness, stats
 
 

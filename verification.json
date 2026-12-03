@@ -26,7 +26,8 @@
     "AffineElimination": "239fbe55ec23f1f57785f5cba4914293bee42f150594175c94b65f18c4ea656f",
     "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58",
     "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7",
-    "NormContraction": "609a1cbef41f6ff2076657afc2e703705591b958ec2efb6cd34a0d6fa3165993"
+    "NormContraction": "609a1cbef41f6ff2076657afc2e703705591b958ec2efb6cd34a0d6fa3165993",
+    "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1076,6 +1077,38 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "PfaffianSlice.decomposable_pfaffian": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PfaffianSlice.congruence_diagonal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PfaffianSlice.diagonal_code_vanish": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PfaffianSlice.block_fiber": [
+      "Quot.sound",
+      "propext"
+    ],
+    "PfaffianSlice.hidden_local_consequences": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PfaffianSlice.nine_singleton": [
+      "propext"
+    ],
+    "PfaffianSlice.nine_cubic_pivots": [
+      "propext"
+    ],
+    "PfaffianSlice.nine_pfaffian_pivots": [
+      "propext"
     ]
   },
   "experiments": {
@@ -1098,6 +1131,7 @@
     "check_signed_bounds.py": "matched",
     "check_collective_projection.py": "matched",
     "check_high_rank_padding.py": "matched",
-    "check_norm_contraction.py": "matched"
+    "check_norm_contraction.py": "matched",
+    "check_pfaffian_slice.py": "matched"
   }
 }

@@ -97,3 +97,5 @@ The Lean file checks the clean-mask rigidity, the whole coupled self-adjoint rig
     python verify.py --report verification.json
 
 **Next proof obligation.** Recover target-forced restrictions when the full polar pencil has only scalar self-adjoints. One concrete test is to identify the clean norm-output combinations among independent rows whose mixed terms prevent a projector from commuting with the whole pencil. Any candidate then faces the same joint fiber certificate and the same polynomial total-work requirement. Even perfect recovery of all such norms would return an arbitrary residual SAT problem. An unrestricted decision theorem must also force progress there.
+
+The subsequent [Pfaffian construction](PFAFFIAN-SLICES.md) recovers the full target coset on the 35-variable example and proves a recognition theorem for multiple incomplete Frobenius masks.

@@ -1,0 +1,97 @@
+{
+  "arbitrary": {
+    "truth_tables": 100,
+    "pfaffian_steps": 0,
+    "cubic_steps": 50
+  },
+  "former_miss": {
+    "variables": 35,
+    "outputs": 25,
+    "target": 14878209,
+    "models": [
+      708229724,
+      10172641259,
+      19227518858
+    ],
+    "witness": 708229724,
+    "removed": 32
+  },
+  "masks": {
+    "hidden": [
+      {
+        "degree": 4,
+        "shifts": [
+          1
+        ],
+        "mask_dimensions": [
+          3
+        ],
+        "positive": true
+      },
+      {
+        "degree": 4,
+        "shifts": [
+          1
+        ],
+        "mask_dimensions": [
+          3
+        ],
+        "positive": false
+      },
+      {
+        "degree": 8,
+        "shifts": [
+          1,
+          3
+        ],
+        "mask_dimensions": [
+          7,
+          6
+        ],
+        "positive": true
+      },
+      {
+        "degree": 8,
+        "shifts": [
+          1,
+          3
+        ],
+        "mask_dimensions": [
+          7,
+          6
+        ],
+        "positive": false
+      }
+    ],
+    "full_mask_diagonal": 8
+  },
+  "gadgets": [
+    {
+      "variables": 7,
+      "control_zeros": [
+        0
+      ],
+      "pfaffian_rank": 28,
+      "cubic_leading_rank": 35,
+      "sufficient_degree": 3,
+      "disguised_signed_targets": 2
+    },
+    {
+      "variables": 9,
+      "control_zeros": [
+        0
+      ],
+      "pfaffian_rank": 36,
+      "cubic_leading_rank": 72,
+      "sufficient_degree": 4,
+      "disguised_signed_targets": 2
+    }
+  ],
+  "unresolved": {
+    "variables": 24,
+    "outputs": 18,
+    "target": 211615,
+    "known_witness": 11718426,
+    "degree_four_solver": "OUTSIDE"
+  }
+}

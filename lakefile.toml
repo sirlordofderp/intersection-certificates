@@ -8,6 +8,7 @@ defaultTargets = [
   "QuadraticWitness",
   "HighRankPadding",
   "NormContraction",
+  "PfaffianSlice",
 ]
 
 [[require]]
@@ -116,4 +117,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "NormContraction"
+srcDir = "research"
+
+[[lean_lib]]
+name = "PfaffianSlice"
 srcDir = "research"

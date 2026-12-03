@@ -243,7 +243,8 @@ def coupled():
     witness = _coordinates(c)(5 ^ shift)
     check(H.value(witness) == y and compose(witness,c) ^ shift == 5)
     check(len(_operator_space(H)) == 1 and forced_slice(H,y) is None)
-    status, x, _ = solve(H,y)
+    from quadratic_witness import _solve_before_pfaffian
+    status, x, _ = _solve_before_pfaffian(H,y)
     check(status == "OUTSIDE" and x is None)
     return dict(small_adjoints=dimension, small_minimum_rank=min(ranks), small_scalars=len(ranks),
                 variables=H.n, outputs=H.m, target=y, witness=witness, original_witness=5,
