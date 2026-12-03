@@ -16,7 +16,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "ParityDecision", "AffineShortfall", "OrderedAffine", "ReciprocalHull",
            "DirectedProbe", "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit",
            "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
-           "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding")
+           "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding", "NormContraction")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -37,6 +37,7 @@ EXPERIMENTS = {
     "check_signed_bounds.py": "signed-bound-experiments.json",
     "check_collective_projection.py": "collective-projection-experiments.json",
     "check_high_rank_padding.py": "high-rank-padding-experiments.json",
+    "check_norm_contraction.py": "norm-contraction-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 

@@ -1,0 +1,95 @@
+{
+  "norm_fibers": {
+    "singleton": 96,
+    "multiple": 928,
+    "empty": 0
+  },
+  "arbitrary": {
+    "trials": 240,
+    "recognized": 0
+  },
+  "false_centers": {
+    "rejected_corruptions": 9
+  },
+  "masks": {
+    "disguised_systems": 40,
+    "padding_degrees": [
+      4,
+      8
+    ],
+    "includes_all_outputs_masked": true
+  },
+  "other_degrees": [
+    {
+      "field_degree": 3,
+      "mask_cases": 3
+    },
+    {
+      "field_degree": 6,
+      "mask_cases": 3
+    }
+  ],
+  "repeated": {
+    "variables": 26,
+    "removed": [
+      16,
+      8
+    ],
+    "residual_variables": 2,
+    "models": 1
+  },
+  "signed": [
+    {
+      "clauses": 3,
+      "original_models": [
+        3
+      ],
+      "solver": "SAT"
+    },
+    {
+      "clauses": 4,
+      "original_models": [],
+      "solver": "UNSAT"
+    }
+  ],
+  "former_misses": [
+    {
+      "variables": 36,
+      "outputs": 20,
+      "target": 317513,
+      "original_target": 0,
+      "previous": "OUTSIDE",
+      "result": "SAT",
+      "witness": 33415013668,
+      "original_witness": 10,
+      "removed": [
+        32
+      ]
+    },
+    {
+      "variables": 36,
+      "outputs": 20,
+      "target": 194858,
+      "original_target": 4,
+      "previous": "OUTSIDE",
+      "result": "UNSAT",
+      "witness": null,
+      "original_witness": null,
+      "removed": [
+        32
+      ]
+    }
+  ],
+  "new_boundary": {
+    "small_adjoints": 1,
+    "small_minimum_rank": 6,
+    "small_scalars": 255,
+    "variables": 35,
+    "outputs": 25,
+    "target": 14878209,
+    "witness": 708229724,
+    "original_witness": 5,
+    "guaranteed_minimum_rank": 30,
+    "solver": "OUTSIDE"
+  }
+}

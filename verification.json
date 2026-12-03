@@ -25,7 +25,8 @@
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
     "AffineElimination": "239fbe55ec23f1f57785f5cba4914293bee42f150594175c94b65f18c4ea656f",
     "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58",
-    "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7"
+    "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7",
+    "NormContraction": "609a1cbef41f6ff2076657afc2e703705591b958ec2efb6cd34a0d6fa3165993"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1029,6 +1030,52 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "NormContraction.determinant_shape": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.trace_twist_faithful": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.clean_mask_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.separating_derivation": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.translated_norm_fiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.two_pin_rigidity": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.pad_action_descends": [
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.coupled_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.basis_pair_separates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "NormContraction.normalized_images": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1050,6 +1097,7 @@
     "check_quadratic_witness.py": "matched",
     "check_signed_bounds.py": "matched",
     "check_collective_projection.py": "matched",
-    "check_high_rank_padding.py": "matched"
+    "check_high_rank_padding.py": "matched",
+    "check_norm_contraction.py": "matched"
   }
 }

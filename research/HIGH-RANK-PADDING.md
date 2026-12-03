@@ -1,5 +1,7 @@
 # Encoding arbitrary SAT with almost full polar rank
 
+The [subsequent contraction theorem](NORM-CONTRACTION.md) recovers the hidden source directions and affine offset from the coefficients of this construction. A modified construction preserves the same polar-rank promises while destroying the nontrivial simultaneous self-adjoints used for recovery.
+
 **Theorem.** Fix $0<\varepsilon\le1$. There is a deterministic polynomial-time, witness-preserving reduction from unrestricted signed CNF-SAT to a prescribed target of a binary quadratic map on $N$ variables with $M$ outputs. Every nonzero linear combination of its output equations has polar rank $r$ satisfying **both**
 $$
  r\ \ge\ N-N^\varepsilon,\qquad r\ \ge\ 2M-M^\varepsilon .

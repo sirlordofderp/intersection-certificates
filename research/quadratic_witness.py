@@ -227,8 +227,8 @@ def flat_presentation(F, target, budget):
     return None if deferred else clauses
 
 
-def _solve_before_guarded_projection(F, target):
-    status, witness, stats = algebraic_search(F, target)
+def _solve_before_guarded_projection(F, target, initial=None):
+    status, witness, stats = algebraic_search(F, target) if initial is None else initial
     if status != "OUTSIDE":
         return status, witness, stats
     clauses, deferred = _partition_flats(F, target, (F.n+F.m+1)**2)
@@ -256,8 +256,8 @@ def _solve_before_guarded_projection(F, target):
     return status, witness, stats
 
 
-def solve(F, target):
-    status, witness, stats = _solve_before_guarded_projection(F, target)
+def _solve_before_norm_contraction(F, target, initial=None):
+    status, witness, stats = _solve_before_guarded_projection(F, target, initial)
     if status == "OUTSIDE":
         from guarded_projection import guarded_solve, joint_product, map_rows, product_probe
         status, witness, projection = guarded_solve(F.n, map_rows(F, target))
@@ -270,6 +270,25 @@ def solve(F, target):
             stats["joint_product"] = chart
         if witness is not None and F.value(witness) != target:
             raise ArithmeticError("guarded projection failed original target")
+    return status, witness, stats
+
+
+def solve(F, target):
+    initial = algebraic_search(F, target)
+    if initial[0] != "OUTSIDE":
+        return initial
+    from norm_contraction import contract
+    residual, offset, columns, removed = contract(F, target)
+    if removed:
+        status, y, details = _solve_before_norm_contraction(residual, target)
+        if status != "OUTSIDE":
+            witness = None if y is None else offset ^ compose(y, columns)
+            if witness is not None and F.value(witness) != target:
+                raise ArithmeticError("norm contraction failed original target")
+            return status, witness, dict(initial[2], norm_contraction=dict(removed=removed, residual=details))
+    status, witness, stats = _solve_before_norm_contraction(F, target, initial)
+    if removed:
+        stats["norm_contraction"] = dict(removed=removed, residual=details)
     return status, witness, stats
 
 

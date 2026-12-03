@@ -49,3 +49,23 @@ def high_rank_padding(F, target, *, half_degree=None):
     pairs = {p: a << s for p, a in F.pairs.items()}
     pairs.update({(i+F.n, j+F.n): a for (i, j), a in pad.pairs.items()})
     return QuadraticMap(F.n+2*s, F.m+s, F.constant << s, linear, pairs), target << s
+
+
+def coupled_padding(F, target, *, half_degree=None):
+    """Preserve the target fiber while forcing every common self-adjoint to be scalar."""
+    if target < 0 or target.bit_length() > F.m:
+        raise ValueError("invalid quadratic target")
+    masks = F.m + 1 + 2*F.n
+    s = half_degree if half_degree is not None else 1 << (max(4, masks)-1).bit_length()
+    if s < 4:
+        raise ValueError("coupled padding requires field degree at least four")
+    # One clean nonzero trace mask fixes the action on the pad quotient.
+    # Each source coordinate then couples to two independent pad coordinates.
+    extra = QuadraticMap(F.n, masks, F.constant, F.linear, F.pairs)
+    G, goal = high_rank_padding(extra, target, half_degree=s)
+    pairs = G.pairs.copy()
+    for i in range(F.n):
+        bit = s + F.m + 1 + 2*i
+        pairs[i, F.n] = 1 << bit
+        pairs[i, F.n+s] = 1 << (bit+1)
+    return QuadraticMap(G.n, G.m, G.constant, G.linear, pairs), goal

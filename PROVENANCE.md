@@ -23,6 +23,8 @@ The maintainer has licensed the original contributions in this repository under 
 
 ## Evidence and review
 
+Under the maintainer's research directive, Codex developed the hidden norm contraction and its coupled obstruction, implemented the solver, and compared it against the previous solver and independent truth tables. The note credits the established uses of tensor adjoints and derivations. The whole coupled self-adjoint rigidity theorem and the central fiber identity were checked in Lean. The classification of derivation outputs and the end-to-end cost analysis have written proofs open to independent review. [Norm contraction](research/NORM-CONTRACTION.md)
+
 While investigating prescribed targets with no low-rank output combination, Codex developed a witness-preserving rank-padding reduction under the maintainer's direction. Its cross terms use a classical linearized-polynomial rank code. The note attributes this ingredient, supplies the exact target-fiber argument and states the scope of the Lean and computational checks. Historical priority for the combined reduction remains open. [High-rank padding](research/HIGH-RANK-PADDING.md)
 
 Under the maintainer's research directive, Codex developed the collective-redundancy reduction, analyzed projections of the binary inner product, implemented guarded and product-based recovery, and constructed the positive instances used to falsify successive generalizations. The note attributes classical quadratic-form and SAT preprocessing techniques and identifies the eight Lean-checked statements. The full classification, recognition and complexity proofs are available for independent review. [Collective projection research](research/COLLECTIVE-PROJECTION.md)
