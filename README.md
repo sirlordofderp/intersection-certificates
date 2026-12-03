@@ -1,5 +1,15 @@
 # Intersection certificates and affine SAT
 
+## Current operating belief
+
+**Our current upper bound for the deterministic signed-CNF solver is $O((L+2)^{29})$ bit operations to return one of three answers.** Here $L$ is the bit length of the original formula. `SAT` comes with a satisfying assignment checked against that formula. `UNSAT` establishes that no assignment satisfies it. `OUTSIDE` means the procedure finished with the question unresolved. The bound includes compilation, unsuccessful attempts, and witness recovery and checking when applicable. It comes from a written worst-case cost analysis. Lean verifies the individual mathematical results identified in the research notes. [Current bit-cost analysis](research/PFAFFIAN-SLICES.md#5-cost-and-verification)
+
+For an arbitrary quadratic map supplied directly, the corresponding bound is $O((N+M+2)^{61})$ for $N$ input bits and $M$ output bits, with the same three outcomes. The earlier exponents 60 and 240 came from costing an earlier quadratic procedure and composing it with the signed compiler. **The project has established no polynomial upper bound for always deciding unrestricted SAT.** One guaranteed way to finish after `OUTSIDE` is to check all assignments of the $n$ active variables. That gives a complete bound of $O((L+2)^{29}) + 2^n\operatorname{poly}(L)$ bit operations. [Earlier bound derivation](research/SIGNED-BOUND-AUDIT.md#bit-cost-audit)
+
+**Our working hypothesis** is that a deterministic transformation can preserve at least one recoverable witness whenever one exists, preserve unsatisfiability, and make enough progress to finish in polynomial total time. On our 24-variable benchmark, 25 of the 72 solutions are affinely independent, so every proper affine slice loses at least one solution. The open question is how to choose a viable branch or summarize several branches without paying for an exponential search. The exponent for a method that achieves this remains open. [Full-span theorem and witness certificate](research/FULL-SPAN-TARGET.md)
+
+## Research results
+
 **SAT can stay hard even when its solutions span the whole space.** We give a reduction to ordinary 3-CNF, and another to quadratic equations of individual polar rank at most two, where every satisfiable output has full affine span. The unresolved dense 24-variable benchmark exhibits the same obstruction: its 72 solutions include 25 affinely independent witnesses. Every proper affine slice discards at least one. [Proofs, witness certificate and verification](research/FULL-SPAN-TARGET.md)
 
 **A hidden norm can survive even when its earlier recognition test fails.** Four-index Pfaffians recover the full three-dimensional search space of the previous 35-variable obstruction and all three genuine solutions. The recognition theorem allows arbitrarily many source couplings. A second construction encodes arbitrary SAT in systems where the Pfaffian and cubic tests both give no information. Degree four recovers every forced padding bit in that construction, even in hidden coordinates. A known positive 24-variable target still defeats the combined solver. [Theorems, costs and counterexamples](research/PFAFFIAN-SLICES.md)
@@ -10,7 +20,7 @@
 
 Can a solver keep all feasible witnesses when incomparable forbidden regions proliferate? Exact collective redundancy is coNP-complete even for codimension-two flats. For a family requiring exponentially many flats, one affine guard and one quadratic equation describe every projection exactly. The new target-specific solver recovers the previous 24-variable miss, including a version with a second prescribed bit and hidden coordinates. A different positive input exposes the limit of low-rank search. [Proofs, bounds, and replayable cases](research/COLLECTIVE-PROJECTION.md)
 
-A seven-variable signed CNF with 29 models made the previous solver return `OUTSIDE`. Removing contained forbidden regions recovers a checked model at the same budget. A direct bit count gives $O((L+2)^{28})$ for the signed-CNF procedure, including inconclusive exits. Completeness remains open. [Counterexample, repair and bound audit](research/SIGNED-BOUND-AUDIT.md)
+A seven-variable signed CNF with 29 models made the previous solver return `OUTSIDE`. Removing contained forbidden regions recovers a checked model at the same budget. A direct bit count gave $O((L+2)^{28})$ for the signed-CNF procedure at that checkpoint, including inconclusive exits. [Counterexample, repair and bound audit](research/SIGNED-BOUND-AUDIT.md)
 
 The [roadmap to unrestricted SAT](research/ROADMAP-TO-UNRESTRICTED-SAT.md) audits the signed-CNF reduction, explains why every compiler row fits the flat-conversion budget, and identifies the missing polynomial bound for successive eliminations.
 
