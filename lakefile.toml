@@ -6,6 +6,7 @@ defaultTargets = [
   "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation", "FaceProbe",
   "AffineElimination",
   "QuadraticWitness",
+  "HighRankPadding",
 ]
 
 [[require]]
@@ -106,4 +107,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "QuadraticWitness"
+srcDir = "research"
+
+[[lean_lib]]
+name = "HighRankPadding"
 srcDir = "research"

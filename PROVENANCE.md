@@ -23,6 +23,8 @@ The maintainer has licensed the original contributions in this repository under 
 
 ## Evidence and review
 
+While investigating prescribed targets with no low-rank output combination, Codex developed a witness-preserving rank-padding reduction under the maintainer's direction. Its cross terms use a classical linearized-polynomial rank code. The note attributes this ingredient, supplies the exact target-fiber argument and states the scope of the Lean and computational checks. Historical priority for the combined reduction remains open. [High-rank padding](research/HIGH-RANK-PADDING.md)
+
 Under the maintainer's research directive, Codex developed the collective-redundancy reduction, analyzed projections of the binary inner product, implemented guarded and product-based recovery, and constructed the positive instances used to falsify successive generalizations. The note attributes classical quadratic-form and SAT preprocessing techniques and identifies the eight Lean-checked statements. The full classification, recognition and complexity proofs are available for independent review. [Collective projection research](research/COLLECTIVE-PROJECTION.md)
 
 Under the maintainer's direction, Codex searched signed inputs, minimized and replayed the counterexample, implemented the signed containment rescue and audited the direct bit bound. Subsumption has a long history in SAT. The note attributes that prior work and identifies the two new Lean-checked statements and the separate written cost analysis. [Signed bound audit](research/SIGNED-BOUND-AUDIT.md)

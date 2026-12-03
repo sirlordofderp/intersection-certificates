@@ -24,7 +24,8 @@
     "WeightedEvaluation": "90d4b43f579b6d9464ec336ab10f9b8df5224229f51ab75c3d3e5c80d019a3c1",
     "FaceProbe": "aad40708e3ee8468c6be475d9529c5a608923721224ec443d21eeb972de53d91",
     "AffineElimination": "239fbe55ec23f1f57785f5cba4914293bee42f150594175c94b65f18c4ea656f",
-    "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58"
+    "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58",
+    "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -984,6 +985,50 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "HighRankPadding.norm_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.padded_fiber": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.pad_polar": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.norm_direction_onto": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.trace_radical": [
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.binomial_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.four_radical_points": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.pad_polar_radical_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "HighRankPadding.norm_pencil_padding": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1004,6 +1049,7 @@
     "check_affine_elimination.py": "matched",
     "check_quadratic_witness.py": "matched",
     "check_signed_bounds.py": "matched",
-    "check_collective_projection.py": "matched"
+    "check_collective_projection.py": "matched",
+    "check_high_rank_padding.py": "matched"
   }
 }

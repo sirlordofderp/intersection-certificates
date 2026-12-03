@@ -1,0 +1,69 @@
+{
+  "fields": [
+    {
+      "degree": 2,
+      "tested_triples": 64
+    },
+    {
+      "degree": 4,
+      "tested_triples": 4096
+    }
+  ],
+  "pencils": [
+    {
+      "half_degree": 2,
+      "scalars": 15,
+      "polar_ranks": {
+        "4": 6,
+        "2": 9
+      }
+    },
+    {
+      "half_degree": 4,
+      "scalars": 255,
+      "polar_ranks": {
+        "8": 30,
+        "6": 225
+      }
+    },
+    {
+      "half_degree": 8,
+      "scalars": 65535,
+      "polar_ranks": {
+        "16": 510,
+        "14": 65025
+      }
+    }
+  ],
+  "fibers": {
+    "maps": 256,
+    "prescribed_targets": 1024,
+    "total_witnesses": 1024,
+    "missing_targets": 324
+  },
+  "signed": [
+    {
+      "clauses": 7,
+      "original_models": [
+        7
+      ],
+      "extended_models": [
+        71
+      ],
+      "padding_bits": 32,
+      "min_polar_rank": 30
+    },
+    {
+      "clauses": 8,
+      "original_models": [],
+      "extended_models": [],
+      "padding_bits": 32,
+      "min_polar_rank": 30
+    }
+  ],
+  "hidden": {
+    "directions": 2048,
+    "old_subspace_size": 8,
+    "threshold": 4
+  }
+}

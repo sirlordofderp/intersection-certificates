@@ -1,5 +1,7 @@
 # Intersection certificates and affine SAT
 
+**Arbitrary SAT can be encoded with almost full quadratic rank.** For any fixed positive exponent $\varepsilon\le 1$, a polynomial-time reduction preserves each witness exactly once and makes every nonzero combination of output equations have polar rank at least $N-N^\varepsilon$ on $N$ variables. It simultaneously guarantees rank at least $2M-M^\varepsilon$ for $M$ prescribed outputs. This identifies a limit on strategies that need a low-rank equation before they can proceed. [The reduction, its proof and verified scope](research/HIGH-RANK-PADDING.md)
+
 Can a solver keep all feasible witnesses when incomparable forbidden regions proliferate? Exact collective redundancy is coNP-complete even for codimension-two flats. For a family requiring exponentially many flats, one affine guard and one quadratic equation describe every projection exactly. The new target-specific solver recovers the previous 24-variable miss, including a version with a second prescribed bit and hidden coordinates. A different positive input exposes the limit of low-rank search. [Proofs, bounds, and replayable cases](research/COLLECTIVE-PROJECTION.md)
 
 A seven-variable signed CNF with 29 models made the previous solver return `OUTSIDE`. Removing contained forbidden regions recovers a checked model at the same budget. A direct bit count gives $O((L+2)^{28})$ for the signed-CNF procedure, including inconclusive exits. Completeness remains open. [Counterexample, repair and bound audit](research/SIGNED-BOUND-AUDIT.md)

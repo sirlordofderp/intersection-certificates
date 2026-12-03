@@ -6,6 +6,8 @@ The solver decides the earlier 24-variable obstruction and a version with anothe
 
 ## 1. The cost of recognizing collective redundancy
 
+A subsequent general reduction shows that arbitrary SAT can have almost full polar rank in every nonzero output combination. This strengthens the finite obstruction in Section 6. [Rank-padding theorem](HIGH-RANK-PADDING.md)
+
 **Proposition.** Given a named flat $T$ and a family of flats $F_i$ over $\mathbb F_2$, deciding $T\subseteq\bigcup_i F_i$ is coNP-complete even with all of the following promises. Every flat (including $T$) has codimension two, all are pairwise incomparable, their defining normals have Hamming weight at most two, and a point outside the entire union including $T$ can be supplied. For nonempty flats of codimension at most one the problem is polynomial.
 
 **Proof.** A point in $T$ outside every $F_i$ certifies noncoverage. For hardness start with signed 3-SAT with three distinct variables per clause. This usual restriction follows by deleting tautologies, shortening repetitions and padding shorter clauses with all sign choices on fresh variables. Introduce a switch $s$ and an unused bit $e$. For each clause with false-literal bits $u,v,w$, require $g=uv$, $h=gw$ with fresh gates, and forbid $s=h=1$. A false-literal bit is an input coordinate or its complement. For any gate $g=uv$ the violations are the two flats
