@@ -9,6 +9,7 @@ defaultTargets = [
   "HighRankPadding",
   "NormContraction",
   "PfaffianSlice",
+  "FullSpanTarget",
 ]
 
 [[require]]
@@ -121,4 +122,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "PfaffianSlice"
+srcDir = "research"
+
+[[lean_lib]]
+name = "FullSpanTarget"
 srcDir = "research"

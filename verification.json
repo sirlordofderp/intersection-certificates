@@ -27,7 +27,8 @@
     "QuadraticWitness": "b8003fe2d98da0793789178089e3eb0f218116aaf6b322b3bd46ce4783179b58",
     "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7",
     "NormContraction": "609a1cbef41f6ff2076657afc2e703705591b958ec2efb6cd34a0d6fa3165993",
-    "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705"
+    "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705",
+    "FullSpanTarget": "02f4f88b990287d324a828fe09703ea944fa503318d2d57946b6a927d7c8013c"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1109,6 +1110,27 @@
     ],
     "PfaffianSlice.nine_pfaffian_pivots": [
       "propext"
+    ],
+    "FullSpanTarget.coefficient_unique": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullSpanTarget.selected_graphs_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullSpanTarget.toggles_descend": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "FullSpanTarget.dense_witness_table": [
+      "propext"
+    ],
+    "FullSpanTarget.dense_affine_pivots": [
+      "propext"
     ]
   },
   "experiments": {
@@ -1132,6 +1154,7 @@
     "check_collective_projection.py": "matched",
     "check_high_rank_padding.py": "matched",
     "check_norm_contraction.py": "matched",
-    "check_pfaffian_slice.py": "matched"
+    "check_pfaffian_slice.py": "matched",
+    "check_full_span_target.py": "matched"
   }
 }

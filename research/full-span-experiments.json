@@ -1,0 +1,45 @@
+{
+  "reductions": {
+    "exhaustive_targets": 60,
+    "signed_nonempty": [
+      false,
+      true
+    ]
+  },
+  "signed_cnf": {
+    "exhaustive_formulas": 28
+  },
+  "dense": {
+    "target": 211615,
+    "assignments_checked": 16777216,
+    "models": 72,
+    "affine_dimension": 24,
+    "independent_witnesses": [
+      126244,
+      381522,
+      437098,
+      570671,
+      1050294,
+      1223736,
+      1331231,
+      1494475,
+      1516461,
+      2112747,
+      2352327,
+      2481469,
+      2710615,
+      2903627,
+      2926940,
+      3477704,
+      4072846,
+      4270037,
+      4518166,
+      5130899,
+      5863845,
+      5965508,
+      6097299,
+      6380909,
+      8452631
+    ]
+  }
+}
