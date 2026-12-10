@@ -32,7 +32,8 @@
     "LocalSelector": "cbc237c3bd87af795195bcc279a83e1a6fc394b2754c212e23b1703e2c9b6ce1",
     "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f",
     "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7",
-    "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6"
+    "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6",
+    "SwitchedPencil": "60bd1055d4244460803e0e676811289604718e6c429489f8288097ba5bc1f64c"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1230,6 +1231,29 @@
     ],
     "ParityRetraction.common_directions_table": [
       "propext"
+    ],
+    "SwitchedPencil.ordered_factorization": [
+      "propext"
+    ],
+    "SwitchedPencil.transport_span": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SwitchedPencil.probe_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SwitchedPencil.concatenate_spans": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SwitchedPencil.ternary_restrictions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1261,6 +1285,7 @@
     "check_spin_gram.py": "matched",
     "check_template_transfer.py": "matched",
     "check_boolean_flat.py": "matched",
-    "check_parity_retraction.py": "matched"
+    "check_parity_retraction.py": "matched",
+    "check_switched_pencil.py": "matched"
   }
 }

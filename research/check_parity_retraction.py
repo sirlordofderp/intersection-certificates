@@ -159,7 +159,7 @@ def profiles():
         block = tuple(sorted(rng.sample(range(1, 7), 3)))
         reps = block_representatives(formula, block)
         models = {w for w in range(64) if holds(formula, w)}
-        state, answer = solve_profiles(formula, 2)
+        state, answer = solve_profiles(formula, 2, switched=False)
         if state == "SAT":
             assert holds(formula, sum(1 << (i-1) for i, v in answer.items() if v))
         if state == "UNSAT":
@@ -209,7 +209,7 @@ def profiles():
         for signs in product((-1,1), repeat=4):
             if signs.count(-1) % 2:
                 hamming.append(tuple(i*s for i,s in zip(support, signs)))
-    assert holds(hamming, 0) and solve_profiles(hamming, 2) == ("OUTSIDE", None)
+    assert holds(hamming, 0) and solve_profiles(hamming, 2, switched=False) == ("OUTSIDE", None)
     return dict(source_formulas=180, successful_candidate_blocks=tested,
                 exhaustive_lifts=passed, encoded_variables=[20, len(active)],
                 two_bit_hamming_exit="OUTSIDE")

@@ -14,6 +14,7 @@ defaultTargets = [
   "TailCover",
   "SpinGram",
   "ParityRetraction",
+  "SwitchedPencil",
 ]
 
 [[require]]
@@ -146,4 +147,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "ParityRetraction"
+srcDir = "research"
+
+[[lean_lib]]
+name = "SwitchedPencil"
 srcDir = "research"

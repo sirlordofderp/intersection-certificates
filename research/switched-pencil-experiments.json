@@ -1,0 +1,33 @@
+{
+  "signed": {
+    "SAT": 259,
+    "UNSAT": 132,
+    "OUTSIDE": 114
+  },
+  "matrices": {
+    "singular_families": 95,
+    "exhaustive_probes": 442
+  },
+  "read_twice": {
+    "formulas": 40,
+    "evaluations": 11742
+  },
+  "crossing": {
+    "random_tapes": 400,
+    "simultaneously_open": 96,
+    "maximum_component": 1
+  },
+  "ternary": {
+    "exact_tapes": 500,
+    "arbitrary_read_controls": 120,
+    "fixed_reset_cases": 2
+  },
+  "benchmark": {
+    "signed_variables": 66,
+    "signed_rows": 248,
+    "prefix_degree": 70,
+    "affine_projection_rescue": 66,
+    "positive_stall_variables": 91,
+    "previous_hamming_exit": "SAT"
+  }
+}

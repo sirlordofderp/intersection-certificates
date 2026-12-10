@@ -90,11 +90,26 @@ def find_step(clauses, bound=10):
     return None
 
 
-def solve_profiles(clauses, bound=10):
+def solve_profiles(clauses, bound=10, *, switched=True):
     """Return a checked signed witness, a contradiction, or OUTSIDE on a stall."""
     original = [tuple(c) for c in clauses]
     if any(t == 0 for c in original for t in c):
         raise ValueError("literal zero")
+    if not 1 <= bound <= 10:
+        raise ValueError("block search bound must lie in 1..10")
+    if switched:
+        from switched_pencil import solve_switched
+        state, model = solve_switched(original)
+        if state != "OUTSIDE":
+            return state, model
+        from ternary_transfer import solve_fourier
+        state, model = solve_fourier(original)
+        if state != "OUTSIDE":
+            return state, model
+        from read_twice_network import solve_tape
+        state, model = solve_tape(original)
+        if state != "OUTSIDE":
+            return state, model
     names = sorted({abs(t) for c in original for t in c})
     index = {v: i+1 for i, v in enumerate(names)}
     formula = [tuple(index[abs(t)] if t > 0 else -index[-t] for t in c) for c in original]
