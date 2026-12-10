@@ -1,5 +1,7 @@
 # Preserving global feasibility through a family of 2-SAT tests
 
+The subsequent [joint failure study](JOINT-FAILURES.md) implements the global parity test proposed here. It settles the matching regression below, and gives a new explicit limit.
+
 The [quadratic selector construction](LOCAL-SELECTORS.md) preserves witnesses but can leave too many clauses active. There is another exact representation for signed 3-CNF that uses only a shared binary formula and choices between pairs of short clauses. It lets us determine which part of the computation retains the full difficulty of SAT.
 
 ## Projection, decision and recovery

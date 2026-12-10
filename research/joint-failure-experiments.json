@@ -1,0 +1,50 @@
+{
+  "exhaustive_signed": {
+    "UNSAT": 202,
+    "SAT": 98
+  },
+  "prisms": [
+    {
+      "vertices": 6,
+      "clauses": 24,
+      "samples": 34,
+      "certificate_size": 24
+    },
+    {
+      "vertices": 10,
+      "clauses": 40,
+      "samples": 56,
+      "certificate_size": 40
+    },
+    {
+      "vertices": 16,
+      "clauses": 64,
+      "samples": 89,
+      "certificate_size": 64
+    }
+  ],
+  "matching": [
+    {
+      "status": "UNSAT",
+      "reason": "constant parity",
+      "samples": 8
+    },
+    {
+      "status": "SAT",
+      "reason": "sample",
+      "samples": 8
+    }
+  ],
+  "five_bit_threshold": [
+    {
+      "copies": 1,
+      "rank": 20,
+      "samples": 26
+    },
+    {
+      "copies": 3,
+      "rank": 60,
+      "samples": 76
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+The [joint failure study](JOINT-FAILURES.md) completes the first experiment on global affine consequences. It resolves the positive and negative matching controls and all odd-charge instances in the specified parity-graph encoding. A fixed-degree multiplier extension faces a transferred Nullstellensatz degree lower bound. The next test should change the type of global invariant and retain both parity and cardinality controls.
+
 The [selector study](LOCAL-SELECTORS.md) constructs an image preserving every extendible common boundary and identifies a coNP-completeness barrier for global fixed-degree selection. The [2-SAT projection study](TAIL-COVERS.md) gives a second exact representation, closes the seven-variable positive regression and shows that joint compatibility still encodes SAT on a matching graph. These results move the next experiment from witness coverage alone to finding and using global relations among the choices.
 
 The [computer science review and quadratic decoder test](COMPUTATIONAL-ROUTES.md) gives an exact way to finish inside a supplied decoder image when only logarithmically many clauses can fail there. The next discovery task is to construct such images while preserving a global witness.

@@ -30,7 +30,7 @@
     "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705",
     "FullSpanTarget": "41c557515019a7c0155e95f855c2d0a54c771596c8467c15b854833b03f724c7",
     "LocalSelector": "cbc237c3bd87af795195bcc279a83e1a6fc394b2754c212e23b1703e2c9b6ce1",
-    "TailCover": "365b2faa53c331f1cc1b664293ecae458e46bfd525b6628a9eded946282356c5"
+    "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1159,7 +1159,12 @@
       "Quot.sound",
       "propext"
     ],
-    "TailCover.pairwise_cover_iff": []
+    "TailCover.pairwise_cover_iff": [],
+    "TailCover.joint_law_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
   },
   "experiments": {
     "check_experiments.py": "matched",
@@ -1185,6 +1190,7 @@
     "check_pfaffian_slice.py": "matched",
     "check_full_span_target.py": "matched",
     "check_local_selector.py": "matched",
-    "check_tail_cover.py": "matched"
+    "check_tail_cover.py": "matched",
+    "check_joint_failures.py": "matched"
   }
 }

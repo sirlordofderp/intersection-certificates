@@ -36,4 +36,26 @@ theorem pairwise_cover_iff {X V : Type*} (base : X → Prop)
     exact ⟨x,hb,fun u v e => (hit u v e).elim (fun h => Or.inl (ht u h))
       (fun h => Or.inr (ht v h))⟩
 
+/-- A linear law among any number of features expressed by incidence with
+feasible closures transfers from the anchor models to all model supports.
+The constant feature can be included by giving the empty anchor weight one. -/
+theorem joint_law_transfer {I J K : Type*} [DecidableEq I] [Ring K]
+    (anchors : Finset (Finset I)) (features : Finset J)
+    (c : J → K) (w : J → Finset I → K)
+    (sample : ∀ t ∈ anchors, (∑ j ∈ features, c j *
+      ∑ u ∈ anchors.filter (· ⊆ t), w j u) = 0)
+    (x : Finset I) : (∑ j ∈ features, c j *
+      ∑ u ∈ anchors.filter (· ⊆ x), w j u) = 0 := by
+  classical
+  have swap (t : Finset I) : (∑ j ∈ features, c j *
+      ∑ u ∈ anchors.filter (· ⊆ t), w j u) =
+      ∑ u ∈ anchors.filter (· ⊆ t), ∑ j ∈ features, c j * w j u := by
+    simp_rw [Finset.mul_sum]
+    exact Finset.sum_comm
+  rw [swap]
+  apply LocalSelector.anchor_samples_complete
+  intro t ht
+  rw [← swap]
+  exact sample t ht
+
 end TailCover
