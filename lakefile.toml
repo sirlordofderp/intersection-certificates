@@ -12,6 +12,7 @@ defaultTargets = [
   "FullSpanTarget",
   "LocalSelector",
   "TailCover",
+  "SpinGram",
 ]
 
 [[require]]
@@ -136,4 +137,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "TailCover"
+srcDir = "research"
+
+[[lean_lib]]
+name = "SpinGram"
 srcDir = "research"

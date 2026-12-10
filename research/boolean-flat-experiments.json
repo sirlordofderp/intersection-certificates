@@ -1,0 +1,20 @@
+{
+  "finite_measure_recoveries": 80,
+  "nonflat_at_equality": {
+    "reason": "nonflat",
+    "rank": 16,
+    "queries": 16,
+    "new_support": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "wide": {
+    "reason": "flat",
+    "rank": 10,
+    "queries": 820,
+    "dense_table_entries": 1271626
+  }
+}

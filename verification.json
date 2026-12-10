@@ -30,7 +30,8 @@
     "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705",
     "FullSpanTarget": "41c557515019a7c0155e95f855c2d0a54c771596c8467c15b854833b03f724c7",
     "LocalSelector": "cbc237c3bd87af795195bcc279a83e1a6fc394b2754c212e23b1703e2c9b6ce1",
-    "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f"
+    "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f",
+    "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1164,6 +1165,46 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "SpinGram.nae_square": [
+      "propext"
+    ],
+    "SpinGram.path_sum": [
+      "propext"
+    ],
+    "SpinGram.three_spin_overlap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.colour_of_no_walk": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.host_obstruction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.deleted_ports": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.finite_gram_positive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.independent_cube": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SpinGram.cube_rank_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1191,6 +1232,9 @@
     "check_full_span_target.py": "matched",
     "check_local_selector.py": "matched",
     "check_tail_cover.py": "matched",
-    "check_joint_failures.py": "matched"
+    "check_joint_failures.py": "matched",
+    "check_spin_gram.py": "matched",
+    "check_template_transfer.py": "matched",
+    "check_boolean_flat.py": "matched"
   }
 }

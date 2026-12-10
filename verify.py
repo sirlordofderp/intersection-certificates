@@ -17,7 +17,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "DirectedProbe", "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit",
            "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
            "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding", "NormContraction",
-           "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover")
+           "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover", "SpinGram")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -44,6 +44,9 @@ EXPERIMENTS = {
     "check_local_selector.py": "local-selector-experiments.json",
     "check_tail_cover.py": "tail-cover-experiments.json",
     "check_joint_failures.py": "joint-failure-experiments.json",
+    "check_spin_gram.py": "spin-gram-experiments.json",
+    "check_template_transfer.py": "template-transfer-experiments.json",
+    "check_boolean_flat.py": "boolean-flat-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
