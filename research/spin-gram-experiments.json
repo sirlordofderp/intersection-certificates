@@ -1,0 +1,51 @@
+{
+  "random_outcomes": {
+    "UNSAT": 388,
+    "SAT": 93,
+    "OUTSIDE": 19
+  },
+  "threshold": {
+    "variables": 5,
+    "pairs": 10,
+    "nullity": 0,
+    "method": "strict Gram bound",
+    "projected": true
+  },
+  "cycles": [
+    {
+      "variables": 5,
+      "pairs": 10,
+      "nullity": 1,
+      "method": "kernel witness",
+      "projected": false
+    },
+    {
+      "variables": 9,
+      "pairs": 18,
+      "nullity": 1,
+      "method": "kernel witness",
+      "projected": false
+    },
+    {
+      "variables": 18,
+      "pairs": 36,
+      "nullity": 1,
+      "method": "kernel witness",
+      "projected": false
+    }
+  ],
+  "five_vertex_graphs": 1024,
+  "colourable": 958,
+  "host_marginal_overlaps": 23200,
+  "expansions": [
+    {
+      "edges": 20,
+      "nae_triples": 129
+    },
+    {
+      "edges": 120,
+      "nae_triples": 1110
+    }
+  ],
+  "double_cover_variables": 40
+}

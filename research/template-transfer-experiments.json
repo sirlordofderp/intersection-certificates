@@ -1,0 +1,10 @@
+{
+  "template": {
+    "path_triples": 145,
+    "minimal_size": 40,
+    "port_patterns": 2,
+    "wired_variables": 385,
+    "wired_triples": 790
+  },
+  "equal_defect_distributions": 240
+}
