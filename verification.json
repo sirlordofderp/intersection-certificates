@@ -31,7 +31,8 @@
     "FullSpanTarget": "41c557515019a7c0155e95f855c2d0a54c771596c8467c15b854833b03f724c7",
     "LocalSelector": "cbc237c3bd87af795195bcc279a83e1a6fc394b2754c212e23b1703e2c9b6ce1",
     "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f",
-    "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7"
+    "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7",
+    "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1205,6 +1206,30 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "ParityRetraction.translation_on_discarded": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParityRetraction.no_affine_retraction": [
+      "Quot.sound",
+      "propext"
+    ],
+    "ParityRetraction.no_retraction_of_small_overlaps": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ParityRetraction.realized_exchange": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "ParityRetraction.quadratic_symbol_table": [
+      "propext"
+    ],
+    "ParityRetraction.common_directions_table": [
+      "propext"
     ]
   },
   "experiments": {
@@ -1235,6 +1260,7 @@
     "check_joint_failures.py": "matched",
     "check_spin_gram.py": "matched",
     "check_template_transfer.py": "matched",
-    "check_boolean_flat.py": "matched"
+    "check_boolean_flat.py": "matched",
+    "check_parity_retraction.py": "matched"
   }
 }

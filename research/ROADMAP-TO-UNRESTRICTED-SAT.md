@@ -1,5 +1,9 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+## What the substitution experiment established
+
+The [parity retraction study](PARITY-RETRACTIONS.md) rules out every affine pointwise retraction for all 48 coordinate pins on the dense target and gives an arbitrary-SAT encoding with the same obstruction for every nonzero parity. A nonlinear repair works there. The constructive transversal criterion also handles simultaneous prescribed parities whose number grows with the input. A separate signed preprocessor discovers small blocks with at most two sufficient residual clause sets. Polynomially constructible distance examples defeat all bounded-movement repairs, including adaptive nonlinear maps. For the next run, test whether a globally acting repair can simplify the residual *source* constraints after all representation redundancy has been removed. Keep the prior moment route as an independent target.
+
 ## Next run: construct the information needed for recovery
 
 Start at `7d0adb7`. Try to derive relations between Boolean monomials directly from the signed clauses, delaying numerical moment choices. Over the two-element field, use bits $x_i^2=x_i$ and set the product of the literal-failure bits in each clause to zero. Begin with the constant, the variables, and the monomials in those equations. When a requested product cannot be reduced, multiply relevant known equations by one variable, retain every resulting term, and eliminate exactly. Equality-chain endpoint tests should propagate a relation without fixing either endpoint. Log the source equation for every reduction. A polynomial work cap gives an inconclusive exit unless there is a completeness proof for that cap.

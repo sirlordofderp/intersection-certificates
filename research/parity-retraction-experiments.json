@@ -1,0 +1,40 @@
+{
+  "finite_tables": {
+    "oriented_symbol_slices": 4092,
+    "minimum_size": 12,
+    "minimum_affine_rank": 9,
+    "max_nonzero_overlap": 10
+  },
+  "compiler": {
+    "one_block_assignments": 6144,
+    "forbidden_triples": 32768
+  },
+  "simultaneous": {
+    "repairs": 216,
+    "max_simultaneous_pins": 48,
+    "cubic_evaluations": 130944
+  },
+  "dense": {
+    "models": 72,
+    "impossible_coordinate_retractions": 48,
+    "retained_affine_ranks": {
+      "23": 48
+    }
+  },
+  "profiles": {
+    "source_formulas": 180,
+    "successful_candidate_blocks": 175,
+    "exhaustive_lifts": 3268,
+    "encoded_variables": [
+      20,
+      2
+    ],
+    "two_bit_hamming_exit": "OUTSIDE"
+  },
+  "bounded_movement": {
+    "codewords": 128,
+    "min_bit_distance": 7,
+    "two_bit_symbol_projections": 420,
+    "composed_cubic_repairs": 128
+  }
+}

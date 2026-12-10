@@ -13,6 +13,7 @@ defaultTargets = [
   "LocalSelector",
   "TailCover",
   "SpinGram",
+  "ParityRetraction",
 ]
 
 [[require]]
@@ -141,4 +142,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "SpinGram"
+srcDir = "research"
+
+[[lean_lib]]
+name = "ParityRetraction"
 srcDir = "research"
