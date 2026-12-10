@@ -1,5 +1,7 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+The [computer science review and quadratic decoder test](COMPUTATIONAL-ROUTES.md) gives an exact way to finish inside a supplied decoder image when only logarithmically many clauses can fail there. The next discovery task is to construct such images while preserving a global witness.
+
 The [moment obstruction study](MOMENT-OBSTRUCTION.md) supplies a control for the search for conditional certificates: the dense 24-variable target admits no positive real polynomial lower certificate of degree at most 12 under the uniform measure. Its proposed blind experiment tests whether the solver can discover a better parity-coordinate system from the constraints.
 
 ## December 10 research priorities
