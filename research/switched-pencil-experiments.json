@@ -22,12 +22,20 @@
     "arbitrary_read_controls": 120,
     "fixed_reset_cases": 2
   },
+  "fibres": {
+    "systems": 450,
+    "projected_tests": 325,
+    "proper_tests": 33,
+    "exhaustive_contexts": 7236,
+    "shared_bits": 64,
+    "cyclic_obstruction": 24
+  },
   "benchmark": {
     "signed_variables": 66,
     "signed_rows": 248,
     "prefix_degree": 70,
     "affine_projection_rescue": 66,
-    "positive_stall_variables": 91,
+    "fibre_projection_rescue": 91,
     "previous_hamming_exit": "SAT"
   }
 }

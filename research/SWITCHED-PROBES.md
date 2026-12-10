@@ -1,5 +1,7 @@
 # Prescribed output tests with repeated Boolean controls
 
+The subsequent [fibre projection theorem](FIBRE-PROJECTION.md) resolves the 91-variable exit recorded here. The original counterexample and its Fourier lower bound still describe the earlier representation.
+
 The [previous experiment](PARITY-RETRACTIONS.md) certified parity restrictions on encodings whose logical source assignments still had to be found. Here a positive result returns an assignment to the original signed variables. There are two routes. One factors a binary linear system ordered by its switches. The other reduces arbitrary CNF to two binary registers, then exploits the order or algebra of their transitions. Both have explicit polynomial decision classes. Their combined signed entry still has an inconclusive outcome.
 
 ## A complete test for ordered groups of switches

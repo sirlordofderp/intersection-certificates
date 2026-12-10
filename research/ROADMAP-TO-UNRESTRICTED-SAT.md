@@ -1,5 +1,9 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+## Joint projection after single-factor elimination
+
+The [projection theorem](FIBRE-PROJECTION.md) preserves every exterior parity setting that admits a witness and recovers an original assignment in reverse. The signed entry now resolves the 91-variable regression. On a cycle of not-all-equal triples every factor has its direction space contained in those of the others, so single-factor projection cannot begin. Every nonzero Fourier expansion supported on those models needs exponentially many terms. The next milestone is a constructive joint operation that crosses this type of overlap with a polynomial-size representation and polynomial total bit cost. Test it first against an independent cycle dynamic program, then on overlapping resets from the unrestricted compiler. Passing the cycle test alone would establish coverage of a bounded-width family.
+
 ## A sufficient target on two binary registers
 
 The [switched-probe study](SWITCHED-PROBES.md) compiles each signed formula into two registers with a single output bit. A satisfying control assignment decodes directly to original source bits, and a source model extends by selecting one true occurrence per clause. Compilation and decoding have polynomial bit cost. A deterministic polynomial decision and recovery algorithm on the image of this compiler would therefore suffice for unrestricted SAT. The number of registers and the two reads per occurrence are already fixed.

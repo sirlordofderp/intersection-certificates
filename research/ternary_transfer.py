@@ -53,7 +53,9 @@ def action(mat,v):
 
 def regular_probe(tape, tail, cap):
     """Solve arbitrary read patterns with invertible or paired rank-one choices."""
-    state, alive = {}, {0:1}  # starting label 0 denotes binary vector 1
+    from fibre_projection import solve_factors
+    state, factors = {}, []  # starting label 0 denotes binary vector 1
+    alive = {0:1}
     for i,lo,hi in tape:
         images = [[action(mat,v) for v in (1,2,3)] for mat in (lo,hi)]
         if all(0 not in row for row in images):
@@ -66,11 +68,15 @@ def regular_probe(tape, tail, cap):
         elif all(row.count(0)==1 for row in images):
             for s,c in unary(i,*(row.index(0) for row in images)).items():
                 add_term(state,s,-c)
-            alive = product(alive,state)
-            if not alive:
+            if not state:
                 return "UNSAT",None
-            if len(alive)>cap:
-                return "OUTSIDE",None
+            factors.append(state)
+            if alive is not None:
+                alive = product(alive,state)
+                if not alive:
+                    return "UNSAT",None
+                if len(alive) > cap:
+                    alive = None
             state = unary(i,*(next(v for v in row if v)-1 for row in images))
         elif all(not any(row) for row in images):
             return "UNSAT",None
@@ -80,8 +86,10 @@ def regular_probe(tape, tail, cap):
     if len(rejected)==3:
         return "UNSAT",None
     add_term(state,0,-rejected[0])
-    out = product(alive,state)
-    return ("SAT",point(out)) if out else ("UNSAT",None)
+    if alive is not None:
+        out = product(alive,state)
+        return ("SAT",point(out)) if out else ("UNSAT",None)
+    return solve_factors([*factors, state], cap)
 
 
 def solve_fourier(clauses):

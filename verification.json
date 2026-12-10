@@ -33,7 +33,7 @@
     "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f",
     "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7",
     "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6",
-    "SwitchedPencil": "60bd1055d4244460803e0e676811289604718e6c429489f8288097ba5bc1f64c"
+    "SwitchedPencil": "40b13def340111fd9a35449a366363b72755a1342f2419545a7c6a05f0ff50c5"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1251,6 +1251,11 @@
       "propext"
     ],
     "SwitchedPencil.ternary_restrictions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "SwitchedPencil.fibre_nonzero": [
       "Classical.choice",
       "Quot.sound",
       "propext"

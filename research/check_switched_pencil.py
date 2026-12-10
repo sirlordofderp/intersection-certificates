@@ -8,6 +8,7 @@ from read_twice_network import (compile_network, compile_tape, evaluate, factors
                                 solve_tape, IDENTITY)
 from switched_pencil import chart, solve_switched, switch_tables, probe_basis
 from ternary_transfer import regular_probe, solve_fourier
+from fibre_projection import directions, extend, project, row_space, solve_factors, solve_projected
 
 
 def holds(formula, word):
@@ -43,8 +44,59 @@ def exhaustive():
             assert (fs=="SAT") == bool(models)
         if fm is not None:
             assert sum(1 << (j-1) for j in fm if fm[j]) in models
+        ps, pm = solve_projected(formula)
+        if ps != "OUTSIDE":
+            assert (ps == "SAT") == bool(models)
+        if pm is not None:
+            assert sum(1 << (j-1) for j in pm if pm[j]) in models
     assert solve_switched([(10**65,)]) == ("SAT", {10**65:True})
     return counts
+
+
+def fibres():
+    rng = Random(81419)
+    examined = projected = proper = 0
+    def value(f, w):
+        return sum(-c if (m&w).bit_count()%2 else c for m,c in f.items())%3
+    for _ in range(450):
+        n = rng.randint(1,6)
+        size = 1 << n
+        fs = [{s: rng.choice((1,2)) for s in rng.sample(range(size),rng.randint(1,min(size,9)))}
+              for _ in range(rng.randint(1,5))]
+        status, word = solve_factors(fs, size)
+        assert (status == "SAT") == any(all(value(f,w) for f in fs) for w in range(size))
+        assert status != "OUTSIDE" and (word is None or all(value(f,word) for f in fs))
+        # Compare projected relations on every exterior context with direct enumeration.
+        other = row_space(rng.randrange(size) for _ in range(rng.randrange(n+1)))
+        reduced = project(fs[0],other,size)
+        if reduced is None:
+            continue
+        projected += 1
+        proper += len(reduced)>1
+        for w in range(size):
+            same = lambda v: all(((v^w)&m).bit_count()%2==0 for m in other.values())
+            good = any(same(v) and value(fs[0],v) for v in range(size))
+            assert good == bool(value(reduced,w))
+            if good:
+                v = extend(fs[0],other,w)
+                assert same(v) and value(fs[0],v)
+            examined += 1
+    # Every factor shares a growing-dimensional space, plus a private singleton.
+    n = 64
+    fs = [{**{1 << j:1 for j in range(n)},1 << (n+i):1} for i in range(n)]
+    status, word = solve_factors(fs, 2)
+    assert status=="SAT" and all(value(f,word) for f in fs)
+    # Each cyclic NAE clause lies in the direction span of all the others.
+    n = 24
+    cyclic = [{1 << ((i+j)%n):1 for j in range(3)} for i in range(n)]
+    alternate = sum(1 << j for j in range(0,n,2))
+    assert all(value(f,alternate) for f in cyclic)
+    for i,f in enumerate(cyclic):
+        other = row_space(m for j,g in enumerate(cyclic) if i!=j for m in directions(g))
+        assert project(f,other,1 << n) is None
+    assert solve_factors(cyclic,128)==("OUTSIDE",None)
+    return dict(systems=450, projected_tests=projected, proper_tests=proper,
+                exhaustive_contexts=examined, shared_bits=64, cyclic_obstruction=n)
 
 
 def network_checks():
@@ -233,6 +285,8 @@ def benchmark():
     assert not holds(nonlinear,0) and not holds(nonlinear,(1 << 91)-1)
     for solver in (solve_switched, solve_fourier, solve_tape):
         assert solver(nonlinear) == ("OUTSIDE",None)
+    repaired, lifted = solve_profiles(nonlinear)
+    assert repaired=="SAT" and holds(nonlinear,sum(1 << (j-1) for j,b in lifted.items() if b))
     # Reproduce the previous measured exit, without needing a huge block scan.
     hamming = []
     for i in range(3):
@@ -240,10 +294,10 @@ def benchmark():
     assert solve_profiles(hamming,2,switched=False) == ("OUTSIDE",None)
     assert solve_profiles(hamming,2)[0] == "SAT"
     return dict(signed_variables=len(model), signed_rows=len(encoded), prefix_degree=depth,
-                affine_projection_rescue=66, positive_stall_variables=91, previous_hamming_exit="SAT")
+                affine_projection_rescue=66, fibre_projection_rescue=len(lifted), previous_hamming_exit="SAT")
 
 
 if __name__ == "__main__":
     print(json.dumps(dict(signed=exhaustive(), matrices=matrices(),
                           read_twice=network_checks(), crossing=crossing_checks(), ternary=permutations(),
-                          benchmark=benchmark()),indent=2))
+                          fibres=fibres(),benchmark=benchmark()),indent=2))

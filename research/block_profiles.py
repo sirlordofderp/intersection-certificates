@@ -110,6 +110,10 @@ def solve_profiles(clauses, bound=10, *, switched=True):
         state, model = solve_tape(original)
         if state != "OUTSIDE":
             return state, model
+        from fibre_projection import solve_projected
+        state, model = solve_projected(original)
+        if state != "OUTSIDE":
+            return state, model
     names = sorted({abs(t) for c in original for t in c})
     index = {v: i+1 for i, v in enumerate(names)}
     formula = [tuple(index[abs(t)] if t > 0 else -index[-t] for t in c) for c in original]

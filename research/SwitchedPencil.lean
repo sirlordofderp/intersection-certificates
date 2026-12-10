@@ -57,4 +57,39 @@ theorem ternary_restrictions (a b : ZMod 3) (lo : a+b=0) (hi : a-b=0) :
   revert a b
   decide
 
+/-- Coordinate tuples for the ternary Walsh transform on binary controls. -/
+def Cube : Nat → Type
+  | 0 => Unit
+  | n+1 => Bool × Cube n
+
+def walsh : (n : Nat) → (Cube n → ZMod 3) → Cube n → ZMod 3
+  | 0, a, _ => a ()
+  | n+1, a, (b,y) =>
+    let u := walsh n (fun m => a (false,m)) y
+    let v := walsh n (fun m => a (true,m)) y
+    if b then u-v else u+v
+
+/-- After fixing the shared controls, a feasible private extension exists
+exactly when at least one grouped Fourier coefficient survives. -/
+theorem fibre_nonzero (n : Nat) (a : Cube n → ZMod 3) :
+    (∃ y, walsh n a y ≠ 0) ↔ ∃ m, a m ≠ 0 := by
+  induction n with
+  | zero => exact ⟨fun ⟨_, h⟩ => ⟨(), h⟩, fun ⟨m, h⟩ => ⟨(), by cases m; exact h⟩⟩
+  | succ n ih =>
+    constructor
+    · rintro ⟨⟨b, y⟩, hit⟩
+      by_contra! h
+      have hz (b : Bool) : walsh n (fun m => a (b,m)) y = 0 := by
+        by_contra hn
+        obtain ⟨m, hm⟩ := (ih _).mp ⟨y, hn⟩
+        exact hm (h (b,m))
+      cases b <;> simp [walsh, hz] at hit
+    · rintro ⟨⟨b, m⟩, hit⟩
+      obtain ⟨y, hy⟩ := (ih (fun s => a (b,s))).mpr ⟨m, hit⟩
+      by_contra! vanish
+      have hz := ternary_restrictions _ _ (vanish (false,y)) (vanish (true,y))
+      cases b
+      · exact hy hz.1
+      · exact hy hz.2
+
 end SwitchedPencil
