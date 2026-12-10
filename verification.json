@@ -28,7 +28,8 @@
     "HighRankPadding": "dfae19b5cdaa118c039145ca4fbbcedd37de04d8eff78878f4bea44ffe7cbce7",
     "NormContraction": "609a1cbef41f6ff2076657afc2e703705591b958ec2efb6cd34a0d6fa3165993",
     "PfaffianSlice": "c358ea7db8425cb5ae6dd75183e1cd63aed94e572d121d33df5f6b04449c0705",
-    "FullSpanTarget": "41c557515019a7c0155e95f855c2d0a54c771596c8467c15b854833b03f724c7"
+    "FullSpanTarget": "41c557515019a7c0155e95f855c2d0a54c771596c8467c15b854833b03f724c7",
+    "LocalSelector": "cbc237c3bd87af795195bcc279a83e1a6fc394b2754c212e23b1703e2c9b6ce1"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1136,6 +1137,21 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "LocalSelector.anchor_samples_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalSelector.forced_labels_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalSelector.axes_incompatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1160,6 +1176,7 @@
     "check_high_rank_padding.py": "matched",
     "check_norm_contraction.py": "matched",
     "check_pfaffian_slice.py": "matched",
-    "check_full_span_target.py": "matched"
+    "check_full_span_target.py": "matched",
+    "check_local_selector.py": "matched"
   }
 }

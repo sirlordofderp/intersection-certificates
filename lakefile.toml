@@ -10,6 +10,7 @@ defaultTargets = [
   "NormContraction",
   "PfaffianSlice",
   "FullSpanTarget",
+  "LocalSelector",
 ]
 
 [[require]]
@@ -126,4 +127,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "FullSpanTarget"
+srcDir = "research"
+
+[[lean_lib]]
+name = "LocalSelector"
 srcDir = "research"

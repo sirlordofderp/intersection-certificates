@@ -1,0 +1,33 @@
+{
+  "random_outcomes": {
+    "SAT": 200,
+    "UNSAT": 36,
+    "OUTSIDE": 264
+  },
+  "selector_oracle_checks": 1500,
+  "axes_sizes": 5,
+  "guarded_controls": 4,
+  "signed_blocks": [
+    {
+      "selected": 3,
+      "synthesized": 3,
+      "active": 1
+    },
+    {
+      "selected": 8,
+      "synthesized": 8,
+      "active": 1
+    },
+    {
+      "selected": 16,
+      "synthesized": 16,
+      "active": 1
+    }
+  ],
+  "prior_signed_fixture": {
+    "status": "OUTSIDE",
+    "selected": 1,
+    "synthesized": 1,
+    "active": 10
+  }
+}
