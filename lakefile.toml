@@ -11,6 +11,7 @@ defaultTargets = [
   "PfaffianSlice",
   "FullSpanTarget",
   "LocalSelector",
+  "TailCover",
 ]
 
 [[require]]
@@ -131,4 +132,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "LocalSelector"
+srcDir = "research"
+
+[[lean_lib]]
+name = "TailCover"
 srcDir = "research"

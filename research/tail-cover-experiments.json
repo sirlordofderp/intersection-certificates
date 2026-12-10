@@ -1,0 +1,60 @@
+{
+  "five_vertex_graphs": 1024,
+  "signed_truth_tables": {
+    "UNSAT": 226,
+    "SAT": 174
+  },
+  "matching_reductions": 40,
+  "matching_limit": {
+    "pivots": 8,
+    "vertices": 16,
+    "edges": 8,
+    "tested": 90,
+    "pairwise": "OUTSIDE",
+    "core_size": 4,
+    "binary_rounds": 0
+  },
+  "matching_exhausted": {
+    "pivots": 8,
+    "vertices": 16,
+    "edges": 8,
+    "tested": 256,
+    "pairwise": "OUTSIDE",
+    "core_size": 4,
+    "binary_rounds": 0
+  },
+  "diamonds": [
+    {
+      "stages": 3,
+      "minimal_conflicts": 8,
+      "rounds": 1
+    },
+    {
+      "stages": 8,
+      "minimal_conflicts": 256,
+      "rounds": 1
+    },
+    {
+      "stages": 16,
+      "minimal_conflicts": 65536,
+      "rounds": 1
+    }
+  ],
+  "matching_local_decoder": {
+    "status": "OUTSIDE",
+    "selected": 16,
+    "synthesized": 16,
+    "active": 34
+  },
+  "parity_pair_projections": 960,
+  "seven_variable_fixture": {
+    "status": "SAT",
+    "model": 80,
+    "pivots": 1,
+    "vertices": 13,
+    "edges": 11,
+    "tested": 0,
+    "pairwise": "SAT",
+    "core_size": 0
+  }
+}

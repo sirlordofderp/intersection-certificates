@@ -17,7 +17,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "DirectedProbe", "RainbowProbe", "SelectorLift", "ExceptionalDiagonal", "TerminalCircuit",
            "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
            "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding", "NormContraction",
-           "PfaffianSlice", "FullSpanTarget", "LocalSelector")
+           "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -42,6 +42,7 @@ EXPERIMENTS = {
     "check_pfaffian_slice.py": "pfaffian-slice-experiments.json",
     "check_full_span_target.py": "full-span-experiments.json",
     "check_local_selector.py": "local-selector-experiments.json",
+    "check_tail_cover.py": "tail-cover-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 

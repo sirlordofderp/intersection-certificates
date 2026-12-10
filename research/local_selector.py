@@ -25,8 +25,8 @@ def holds(clauses, x):
     return all(any(bool(x & (1 << (abs(k)-1))) == (k > 0) for k in row) for row in clauses)
 
 
-def two_sat_model(n, rows):
-    """Transitive implication reachability and deterministic compatible unit choices."""
+def implication_paths(n, rows):
+    """Return the implication closure of a consistent binary formula."""
     reach = [1 << i for i in range(2*n)]
 
     def index(k):
@@ -46,6 +46,14 @@ def two_sat_model(n, rows):
                 reach[j] |= paths
     if any((reach[i] >> (i ^ 1) & 1) and (reach[i ^ 1] >> i & 1)
            for i in range(0, 2*n, 2)):
+        return None
+    return reach
+
+
+def two_sat_model(n, rows):
+    """Greedily close compatible unit choices under binary implication."""
+    reach = implication_paths(n,rows)
+    if reach is None:
         return None
     even = sum(1 << i for i in range(0, 2*n, 2))
     chosen = 0
