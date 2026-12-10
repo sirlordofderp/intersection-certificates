@@ -1,5 +1,7 @@
 # From the quadratic SAT compiler to unrestricted decision
 
+The [moment obstruction study](MOMENT-OBSTRUCTION.md) supplies a control for the search for conditional certificates: the dense 24-variable target admits no positive real polynomial lower certificate of degree at most 12 under the uniform measure. Its proposed blind experiment tests whether the solver can discover a better parity-coordinate system from the constraints.
+
 ## December 10 research priorities
 
 **First experiment.** Start from `eb745b5` and implement the branch-certificate checker specified below. The research question is whether a deterministic algorithm can *discover* a map from a discarded branch to a retained one when only one branch is feasible. Given a supplied affine map, the coefficient check is already polynomial. When only the retained branch is feasible the semantic implication is vacuous, yet producing a short algebraic certificate can still be difficult. Count the work spent finding the map. The current signed solver's $O((L+2)^{29})$ bound includes inconclusive exits.

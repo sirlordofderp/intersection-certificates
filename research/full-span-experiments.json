@@ -14,6 +14,15 @@
     "assignments_checked": 16777216,
     "models": 72,
     "affine_dimension": 24,
+    "nonmodel_coset": {
+      "rows": [
+        14019603,
+        11130030,
+        12003148
+      ],
+      "syndrome": 1,
+      "dual_minimum_weight": 13
+    },
     "independent_witnesses": [
       126244,
       381522,

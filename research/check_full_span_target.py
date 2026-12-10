@@ -102,7 +102,15 @@ def dense():
         if not basis or rank(x^basis[0] for x in [*basis,z])==len(basis):
             basis.append(z)
     check(len(basis)==n+1)
+    # An independently checkable dual-code certificate. Bit j of the
+    # syndrome is the parity of the intersection with row j.
+    rows = [14019603,11130030,12003148]
+    weights = [(a^b^c).bit_count() for a in (0,rows[0]) for b in (0,rows[1])
+               for c in (0,rows[2]) if a or b or c]
+    syndromes = {sum(((x & h).bit_count()%2) << j for j,h in enumerate(rows)) for x in models}
+    check(min(weights)==13 and 1 not in syndromes)
     return dict(target=target,assignments_checked=1 << n,models=len(models),affine_dimension=n,
+                nonmodel_coset=dict(rows=rows, syndrome=1, dual_minimum_weight=min(weights)),
                 independent_witnesses=basis)
 
 

@@ -109,4 +109,30 @@ set_option maxRecDepth 10000 in
 theorem dense_affine_pivots : (independentPivots (samples.map (· ^^^ 126244))).length = 24 := by
   decide
 
+/-- A nonnegative comparison measure supported where a proposed lower
+certificate is nonpositive rules out a positive reference expectation when
+the two measures agree on all the chosen features. No independence is assumed. -/
+theorem matched_moments_obstruction {X J : Type*} (s : Finset X) (features : Finset J)
+    (f : J → X → ℚ) (c : J → ℚ) (reference bad : X → ℚ)
+    (matched : ∀ i ∈ features, ∑ x ∈ s, reference x * f i x = ∑ x ∈ s, bad x * f i x)
+    (nonneg : ∀ x ∈ s, 0 ≤ bad x)
+    (off : ∀ x ∈ s, bad x ≠ 0 → ∑ i ∈ features, c i * f i x ≤ 0) :
+    ∑ x ∈ s, reference x * (∑ i ∈ features, c i * f i x) ≤ 0 := by
+  have expand (w : X → ℚ) :
+      ∑ x ∈ s, w x * (∑ i ∈ features, c i * f i x) =
+        ∑ i ∈ features, c i * (∑ x ∈ s, w x * f i x) := by
+    simp only [Finset.mul_sum]
+    rw [Finset.sum_comm]
+    apply Finset.sum_congr rfl
+    intro i _
+    apply Finset.sum_congr rfl
+    intro x _
+    ring
+  rw [expand, Finset.sum_congr rfl (fun i hi => congrArg (c i * ·) (matched i hi)), ← expand]
+  apply Finset.sum_nonpos
+  intro x hx
+  by_cases h : bad x = 0
+  · simp [h]
+  · exact mul_nonpos_of_nonneg_of_nonpos (nonneg x hx) (off x hx h)
+
 end FullSpanTarget
