@@ -1,0 +1,41 @@
+{
+  "hard": [
+    {
+      "bits": 12,
+      "budget": 729,
+      "vertices": 3
+    },
+    {
+      "bits": 20,
+      "budget": 59049,
+      "vertices": 4
+    },
+    {
+      "bits": 40,
+      "budget": 3486784401,
+      "vertices": 8
+    }
+  ],
+  "lifted": {
+    "SAT": {
+      "bits": 120,
+      "clauses": 632,
+      "steps": 39
+    },
+    "UNSAT": {
+      "bits": 120,
+      "clauses": 596,
+      "steps": 0
+    }
+  },
+  "ordinary": {
+    "checked": 9222,
+    "opened": 0,
+    "tables": 150
+  },
+  "sums": {
+    "paired": 97,
+    "trials": 500,
+    "trimmed": 129
+  }
+}

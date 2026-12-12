@@ -1,0 +1,19 @@
+{
+  "dual": 200,
+  "phase": {
+    "correlations": 256,
+    "rate": "244140625/268435456"
+  },
+  "restriction": {
+    "address_trials": 384,
+    "high_frequency": 114,
+    "sparse": 304,
+    "unequal_spectra": 270
+  },
+  "transfer": {
+    "dense_error": "75458560/81",
+    "miss": 2,
+    "product_terms": 64,
+    "tree": 128
+  }
+}

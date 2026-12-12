@@ -1,0 +1,70 @@
+{
+  "gains": [
+    [
+      2,
+      "1/5"
+    ],
+    [
+      6,
+      "1/65"
+    ],
+    [
+      13,
+      "1/8193"
+    ],
+    [
+      24,
+      "1/16777217"
+    ]
+  ],
+  "gram": {
+    "fits": 48,
+    "prefixes": 1968
+  },
+  "greedy": {
+    "1": {
+      "bits": 3,
+      "cases": {
+        "OPEN": 2,
+        "SAT": 32,
+        "UNSAT": 8
+      },
+      "fits": 281,
+      "rank": 6
+    },
+    "2": {
+      "bits": 17,
+      "cases": {
+        "OPEN": 1,
+        "SAT": 32,
+        "UNSAT": 9
+      },
+      "fits": 1600,
+      "rank": 12
+    }
+  },
+  "hidden": [
+    {
+      "clauses": 568,
+      "terms": 3652,
+      "variables": 219,
+      "vertices": 2
+    },
+    {
+      "clauses": 1136,
+      "terms": 7304,
+      "variables": 438,
+      "vertices": 4
+    },
+    {
+      "clauses": 2272,
+      "terms": 14608,
+      "variables": 876,
+      "vertices": 8
+    }
+  ],
+  "packing": {
+    "k4_terms": 80,
+    "packing_trials": 60
+  }
+}
