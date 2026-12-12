@@ -21,6 +21,7 @@ defaultTargets = [
   "TargetCover",
   "CycleElimination",
   "PhaseCover",
+  "WindingLift",
 ]
 
 [[require]]
@@ -181,4 +182,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "PhaseCover"
+srcDir = "research"
+
+[[lean_lib]]
+name = "WindingLift"
 srcDir = "research"

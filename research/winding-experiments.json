@@ -1,0 +1,61 @@
+{
+  "four_paths": {
+    "parents": 8,
+    "dead": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        0,
+        3,
+        2,
+        1
+      ]
+    ]
+  },
+  "small": {
+    "graphs": 1100,
+    "pinned": 276,
+    "parents": 1668,
+    "cuts_checked": 2299,
+    "failures": 0,
+    "siblings_excluded": 0,
+    "exact_windings": 1668
+  },
+  "larger": {
+    "random_graphs": 80,
+    "parents": 14800,
+    "length_six": 48,
+    "length_seven": 12,
+    "missed": [
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ],
+    "certificates": 52,
+    "with_reversal": [
+      16,
+      16
+    ]
+  },
+  "subdivision": {
+    "yes": {
+      "rank": 6,
+      "survivors": 12
+    },
+    "no": {
+      "rank": 15,
+      "survivors": 0
+    }
+  },
+  "signed": {
+    "checked": 12627,
+    "recovered": 353
+  }
+}
