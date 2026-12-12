@@ -2,6 +2,8 @@
 
 ## Current target — reaching a prescribed vector jointly
 
+The [genuine representative family](GENUINE-BASES.md) now preserves every single-value avoidance test with a fixed list of actual common bases. For a given signed input, the new question is whether the equality target can guide a different extraction that preserves even one basis attaining it whenever it exists. Any rule that checks existence with a complete SAT subroutine inside each deletion must charge for that subroutine.
+
 [The principal-set calculation](PRINCIPAL-PARITY.md) handles one arbitrary parity on binary rank-one switches. [The integer lattice](PRINCIPAL-LATTICE.md) lets us avoid one forbidden group sum for two representations over the same field. [The signed compiler](AFFINE-SECTION-SAT.md) needs a specified vector **equal** to zero. Every ordinary occurrence word gives one label, the vector of disagreements between occurrences of each variable. Meeting the target coordinates on different words is insufficient.
 
 1. **Seek a way to decide one fiber without listing the image.** Start with the two column options per occurrence from Section 3 of the signed compiler. Test a proposed operation on a pair of inputs with opposite answers and identical low-rank discrepancy projections. Every test on fewer than half the occurrence count can succeed on both. An operation using only these yes/no answers cannot be complete. Check whether the full coefficients, recovered witnesses and their interactions provide an additional invariant. Keep the older one-sided principal-minor containment problem separate.

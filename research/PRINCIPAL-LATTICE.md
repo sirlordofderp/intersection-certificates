@@ -8,6 +8,8 @@ This is an AI-assisted written proof with selected Lean lemmas and finite comput
 
 ## 1. The matrix theorem
 
+**Constructive corollary.** [A small family of genuine bases](GENUINE-BASES.md) turns the signed generators below into a list of actual common bases preserving every single-value avoidance query simultaneously.
+
 For an $n$ by $n$ matrix $M$ over a field, put
 $$
  \Lambda(M)=\sum_{\det M[S,S]\ne0}\mathbb Z\mathbf1_S\ \subseteq\ \mathbb Z^n.

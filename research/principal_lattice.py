@@ -257,6 +257,15 @@ def _basis(left, right, n, f):
     return sorted(chosen)
 
 
+def _exchange(left, right, base, other, f):
+    r = len(base)
+    lmat, _ = f.reduce(left, base)
+    rmat, _ = f.reduce(right, base)
+    block = [[0]*r+[row[i] for i in other] for row in lmat[:r]]
+    block += [[row[i] for row in rmat[:r]]+[0]*len(other) for i in other]
+    return block
+
+
 def avoiding_basis(left, right, labels, forbidden=0, modulus=0, field=2):
     """Find a common column basis whose label sum differs from one value.
 
@@ -272,10 +281,7 @@ def avoiding_basis(left, right, labels, forbidden=0, modulus=0, field=2):
         return base
     other = [i for i in range(n) if i not in base]
     r = len(base)
-    lmat, _ = f.reduce(left, base)
-    rmat, _ = f.reduce(right, base)
-    block = [[0]*r+[row[i] for i in other] for row in lmat[:r]]
-    block += [[row[i] for row in rmat[:r]]+[0]*len(other) for i in other]
+    block = _exchange(left, right, base, other, f)
     changes = [-labels[i] for i in base]+[labels[i] for i in other]
     flips = principal_nonzero(block, changes, modulus, field)
     if flips is None:
@@ -286,3 +292,124 @@ def avoiding_basis(left, right, labels, forbidden=0, modulus=0, field=2):
             or not _nonzero(sum(labels[i] for i in ans)-forbidden, modulus)):
         raise ArithmeticError("basis recovery failed")
     return ans
+
+
+def _rational(rows, n):
+    """Pivot coordinates, absolute pivot minor and rational membership."""
+    from fractions import Fraction
+    data = [[Fraction(x) for x in row] for row in rows]
+    pivots = []
+    det = Fraction(1)
+    for j in range(n):
+        i = len(pivots)
+        k = next((s for s in range(i, len(data)) if data[s][j]), None)
+        if k is None:
+            continue
+        data[i], data[k] = data[k], data[i]
+        d = data[i][j]
+        det *= d
+        data[i] = [x/d for x in data[i]]
+        for k, v in enumerate(data):
+            if k != i and v[j]:
+                data[k] = [x-v[j]*y for x, y in zip(v, data[i])]
+        pivots.append(j)
+
+    def member(v):
+        return all(x == sum(v[p]*row[j] for row, p in zip(data, pivots))
+                   for j, x in enumerate(v))
+    if len(pivots) != len(rows) or det.denominator != 1:
+        raise ArithmeticError("invalid rational basis")
+    return pivots, abs(det.numerator), member
+
+
+class _ProjectedLattice:
+    """Full rank after projection. Keep entries bounded by a known index."""
+    def __init__(self, coords, divisor):
+        self.coords, self.divisor = coords, divisor
+        self.rows = [[divisor*int(i == j) for j in coords] for i in coords]
+
+    def add(self, word):
+        d = self.divisor
+        v = [word[j] % d for j in self.coords]
+        for i, row in enumerate(self.rows):
+            if not v[i]:
+                continue
+            a, b = row[i], v[i]
+            # Extended Euclidean reduction on the pivot and the new row.
+            g, r, p, u, q, w = a, b, 1, 0, 0, 1
+            while r:
+                t = g // r
+                g, r, p, u, q, w = r, g-t*r, u, p-t*u, w, q-t*w
+            row[i] = g
+            v[i] = 0
+            for j in range(i+1, len(row)):
+                x, y = row[j], v[j]
+                row[j] = (p*x+q*y) % d
+                v[j] = ((a//g)*y-(b//g)*x) % d
+
+    def contains(self, word):
+        d = self.divisor
+        v = [word[j] % d for j in self.coords]
+        for i, row in enumerate(self.rows):
+            q, rem = divmod(v[i], row[i])
+            if rem:
+                return False
+            for j in range(i+1, len(row)):
+                v[j] = (v[j]-q*row[j]) % d
+        return True
+
+
+def actual_generators(matrix, field=2):
+    """Return genuine principal supports generating the entire integer lattice."""
+    n = len(matrix)
+    ground = list(range(n))
+    full = integer_generators(matrix, field)
+    answer = []
+
+    def extract(member):
+        if all(member(v) for v in full):
+            return None
+        kept = ground
+        for j in ground:
+            trial = [i for i in kept if i != j]
+            smaller = integer_generators(_sub(matrix, trial), field)
+            if any(not member(_embed(v, trial, n)) for v in smaller):
+                kept = trial
+        word = [int(j in kept) for j in ground]
+        if member(word) or len(Field(field).reduce(_sub(matrix, kept), range(len(kept)))[1]) != len(kept):
+            raise ArithmeticError("failed to extract genuine generator")
+        return word
+
+    while True:
+        columns, det, member = _rational(answer, n)
+        fresh = extract(member)
+        if fresh is None:
+            break
+        answer.append(fresh)
+    if det > 1:
+        lattice = _ProjectedLattice(columns, det)
+        for v in answer:
+            lattice.add(v)
+        while True:
+            fresh = extract(lattice.contains)
+            if fresh is None:
+                break
+            lattice.add(fresh)
+            answer.append(fresh)
+    return [[i for i, x in enumerate(row) if x] for row in answer]
+
+
+def representative_bases(left, right, n, field=2):
+    """Genuine common bases preserving every abelian single-value avoidance query."""
+    if n < 0 or any(len(row) != n or any(x < 0 or x >= field for x in row)
+                    for rows in (left, right) for row in rows):
+        raise ValueError("invalid representations")
+    f = Field(field)
+    base = _basis(left, right, n, f)
+    if base is None:
+        return []
+    other = [i for i in range(n) if i not in base]
+    block = _exchange(left, right, base, other, f)
+    order = base+other
+    return [base]+[sorted(set(base) ^ {order[i] for i in change})
+                   for change in actual_generators(block, field)]

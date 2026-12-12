@@ -4,7 +4,8 @@ from itertools import combinations, product
 import json
 from random import Random
 
-from principal_lattice import integer_generators, principal_nonzero, avoiding_basis
+from principal_lattice import (integer_generators, principal_nonzero, avoiding_basis,
+                               actual_generators, representative_bases)
 
 
 def hermite(rows, n):
@@ -64,6 +65,9 @@ def check(a, p, rng):
     assert hermite(exact, n) == hermite(predicted, n), (p, a, good, predicted)
     if rng is None:
         return
+    reps = actual_generators(a, p)
+    assert all(tuple(s) in good for s in reps)
+    assert hermite([[int(i in s) for i in range(n)] for s in reps], n) == hermite(exact, n)
     labels = [rng.randint(-6, 6) for _ in range(n)]
     mod = rng.choice((0, 2, 3, 4, 6, 8, 16))
     valid = [s for s in good if nonzero(sum(labels[i] for i in s), mod)]
@@ -95,12 +99,23 @@ def basis_test(rng, p):
     good = [s for s in common if nonzero(sum(labels[i] for i in s)-forbidden, modulus)]
     ans = avoiding_basis(*mats, labels, forbidden, modulus, p)
     assert (ans is not None and tuple(ans) in good) if good else ans is None
+    reps = representative_bases(*mats, n, p)
+    assert bool(common) == bool(reps) and all(tuple(s) in common for s in reps)
+    if reps:
+        def differences(family):
+            return hermite([[int(i in s)-int(i in reps[0]) for i in range(n)]
+                            for s in family], n)
+        assert differences(reps) == differences(common)
+        assert bool(good) == any(tuple(s) in good for s in reps)
     return int(bool(good))
 
 
 def main():
     rng = Random(3351)
     reports = []
+    triangle = [[0, 1, 1], [1, 0, 1], [1, 1, 0]]
+    assert len(actual_generators(triangle, 3)) == 4
+    assert len(actual_generators(triangle, 2)) == 3
     for p in (2, 3, 4, 5, 7):
         n = 3 if p <= 3 else 2
         for word in product(range(p), repeat=n*n):
@@ -131,7 +146,9 @@ def main():
         reports.append(dict(field=p, exhaustive_order=3 if p <= 3 else 2,
                             all_matrices=p**(9 if p <= 3 else 4), seeded=360,
                             basis_trials=500, basis_found=successes))
-    print(json.dumps(reports, indent=2, sort_keys=True))
+    print(json.dumps(dict(fields=reports, genuine_principal_families=1800,
+                          genuine_common_basis_families=2500, triangle_over_three=4,
+                          triangle_over_two=3), indent=2, sort_keys=True))
 
 
 if __name__ == "__main__":

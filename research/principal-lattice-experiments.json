@@ -1,42 +1,48 @@
-[
-  {
-    "all_matrices": 512,
-    "basis_found": 197,
-    "basis_trials": 500,
-    "exhaustive_order": 3,
-    "field": 2,
-    "seeded": 360
-  },
-  {
-    "all_matrices": 19683,
-    "basis_found": 269,
-    "basis_trials": 500,
-    "exhaustive_order": 3,
-    "field": 3,
-    "seeded": 360
-  },
-  {
-    "all_matrices": 256,
-    "basis_found": 308,
-    "basis_trials": 500,
-    "exhaustive_order": 2,
-    "field": 4,
-    "seeded": 360
-  },
-  {
-    "all_matrices": 625,
-    "basis_found": 304,
-    "basis_trials": 500,
-    "exhaustive_order": 2,
-    "field": 5,
-    "seeded": 360
-  },
-  {
-    "all_matrices": 2401,
-    "basis_found": 336,
-    "basis_trials": 500,
-    "exhaustive_order": 2,
-    "field": 7,
-    "seeded": 360
-  }
-]
+{
+  "fields": [
+    {
+      "all_matrices": 512,
+      "basis_found": 197,
+      "basis_trials": 500,
+      "exhaustive_order": 3,
+      "field": 2,
+      "seeded": 360
+    },
+    {
+      "all_matrices": 19683,
+      "basis_found": 269,
+      "basis_trials": 500,
+      "exhaustive_order": 3,
+      "field": 3,
+      "seeded": 360
+    },
+    {
+      "all_matrices": 256,
+      "basis_found": 308,
+      "basis_trials": 500,
+      "exhaustive_order": 2,
+      "field": 4,
+      "seeded": 360
+    },
+    {
+      "all_matrices": 625,
+      "basis_found": 304,
+      "basis_trials": 500,
+      "exhaustive_order": 2,
+      "field": 5,
+      "seeded": 360
+    },
+    {
+      "all_matrices": 2401,
+      "basis_found": 336,
+      "basis_trials": 500,
+      "exhaustive_order": 2,
+      "field": 7,
+      "seeded": 360
+    }
+  ],
+  "genuine_common_basis_families": 2500,
+  "genuine_principal_families": 1800,
+  "triangle_over_three": 4,
+  "triangle_over_two": 3
+}
