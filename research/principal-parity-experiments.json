@@ -1,0 +1,63 @@
+{
+  "pencils": {
+    "cases": 3500,
+    "common_basis": 1552,
+    "positive_high_rank": 469,
+    "prescribed": 2494,
+    "simultaneous": 1963
+  },
+  "principals": {
+    "all_by_order": [
+      1,
+      2,
+      16,
+      512,
+      65536
+    ],
+    "loopless_seeded": 4800,
+    "mixed_feasible": [
+      0,
+      15,
+      23,
+      24
+    ]
+  },
+  "sections": {
+    "disguised": 256,
+    "images": 7352,
+    "missed_general_section": true,
+    "successes": 227,
+    "two_dimensional": 45,
+    "two_dimensional_success": 37
+  },
+  "signed": {
+    "exponential_control": [
+      {
+        "high": 3,
+        "patterns": 8,
+        "variables": 3
+      },
+      {
+        "high": 6,
+        "patterns": 64,
+        "variables": 6
+      },
+      {
+        "high": 9,
+        "patterns": 512,
+        "variables": 9
+      },
+      {
+        "high": 12,
+        "patterns": 4096,
+        "variables": 12
+      }
+    ],
+    "formulas": 186,
+    "from_model": 177,
+    "leader_selections": 1215,
+    "pinned_targets": 10036,
+    "rejected_affine_candidates": 55296,
+    "switch_words": 19632
+  }
+}

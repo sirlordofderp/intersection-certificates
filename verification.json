@@ -35,7 +35,8 @@
     "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6",
     "SwitchedPencil": "40b13def340111fd9a35449a366363b72755a1342f2419545a7c6a05f0ff50c5",
     "CollectiveJoin": "a0f932225f9cc7bafd4eacd45d418c6e92a80836e9e850cbd555e11c5e0f74aa",
-    "PairedSection": "42bb933315936cc4af7082ab26fa73677d0dc8005b68b868ecd29dcc67e6a36a"
+    "PairedSection": "42bb933315936cc4af7082ab26fa73677d0dc8005b68b868ecd29dcc67e6a36a",
+    "PrincipalParity": "988479538ccc5715737a405b3b233537dd2c089924a90c7f259b15b7d49e069e"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1306,6 +1307,46 @@
     ],
     "PairedSection.one_extra_iff": [
       "propext"
+    ],
+    "PrincipalParity.two_colors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.red_twins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.blue_twins": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.no_paths": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.incompatible": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.prime_dichotomy": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.pack_surjective": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PrincipalParity.conflict": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1340,6 +1381,7 @@
     "check_parity_retraction.py": "matched",
     "check_switched_pencil.py": "matched",
     "check_collective_join.py": "matched",
-    "check_paired_section.py": "matched"
+    "check_paired_section.py": "matched",
+    "check_principal_parity.py": "matched"
   }
 }
