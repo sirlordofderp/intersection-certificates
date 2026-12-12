@@ -1,0 +1,25 @@
+{
+  "all_through_four": {
+    "parents": 274,
+    "lifted": 104,
+    "dead": 170
+  },
+  "signed": {
+    "assignments": 24,
+    "lifted": 12
+  },
+  "combined": [
+    {
+      "k": 1,
+      "vertices": 41,
+      "dead": 13,
+      "live": 3
+    },
+    {
+      "k": 2,
+      "vertices": 68,
+      "dead": 193,
+      "live": 63
+    }
+  ]
+}
