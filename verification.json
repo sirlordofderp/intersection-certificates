@@ -33,7 +33,8 @@
     "TailCover": "7a515dc84741e91edc2729195a71bd669caef9e5dff0f14f0926a4768002d50f",
     "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7",
     "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6",
-    "SwitchedPencil": "40b13def340111fd9a35449a366363b72755a1342f2419545a7c6a05f0ff50c5"
+    "SwitchedPencil": "40b13def340111fd9a35449a366363b72755a1342f2419545a7c6a05f0ff50c5",
+    "CollectiveJoin": "a0f932225f9cc7bafd4eacd45d418c6e92a80836e9e850cbd555e11c5e0f74aa"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1259,7 +1260,32 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
-    ]
+    ],
+    "CollectiveJoin.sparse_cover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollectiveJoin.level_sparsity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollectiveJoin.joint_projection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollectiveJoin.translation_fibre": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CollectiveJoin.paired_bank": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CollectiveJoin.flip_certificate": []
   },
   "experiments": {
     "check_experiments.py": "matched",
@@ -1291,6 +1317,7 @@
     "check_template_transfer.py": "matched",
     "check_boolean_flat.py": "matched",
     "check_parity_retraction.py": "matched",
-    "check_switched_pencil.py": "matched"
+    "check_switched_pencil.py": "matched",
+    "check_collective_join.py": "matched"
   }
 }

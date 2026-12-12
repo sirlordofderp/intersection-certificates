@@ -1,5 +1,7 @@
 # Preserving all extendible contexts during parity projection
 
+**Follow-up.** [Collective joins](COLLECTIVE-JOIN.md) resolve the cyclic obstruction below. Use `joint=False` on `solve_factors` to replay the original scalar exit. The 24-bit cycle is distinct from the dense quadratic benchmark.
+
 The previous [switched-probe checkpoint](SWITCHED-PROBES.md) left a satisfiable 91-variable input outside its decision classes. In the displayed coordinates every nonzero ternary Walsh expansion supported exclusively on its models needs at least $2^{78}$ terms. The algorithm below recovers and checks an original model without constructing such an expansion. It also applies to simultaneous survival tests between resets of the two-register program.
 
 ## Exact projection and lifting

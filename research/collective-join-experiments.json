@@ -1,0 +1,71 @@
+{
+  "joins": {
+    "systems": 400,
+    "contexts": 7646,
+    "proper": 35
+  },
+  "cycles": {
+    "lengths": [
+      6,
+      24,
+      100
+    ],
+    "mixed_budget": 16,
+    "signed_both_outcomes": true
+  },
+  "gap": {
+    "shared": 32,
+    "dictionary_budget": 1345,
+    "scalar_terms_at_least": 65536
+  },
+  "levels": [
+    {
+      "pairs": 1,
+      "level": 0,
+      "checked": 26,
+      "minimum": 2
+    },
+    {
+      "pairs": 1,
+      "level": 1,
+      "checked": 2,
+      "minimum": 4
+    },
+    {
+      "pairs": 2,
+      "level": 0,
+      "checked": 59048,
+      "minimum": 4
+    },
+    {
+      "pairs": 2,
+      "level": 1,
+      "checked": 728,
+      "minimum": 6
+    }
+  ],
+  "cores": {
+    "random": {
+      "SAT": 335,
+      "UNSAT": 179,
+      "OUTSIDE": 86
+    },
+    "stable_cycle": 24
+  },
+  "recognition": {
+    "total": 6561,
+    "quadratic": 3281
+  },
+  "codes": {
+    "interface_checks": {
+      "16": 680,
+      "64": 240
+    },
+    "largest_inputs": 109,
+    "recovered_count": 17592186044416
+  },
+  "hidden": {
+    "affine_disguises": 8,
+    "signed_roundtrips": 5
+  }
+}

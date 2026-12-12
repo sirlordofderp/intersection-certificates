@@ -15,6 +15,7 @@ defaultTargets = [
   "SpinGram",
   "ParityRetraction",
   "SwitchedPencil",
+  "CollectiveJoin",
 ]
 
 [[require]]
@@ -151,4 +152,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "SwitchedPencil"
+srcDir = "research"
+
+[[lean_lib]]
+name = "CollectiveJoin"
 srcDir = "research"

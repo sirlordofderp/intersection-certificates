@@ -86,7 +86,7 @@ def extend(poly, other, word):
     return word ^ change
 
 
-def solve_factors(factors, budget):
+def solve_factors(factors, budget, *, joint=True):
     """Find an assignment making all supplied Walsh sums nonzero; cap failed joins."""
     pending = []
     for coefficients in factors:
@@ -120,8 +120,19 @@ def solve_factors(factors, budget):
         if not accumulated:
             return "UNSAT", None
         if len(accumulated) > budget:
-            return "OUTSIDE", None
-    word = point(accumulated)
+            if not joint:
+                return "OUTSIDE", None
+            from walsh_join import join
+            status, word = join([[f] for f in pending], budget)
+            if status == "OUTSIDE":
+                from quadratic_core import solve_spectral
+                n = max(m.bit_length() for f in pending for m in f)
+                status, word, _ = solve_spectral(pending, n)
+            if word is None:
+                return status, None
+            break
+    else:
+        word = point(accumulated)
     for factor, other in reversed(history):
         word = extend(factor, other, word)
     return "SAT", word

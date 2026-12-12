@@ -94,7 +94,9 @@ def fibres():
     for i,f in enumerate(cyclic):
         other = row_space(m for j,g in enumerate(cyclic) if i!=j for m in directions(g))
         assert project(f,other,1 << n) is None
-    assert solve_factors(cyclic,128)==("OUTSIDE",None)
+    assert solve_factors(cyclic,128,joint=False)==("OUTSIDE",None)
+    status, word = solve_factors(cyclic,128)
+    assert status == "SAT" and all(value(f, word) for f in cyclic)
     return dict(systems=450, projected_tests=projected, proper_tests=proper,
                 exhaustive_contexts=examined, shared_bits=64, cyclic_obstruction=n)
 

@@ -329,6 +329,15 @@ def solve(F, target, *, degree=3):
                 raise ArithmeticError("quadratic slice failed original target")
     if steps:
         stats["coefficient_steps"] = steps
+    if status == "OUTSIDE":
+        from quadratic_core import solve_core
+        status, local, core = solve_core(current, target)
+        if status != "OUTSIDE" or core["steps"]:
+            stats["quadratic_core"] = core
+        if local is not None:
+            witness = offset ^ compose(local, columns)
+            if F.value(witness) != target:
+                raise ArithmeticError("core lift failed original target")
     return status, witness, stats
 
 
