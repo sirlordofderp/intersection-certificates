@@ -1393,6 +1393,7 @@
     "check_collective_join.py": "matched",
     "check_paired_section.py": "matched",
     "check_principal_parity.py": "matched",
-    "check_principal_lattice.py": "matched"
+    "check_principal_lattice.py": "matched",
+    "check_syndrome_projection.py": "matched"
   }
 }

@@ -1,0 +1,49 @@
+{
+  "satisfiable": {
+    "absent_by_rank": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      6
+    ],
+    "affine_queries": 26387,
+    "projections": [
+      1,
+      63,
+      651,
+      1395,
+      651,
+      63,
+      1
+    ],
+    "total_attained": 58,
+    "zero_attained": true
+  },
+  "unsatisfiable": {
+    "absent_by_rank": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      15,
+      6
+    ],
+    "affine_queries": 26387,
+    "projections": [
+      1,
+      63,
+      651,
+      1395,
+      651,
+      63,
+      1
+    ],
+    "total_attained": 58,
+    "zero_attained": false
+  },
+  "wider_slices": 24
+}

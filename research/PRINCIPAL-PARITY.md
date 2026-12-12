@@ -128,7 +128,7 @@ If no sink is reachable let $W$ span $Gu_j$ for reachable $j$. Then $W$ is disjo
 
 At an invertible setting $x$ a toggle set $S$ preserves invertibility exactly when
 $$
- \det(I+VB(x)^{-1}U)[S,S]\ne0,
+ \det\big((I+VB(x)^{-1}U)[S,S]\big)\ne0,
 $$
 where here all switches are included in $U,V$ and the principal restriction is taken before the determinant. This is the determinant lemma. Use the current setting if its parity is right. Otherwise find an odd toggle set. `pencil_hull` returns the setting together with a basis of the span of all feasible differences.
 

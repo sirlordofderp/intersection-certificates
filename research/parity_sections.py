@@ -3,7 +3,7 @@
 from affine_elimination import flat
 from norm_contraction import _axes, _coordinates, _kernel, _span
 from paired_section import _directions
-from parity_sat import indices, lift, parity
+from parity_sat import indices, insert, lift, parity
 from principal_parity import common_basis, pencil_choice, pencil_hull, _toggle
 from quadratic_witness import compose
 
@@ -164,12 +164,82 @@ def affine_pencil(matrix, updates, equations):
     return None, len(high)
 
 
+def count_slice(clauses, equations):
+    """Decide a low-total-mass slice of occurrence space. Bits are occurrence values.
+
+    The proof uses one overlapping pair at equality. HIGH_MASS requests the
+    general determinant routine. No branch is needed within the mass promise.
+    """
+    rows = flat(equations)
+    if rows is None:
+        return "UNSAT", None
+    n = sum(map(len, clauses))
+    bad = []
+    j = 0
+    for c in clauses:
+        bad.append(tuple((1 << (j+i), int(t < 0)) for i, t in enumerate(c)))
+        j += len(c)
+
+    # Keep a basis of the current slice and add only the few rows of
+    # the failure event when measuring its conditional cardinality.
+    basis = {}
+    for a, bit in rows:
+        insert(a, bit, basis)
+
+    def extend(current, extra):
+        trial = current.copy()
+        for a, b in extra:
+            if insert(a, b, trial) == (0, 1):
+                return None
+        return trial
+
+    def size(current):
+        return 0 if current is None else 1 << (n-len(current))
+
+    def total(current):
+        return sum(size(extend(current, b)) for b in bad)
+
+    overlap = None
+    gap = size(basis)-total(basis)
+    if gap < 0:
+        return "HIGH_MASS", None
+    if not gap:
+        for i, a in enumerate(bad):
+            for b in bad[:i]:
+                if extend(basis, a+b) is not None:
+                    overlap = a+b
+                    break
+            if overlap is not None:
+                break
+        if overlap is None:
+            return "UNSAT", None
+    word = 0
+    for i in range(n):
+        zero = extend(basis, [(1 << i, 0)])
+        if zero is None:
+            word |= 1 << i
+            continue
+        lower = size(zero)-total(zero)
+        if overlap is not None:
+            lower += size(extend(zero, overlap))
+        if lower > 0:
+            basis = zero
+        else:
+            word |= 1 << i
+            basis = extend(basis, [(1 << i, 1)])
+    if basis is None or total(basis):
+        raise ArithmeticError("affine mass reconstruction failed")
+    return "SAT", word
+
+
 def solve_occurrences(clauses):
     """Complete signed decision. The second return value is an original model."""
     formula = [tuple(c) for c in clauses]
     groups, eq, (base, updates) = compile_two(formula)
     ties = [((1 << g[0]) | (1 << i), 0) for g in groups.values() for i in g[1:]]
-    word, _ = affine_pencil(base, updates, ties)
+    status, word = count_slice(formula, ties)
+    if status == "HIGH_MASS":
+        word, _ = affine_pencil(base, updates, ties)
     if word is None:
         return "UNSAT", None
     model = {name: bool(word >> g[0] & 1) for name, g in groups.items()}

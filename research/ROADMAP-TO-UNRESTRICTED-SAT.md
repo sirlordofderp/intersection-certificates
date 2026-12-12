@@ -1,6 +1,17 @@
 # From the quadratic SAT compiler to unrestricted decision
 
-## Current target — a prescribed bit across a family of inverses
+## Current target — reaching a prescribed vector jointly
+
+[The principal-set calculation](PRINCIPAL-PARITY.md) handles one arbitrary parity on binary rank-one switches. [The integer lattice](PRINCIPAL-LATTICE.md) lets us avoid one forbidden group sum for two representations over the same field. [The signed compiler](AFFINE-SECTION-SAT.md) needs a specified vector **equal** to zero. Every ordinary occurrence word gives one label, the vector of disagreements between occurrences of each variable. Meeting the target coordinates on different words is insufficient.
+
+1. **Seek a way to decide one fiber without listing the image.** Start with the two column options per occurrence from Section 3 of the signed compiler. Test a proposed operation on a pair of inputs with opposite answers and identical low-rank discrepancy projections. Every test on fewer than half the occurrence count can succeed on both. An operation using only these yes/no answers cannot be complete. Check whether the full coefficients, recovered witnesses and their interactions provide an additional invariant. Keep the older one-sided principal-minor containment problem separate.
+2. **Use the first overlap that the matrix method misses.** At total failure mass one, the pairwise overlap rule already solves all instances and reconstructs a word. Beyond that threshold seek a polynomially computable correction after conditioning on the actual ties. Require an additive bound on both children or a proof that a particular child is safe. Test large overlap, redundant clauses, independent and coupled contradictory components, the dense 24-bit case and unique assignments. Count any search for the correction. A failed lower bound cannot certify UNSAT.
+3. **Attack the high-rank term directly.** The complete occurrence solver uses $O(2^h(L+2)^{25})$ bit operations. In the repeated eight-clause example every nonzero direction in the compatible space has rank at least eight, independently of basis. Decomposition handles that particular example. A transferable advance would coordinate nonlocal changes without exhaustively guessing them, with a global bound on all attempted states and their bit lengths. Check both polynomial-time terminal decisions and original witness recovery.
+4. **Alternative route through degrees of inverse formulas.** The pinned inverse construction in Section 2 always has a quadratic solution, while discovery of a pinned affine one already suffices for unrestricted SAT. Even a guaranteed solver only on that explicit family would transfer. Derive genuine simplification of the active-occurrence conflicts or the source constraints before counting progress. The supplied quadratic inverse alone makes no decision.
+
+The solver has a complete exponential path. A polynomial one still needs a coverage theorem or an algorithm with a different bound. The bounds on the older three-outcome procedures below are unchanged.
+
+## Earlier target — a prescribed bit across a family of inverses
 
 Two different shortcuts have now been tested. [Joint projection](COLLECTIVE-JOIN.md) resolves the cycle below, but there is an explicit family where every exact binary projection tree in that message format has a superpolynomial intermediate row. Changing to quadratic equations removes this cost. [Hidden paired sections](PAIRED-SECTION.md) then act on some systems with independent polars and no common radical, supplying one affine right inverse for every target. One prescribed input bit can still encode arbitrary SAT. Neither advance removes `OUTSIDE` universally.
 
