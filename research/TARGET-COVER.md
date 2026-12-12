@@ -8,6 +8,8 @@ This is a written theorem with two structural steps checked in Lean. The proof h
 
 ## 1. The problem and the guarantee
 
+**Follow-up.** [Computing successive quotient layers](WIDE-TARGETS.md) removes the cubic test for wider groups under the same independence hypothesis. Its cost is polynomial in the input size plus the sum of the local alphabet sizes. It classifies all exceptions for unit normals. [Cycle elimination](CYCLE-ELIMINATION.md) gives a different representation for one family with unbounded widths.
+
 Work over $\mathbb F_2$. Group $N$ observations into $m=n+2$ nonempty blocks, $n\ge1$. Observation $j$ is the parity $p_j^T x$ of $n$ private bits. A supplied offset $b\in\mathbb F_2^N$ specifies the forbidden value at each position. A clause passes when **some** observation in its block differs from its forbidden value. For the main bound each block has two observations, so $N=2m$. Their two normals need not be independent.
 
 **Independence hypothesis.** For every choice of $n$ blocks there is a choice of one observation per chosen block giving $n$ independent normals. The choices may be different for each subset. This is testable by $\binom m2$ independent-transversal calls. The condition is stronger than having overall rank $n$. In particular it rules out an overloaded proper subset of at most $n$ blocks.
@@ -29,7 +31,7 @@ For two observations per block each $U_i=D(V_i)$ is a plane and the summand is t
 2. Compute the **exact** targets missed by all those choices, at most $1+d+m=2m+3$.
 3. Given any offset outside those target classes, find $x$ satisfying the original clauses by solving one consistent selected system. Check it on the supplied offset.
 
-For an individual query `recover(b)` returns a checked assignment or `None`. The latter means only that the selected systems missed. A true hole in the punctured sum is necessarily listed. The converse is false. The first part of the proof works for unrestricted block sizes with the same independence hypothesis. For larger blocks we make the small-exception conclusion conditional on an explicit rank test.
+For an individual query `recover(b)` returns a checked assignment or `None`. The latter means only that the selected systems missed. A true hole in the punctured sum is necessarily listed. The converse is false. The first part of the proof works for unrestricted block sizes with the same independence hypothesis. For larger blocks the cubic method in this note uses an explicit rank test. See the follow-up above when this test fails.
 
 ## 2. One selected system is a quadratic test on the target
 

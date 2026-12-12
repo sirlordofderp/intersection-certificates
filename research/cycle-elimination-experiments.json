@@ -1,0 +1,30 @@
+{
+  "cycles": [
+    {
+      "n": 6,
+      "targets": 4096,
+      "unsat": 2
+    },
+    {
+      "n": 8,
+      "targets": 65536,
+      "unsat": 2
+    }
+  ],
+  "signed": {
+    "sat": 109,
+    "streamed": 149,
+    "trials": 250
+  },
+  "tree": {
+    "blocks": 128,
+    "checked": [
+      "UNSAT",
+      "SAT"
+    ],
+    "controls": 127,
+    "method": "count",
+    "raw_clauses": 1024,
+    "raw_variables": 895
+  }
+}

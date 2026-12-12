@@ -1,0 +1,98 @@
+{
+  "arbitrary": 100,
+  "exhaustive": [
+    {
+      "holes": 11,
+      "layers": [
+        1,
+        7,
+        11,
+        11
+      ],
+      "queries": 512,
+      "repaired": 0,
+      "signs": 512,
+      "unsat": 88,
+      "variables": 3
+    },
+    {
+      "holes": 3,
+      "layers": [
+        1,
+        9,
+        15,
+        10
+      ],
+      "queries": 4096,
+      "repaired": 7,
+      "signs": 4096,
+      "unsat": 48,
+      "variables": 4
+    },
+    {
+      "holes": 2,
+      "layers": [
+        1,
+        11,
+        20,
+        13,
+        11
+      ],
+      "queries": 1170,
+      "repaired": 9,
+      "signs": 32768,
+      "unsat": 64,
+      "variables": 5
+    },
+    {
+      "holes": 2,
+      "layers": [
+        1,
+        13,
+        25,
+        12,
+        8
+      ],
+      "queries": 4903,
+      "repaired": 6,
+      "signs": 262144,
+      "unsat": 128,
+      "variables": 6
+    },
+    {
+      "holes": 11,
+      "layers": [
+        1,
+        7,
+        11,
+        11
+      ],
+      "queries": 256,
+      "repaired": 0,
+      "signs": 256,
+      "unsat": 44,
+      "variables": 2
+    }
+  ],
+  "ten": {
+    "layers": [
+      1,
+      21,
+      51,
+      42,
+      33,
+      23,
+      20
+    ],
+    "repairs": 18,
+    "signs": 1073741824,
+    "unsat": 2048
+  },
+  "wider": {
+    "recovered": 27594,
+    "rejected": 11,
+    "sat_missed": 133,
+    "templates": 25,
+    "unsat": 433
+  }
+}

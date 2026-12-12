@@ -1,6 +1,16 @@
 # From the quadratic SAT compiler to unrestricted decision
 
-## Current target — reaching a prescribed vector jointly
+## Current target — decide a simultaneous avoidance problem after exact projection
+
+[The constructive exterior argument](TARGET-COVER.md) produces actual linear systems, with at most $2m+3$ missed targets for two-option groups under its independence hypothesis. [The higher layers](WIDE-TARGETS.md) cover logarithmic widths in polynomial time and allow exact sign counts in the unit-normal case. They give no decision on a general missed affine target. The number of targets can be exponential with unbounded width, even when a single affine coset describes them.
+
+[The exact cycle projection](CYCLE-ELIMINATION.md) gives a test of whether a new method does more than remove auxiliary structure. It takes a block of arbitrary even length at least six to one forbidden affine flat on the shared variables. It also goes backwards. An unrestricted signed 3-CNF can be encoded using only six-cycles, then projected to its original constraints. Solving general simultaneous avoidance on that family in polynomial time would suffice. The mass-at-most-one algorithm handles arbitrary numbers of blocks and unbounded deficiency, but exceeds this guarantee on general inputs.
+
+1. **First priority is an operation on overlapping flats that changes the control problem itself.** For a feasible control $u$ define its violation count $v(u)=0$, extending $v$ to count violated flats at every control. Seek a polynomially constructible lower bound on $|\{u:v(u)=0\}|$ that can be kept positive by fixing bits, or an independent cover proof. Stress-test both polarities on signed formulas before and after the six-cycle encoding, including affine changes of controls. Require a bound on the cost and number of unsuccessful attempts. A test that always recognizes the sign already contains the decision problem.
+2. **Use the complete list as a more local test.** For each group $i$ project away $U_i$. In a fiber of the quotient, if no sum of the other punctured spaces lands there, the whole fiber is infeasible. If exactly one distinct sum lands there, that one point is infeasible. Two different sums fill the fiber after adding the punctured $U_i$. This follows because the translates omit different points. Seek a way to distinguish zero, one and two projected lifts without generating all sums. The unique missed model of the first paper defeats simply trying one change at a time.
+3. **Count the whole algorithm.** A method polynomial only in the number of explicitly listed exceptions still pays for $2^n$ on the singleton-plus-wide example. A bound that charges only elimination leaves the simultaneous problem on the controls untouched. Keep witness recovery, negative answers, bit sizes and the full search for a representation in the proof. The unrestricted signed bound remains $O(2^h(L+2)^{25})$ with potentially linear $h$.
+
+## Previous target — reaching a prescribed vector jointly
 
 The [genuine representative family](GENUINE-BASES.md) now preserves every single-value avoidance test with a fixed list of actual common bases. For a given signed input, the new question is whether the equality target can guide a different extraction that preserves even one basis attaining it whenever it exists. Any rule that checks existence with a complete SAT subroutine inside each deletion must charge for that subroutine.
 

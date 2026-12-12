@@ -19,6 +19,7 @@ defaultTargets = [
   "PairedSection",
   "PrincipalParity",
   "TargetCover",
+  "CycleElimination",
 ]
 
 [[require]]
@@ -171,4 +172,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "TargetCover"
+srcDir = "research"
+
+[[lean_lib]]
+name = "CycleElimination"
 srcDir = "research"
