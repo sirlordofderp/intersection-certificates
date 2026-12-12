@@ -39,7 +39,8 @@
     "PrincipalParity": "d7e25cd1122de7422cf5cea60bc0c3c5fbcfaacd4f41539c6842573617f196cb",
     "TargetCover": "47ea7d8b5f87d396363304b57f031ef173550c97e91e4978857f028dbd8b255c",
     "CycleElimination": "21af6a9f716daace447096250410c90db7af5fb149d338d912ee87774b56c858",
-    "PhaseCover": "9b0b1cbdf7f0c14eebdd37ca329384b4f071fb3da32f76da4531222d093f06cf"
+    "PhaseCover": "9b0b1cbdf7f0c14eebdd37ca329384b4f071fb3da32f76da4531222d093f06cf",
+    "WindingLift": "1fca3b37bbc1673283178ed9c0fbea4044f98301e73bb7269637e362d0499cca"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1420,6 +1421,39 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "WindingLift.edgeRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingLift.forcedBit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingLift.excludeSiblings": [
+      "propext"
+    ],
+    "WindingLift.shortRecovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingLift.descending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingLift.splitClause": [],
+    "WindingLift.triangle": [
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingLift.subdivision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1462,6 +1496,7 @@
     "check_target_layers.py": "matched",
     "check_cycle_elimination.py": "matched",
     "check_phase_cover.py": "matched",
+    "check_winding.py": "matched",
     "check_phase_barrier.py": "matched",
     "check_block_sum.py": "matched"
   }
