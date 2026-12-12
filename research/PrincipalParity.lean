@@ -278,6 +278,72 @@ theorem prime_dichotomy [Finite I] (prime : PrimeTable T) :
 
 end Calculus
 
+section Lift
+
+/-- A label on vertices whose value at the tail of each arc is the
+difference of a potential across the arc. -/
+def Tail {R : Type*} [Sub R] (arc : I → I → Prop) (x : I → R) : Prop :=
+  ∃ h : I → R, ∀ i j, arc i j → x i = h i - h j
+
+/-- An integral lift of a binary tail potential can be removed *before*
+division by two. All out-neighbors have identical potential, so there is
+still just one label per vertex. -/
+theorem split_tail (arc : I → I → Prop) (out : ∀ i, ∃ j, arc i j)
+    (a : I → ℤ) (h : Tail arc (fun i => (a i : ZMod 2))) :
+    ∃ z d : I → ℤ, Tail arc z ∧ a = z + (2 : ℤ) • d := by
+  classical
+  choose nextv edge using out
+  obtain ⟨p, pot⟩ := h
+  let z := fun i => (↑(p i).val : ℤ) - ↑(p (nextv i)).val
+  have tz : Tail arc z := by
+    refine ⟨fun i => ↑(p i).val, ?_⟩
+    intro i j e
+    have same := sub_right_inj.mp ((pot i (nextv i) (edge i)).symm.trans (pot i j e))
+    simp [z, same]
+  have dvd (i : I) : (2 : ℤ) ∣ a i - z i := by
+    have hh : ((a i - z i : ℤ) : ZMod 2) = 0 := by
+      simp [z, pot i (nextv i) (edge i)]
+    simpa using (ZMod.intCast_zmod_eq_zero_iff_dvd _ 2).mp hh
+  choose d hd using dvd
+  refine ⟨z, d, tz, ?_⟩
+  funext i
+  change a i = z i + 2 * d i
+  rw [← hd i]
+  ring
+
+/-- Each functional sums labels on one set or cycle. If parity invariants
+of F are tail potentials, and potentials telescope on both families, all
+power-of-two congruences on F hold on every cycle in C. -/
+theorem lift_congruences (arc : I → I → Prop) (out : ∀ i, ∃ j, arc i j)
+    (F C : Set ((I → ℤ) →ₗ[ℤ] ℤ))
+    (binary : ∀ a : I → ℤ, (∀ f ∈ F, (2 : ℤ) ∣ f a) →
+      Tail arc (fun i => (a i : ZMod 2)))
+    (tel : ∀ z : I → ℤ, Tail arc z → ∀ f ∈ F ∪ C, f z = 0)
+    (k : ℕ) (a : I → ℤ) (inv : ∀ f ∈ F, (2 : ℤ)^k ∣ f a) :
+    ∀ f ∈ C, (2 : ℤ)^k ∣ f a := by
+  induction k generalizing a with
+  | zero => simp
+  | succ k ih =>
+    have ev : ∀ f ∈ F, (2 : ℤ) ∣ f a := by
+      intro f hf
+      apply dvd_trans _ (inv f hf)
+      rw [pow_succ']
+      exact dvd_mul_right _ _
+    obtain ⟨z,d,tz,eq⟩ := split_tail arc out a (binary a ev)
+    have twice (f) (hf : f ∈ F ∪ C) : f a = 2 * f d := by
+      rw [eq, map_add, map_smul, tel z tz f hf, zero_add]
+      rfl
+    have reduced : ∀ f ∈ F, (2 : ℤ)^k ∣ f d := by
+      intro f hf
+      have h := inv f hf
+      rw [pow_succ', twice f (Or.inl hf)] at h
+      exact Int.dvd_of_mul_dvd_mul_left (by decide : (2 : ℤ) ≠ 0) h
+    intro f hf
+    rw [twice f (Or.inr hf), pow_succ']
+    exact mul_dvd_mul_left _ (ih d reduced f hf)
+
+end Lift
+
 section Pin
 abbrev Bit := ZMod 2
 variable {J : Type*}

@@ -53,6 +53,7 @@ EXPERIMENTS = {
     "check_collective_join.py": "collective-join-experiments.json",
     "check_paired_section.py": "paired-section-experiments.json",
     "check_principal_parity.py": "principal-parity-experiments.json",
+    "check_principal_lattice.py": "principal-lattice-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
