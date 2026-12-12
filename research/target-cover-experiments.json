@@ -1,0 +1,48 @@
+{
+  "coupled": {
+    "blocks": 49,
+    "chosen_control": 1024,
+    "controls": 11,
+    "mass_denominator": 2048,
+    "mass_numerator": 735,
+    "total_clauses": 441,
+    "total_variables": 354
+  },
+  "missed": {
+    "blocks": [
+      [
+        2,
+        7
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        1,
+        6
+      ]
+    ],
+    "minimum_changes": 2,
+    "model": 2,
+    "offset": 217,
+    "target": 121
+  },
+  "other_cubic_closures": 127,
+  "small": {
+    "accepted": 122,
+    "cubic_open": 6,
+    "recovered": 13890,
+    "rejected": 26,
+    "sat_missed": 371,
+    "unsat": 715
+  }
+}

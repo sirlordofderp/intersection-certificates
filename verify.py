@@ -18,7 +18,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "Rigidity", "ChoiceRigidity", "CycleList", "CycleUpper", "UniformCertificates", "WeightedEvaluation",
            "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding", "NormContraction",
            "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover", "SpinGram", "ParityRetraction",
-           "SwitchedPencil", "CollectiveJoin", "PairedSection", "PrincipalParity")
+           "SwitchedPencil", "CollectiveJoin", "PairedSection", "PrincipalParity", "TargetCover")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -55,6 +55,7 @@ EXPERIMENTS = {
     "check_principal_parity.py": "principal-parity-experiments.json",
     "check_principal_lattice.py": "principal-lattice-experiments.json",
     "check_syndrome_projection.py": "syndrome-projection-experiments.json",
+    "check_target_cover.py": "target-cover-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 

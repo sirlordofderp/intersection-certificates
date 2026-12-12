@@ -18,6 +18,7 @@ defaultTargets = [
   "CollectiveJoin",
   "PairedSection",
   "PrincipalParity",
+  "TargetCover",
 ]
 
 [[require]]
@@ -166,4 +167,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "PrincipalParity"
+srcDir = "research"
+
+[[lean_lib]]
+name = "TargetCover"
 srcDir = "research"
