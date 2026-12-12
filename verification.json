@@ -38,7 +38,8 @@
     "PairedSection": "42bb933315936cc4af7082ab26fa73677d0dc8005b68b868ecd29dcc67e6a36a",
     "PrincipalParity": "d7e25cd1122de7422cf5cea60bc0c3c5fbcfaacd4f41539c6842573617f196cb",
     "TargetCover": "47ea7d8b5f87d396363304b57f031ef173550c97e91e4978857f028dbd8b255c",
-    "CycleElimination": "21af6a9f716daace447096250410c90db7af5fb149d338d912ee87774b56c858"
+    "CycleElimination": "21af6a9f716daace447096250410c90db7af5fb149d338d912ee87774b56c858",
+    "PhaseCover": "9b0b1cbdf7f0c14eebdd37ca329384b4f071fb3da32f76da4531222d093f06cf"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1384,6 +1385,41 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "PhaseCover.cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.residual_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.small_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.telescope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.boundary_only": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.mass_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PhaseCover.quotient_lift": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1424,6 +1460,9 @@
     "check_syndrome_projection.py": "matched",
     "check_target_cover.py": "matched",
     "check_target_layers.py": "matched",
-    "check_cycle_elimination.py": "matched"
+    "check_cycle_elimination.py": "matched",
+    "check_phase_cover.py": "matched",
+    "check_phase_barrier.py": "matched",
+    "check_block_sum.py": "matched"
   }
 }

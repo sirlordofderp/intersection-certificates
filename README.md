@@ -2,6 +2,14 @@
 
 ## Current operating belief
 
+**Unrestricted SAT still has no polynomial bound here.** Our new result for review is a separation between two ways of proving that every assignment violates a clause. For an unbounded family of signed 3-CNFs, fitting the constant one to total squared error below one requires exponentially many weighted intersections of clause failures, even allowing arbitrary real weights. Signed quadratic phases give a linear-size exact certificate on the same inputs. For arbitrary affine supports the lower bound concerns total absolute coefficient weight. [Theorem, proof and corrected restriction argument](research/PHASE-COVER.md) · [Lean scope](research/PhaseCover.lean) · [Replay](research/phase-cover-experiments.json)
+
+**Quadratic phases face a weight obstruction of their own.** A different family of width-36 formulas requires exponential total absolute weight even with arbitrary quadratic phases on affine flats. Exponentially large coefficients can still use polynomially many bits. The result leaves that route open. [Proof and exact constants](research/PHASE-WEIGHT.md)
+
+**A change of representation solves the second family.** [`block_sum.solve`](research/block_sum.py) groups signed clauses, finds additive components by mixed differences, and removes translations of sums while retaining witness recovery. The written bound is $O((L+2)^{35})$ for the bounded procedure including possible `OPEN` exits. Complete mode costs $O((T+1)(L+2)^{35})$ for residual budget $T$, which can be exponential. A graph-coloring construction stalls even on two-bit components with three labels each. [Algorithms, bounds and obstructions](research/PACKING-AND-SUM.md) · [Tests](research/block-sum-experiments.json) · [Next target](research/ROADMAP-TO-UNRESTRICTED-SAT.md)
+
+## Earlier routes to prescribed targets
+
 **We can now hit a prescribed vector on all but a short explicit list of targets for a class of affine systems.** Suppose $m=n+2$ groups each have two binary observations on $n$ bits, and every $n$ groups admit independent representatives. Before seeing the forbidden bits we can compile a polynomial number of ordinary linear systems that cover all but at most $2m+3$ of the $2^{m+2}$ target classes. The written bit bound is $O((L+2)^{50})$. A missed class can still have a unique model. [Construction and limits](research/TARGET-COVER.md) · [Lean steps](research/TargetCover.lean) · [Replay](research/target-cover-experiments.json)
 
 **Wider groups and exact sign counts.** The new layer algorithm is polynomial when the largest group has logarithmic width under the same independence condition. For ordinary signed clauses it decides every exception and counts the unsatisfiable signings of one incidence pattern. [Proof and experiments](research/WIDE-TARGETS.md)

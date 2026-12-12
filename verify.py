@@ -19,7 +19,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "FaceProbe", "AffineElimination", "QuadraticWitness", "HighRankPadding", "NormContraction",
            "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover", "SpinGram", "ParityRetraction",
            "SwitchedPencil", "CollectiveJoin", "PairedSection", "PrincipalParity", "TargetCover",
-           "CycleElimination")
+           "CycleElimination", "PhaseCover")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -59,6 +59,9 @@ EXPERIMENTS = {
     "check_target_cover.py": "target-cover-experiments.json",
     "check_target_layers.py": "target-layers-experiments.json",
     "check_cycle_elimination.py": "cycle-elimination-experiments.json",
+    "check_phase_cover.py": "phase-cover-experiments.json",
+    "check_phase_barrier.py": "phase-barrier-experiments.json",
+    "check_block_sum.py": "block-sum-experiments.json",
 }
 ALLOWED = {"propext", "Classical.choice", "Quot.sound"}
 
