@@ -1,0 +1,28 @@
+{
+  "binary_matrices": 65536,
+  "sections": {
+    "paired": 24,
+    "all_targets": 17592,
+    "variables": 24,
+    "origin_greedy_rank": 7,
+    "shifted_rank": 12,
+    "unpromised": 160,
+    "certified_unpromised": 50
+  },
+  "higher": {
+    "random_differences": 100,
+    "hidden_degrees": [
+      3,
+      4,
+      5
+    ]
+  },
+  "full_pin_enumerations": 14,
+  "signed_models": [
+    1,
+    0,
+    8,
+    0,
+    3
+  ]
+}

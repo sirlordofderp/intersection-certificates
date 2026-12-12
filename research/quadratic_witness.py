@@ -334,6 +334,12 @@ def solve(F, target, *, degree=3):
         status, local, core = solve_core(current, target)
         if status != "OUTSIDE" or core["steps"]:
             stats["quadratic_core"] = core
+        if status == "OUTSIDE" and core["inputs"] >= 2*core["outputs"]:
+            from paired_section import paired_residual
+            local = paired_residual(current, target)
+            if local is not None:
+                status = "SAT"
+                stats["paired_section"] = True
         if local is not None:
             witness = offset ^ compose(local, columns)
             if F.value(witness) != target:

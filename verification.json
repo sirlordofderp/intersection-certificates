@@ -34,7 +34,8 @@
     "SpinGram": "523eeada3c244e1972edb1a1c1f42983676b8ba13459d80dfbc3daefd97a5cb7",
     "ParityRetraction": "c44eecc3947c94f499d8bf084d7fa7b4938f881f157ceded7d5f8498123567d6",
     "SwitchedPencil": "40b13def340111fd9a35449a366363b72755a1342f2419545a7c6a05f0ff50c5",
-    "CollectiveJoin": "a0f932225f9cc7bafd4eacd45d418c6e92a80836e9e850cbd555e11c5e0f74aa"
+    "CollectiveJoin": "a0f932225f9cc7bafd4eacd45d418c6e92a80836e9e850cbd555e11c5e0f74aa",
+    "PairedSection": "42bb933315936cc4af7082ab26fa73677d0dc8005b68b868ecd29dcc67e6a36a"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1285,7 +1286,27 @@
       "Quot.sound",
       "propext"
     ],
-    "CollectiveJoin.flip_certificate": []
+    "CollectiveJoin.flip_certificate": [],
+    "PairedSection.mixed_rigidity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PairedSection.extend_inverse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "PairedSection.shifted_columns": [],
+    "PairedSection.propagate": [
+      "propext"
+    ],
+    "PairedSection.one_pin_iff": [
+      "propext"
+    ],
+    "PairedSection.one_extra_iff": [
+      "propext"
+    ]
   },
   "experiments": {
     "check_experiments.py": "matched",
@@ -1318,6 +1339,7 @@
     "check_boolean_flat.py": "matched",
     "check_parity_retraction.py": "matched",
     "check_switched_pencil.py": "matched",
-    "check_collective_join.py": "matched"
+    "check_collective_join.py": "matched",
+    "check_paired_section.py": "matched"
   }
 }

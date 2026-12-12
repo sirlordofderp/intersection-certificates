@@ -16,6 +16,7 @@ defaultTargets = [
   "ParityRetraction",
   "SwitchedPencil",
   "CollectiveJoin",
+  "PairedSection",
 ]
 
 [[require]]
@@ -156,4 +157,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "CollectiveJoin"
+srcDir = "research"
+
+[[lean_lib]]
+name = "PairedSection"
 srcDir = "research"
