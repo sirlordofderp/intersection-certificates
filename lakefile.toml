@@ -25,6 +25,7 @@ defaultTargets = [
   "WindingNetwork",
   "WindingProgram",
   "CutGram",
+  "LocalHit",
 ]
 
 [[require]]
@@ -201,4 +202,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "CutGram"
+srcDir = "research"
+
+[[lean_lib]]
+name = "LocalHit"
 srcDir = "research"

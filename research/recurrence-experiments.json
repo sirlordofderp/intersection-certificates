@@ -1,0 +1,77 @@
+{
+  "truth_tables": {
+    "predicates": 256,
+    "budgets": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      12,
+      24,
+      48
+    ],
+    "checks": 2048,
+    "certificates": 1128,
+    "nonempty_periodic": 255
+  },
+  "affine": {
+    "cases": 300,
+    "certificates": 101
+  },
+  "benchmark": {
+    "variables": 91,
+    "clauses": 323,
+    "base_inputs": 8192,
+    "models": 3136,
+    "decoded_image": 3136,
+    "degree_at_least": 80,
+    "order_at_least": 803633087625381690047180999274330116505419011415345059551383070376559548888641369365,
+    "order_exceeds_power_of_two": 278
+  },
+  "disjoint": [
+    {
+      "clauses": 1,
+      "models": 7,
+      "recurring_order_at_least": 2,
+      "score_order_at_most": 105
+    },
+    {
+      "clauses": 2,
+      "models": 49,
+      "recurring_order_at_least": 5,
+      "score_order_at_most": 2536
+    },
+    {
+      "clauses": 4,
+      "models": 2401,
+      "recurring_order_at_least": 104,
+      "score_order_at_most": 62236
+    },
+    {
+      "clauses": 8,
+      "models": 5764801,
+      "recurring_order_at_least": 388604,
+      "score_order_at_most": 1536478
+    },
+    {
+      "clauses": 16,
+      "models": 33232930569601,
+      "recurring_order_at_least": 191006720348852,
+      "score_order_at_most": 39385486
+    },
+    {
+      "clauses": 32,
+      "models": 1104427674243920646305299201,
+      "recurring_order_at_least": 43662327630906943159747181163750701,
+      "score_order_at_most": 960040514
+    }
+  ],
+  "growing": {
+    "annihilator_order": 11,
+    "checked_shifts": 260,
+    "centers": 32,
+    "masks": 4,
+    "satisfiable_miss": true
+  }
+}

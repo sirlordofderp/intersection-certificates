@@ -43,7 +43,8 @@
     "WindingLift": "1fca3b37bbc1673283178ed9c0fbea4044f98301e73bb7269637e362d0499cca",
     "WindingNetwork": "0c362f88999bb6ec9be9c7460e66fbbd2838f203fd78f65e2538a16fb7542890",
     "WindingProgram": "9bfd443d4972b005c1131bd446a4b94a0e520d115973d09ffb4d7fbaa2053877",
-    "CutGram": "6db9a95c01bcfb3610a2e55b5fe37fc6a7fb951e45c4d7b36147e5515fcac501"
+    "CutGram": "6db9a95c01bcfb3610a2e55b5fe37fc6a7fb951e45c4d7b36147e5515fcac501",
+    "LocalHit": "28df7c40d803fc9221bcb216475524240dd1e864081fb76e25c4e9d58da57198"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1540,6 +1541,36 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "LocalHit.missing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalHit.minimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalHit.extract": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalHit.divides_code": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalHit.fourth_power": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "LocalHit.weighted_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1586,6 +1617,7 @@
     "check_winding_network.py": "matched",
     "check_winding_program.py": "matched",
     "check_cut_gram.py": "matched",
+    "check_recurrence.py": "matched",
     "check_phase_barrier.py": "matched",
     "check_block_sum.py": "matched"
   }

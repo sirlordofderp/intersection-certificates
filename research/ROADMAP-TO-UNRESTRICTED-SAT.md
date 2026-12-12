@@ -2,6 +2,8 @@
 
 ## Current target — select a rejecting input to a binary span program
 
+**A sufficient route through the choice problem.** Try mapping free bits to candidate terminal cuts before testing opposite crossings. The [recurrence transfer](RECURRENCE-TRANSFER.md) gives a finite search under a bounded local representation, while [sparse solution sets](RECURRENCE-BARRIER.md) obstruct that representation even after bijections. The [decoder question](DENSITY-DECODERS.md) specifies the construction and cost guarantees needed for arbitrary inputs. It remains open.
+
 The [cycle-winding investigation](WINDING-LIFT.md) makes the cost of a fixed step polynomial. It also places a complete SAT encoding inside the first two steps. Uniform subdivision moves the same question to bipartite graphs with a supplied coloring. Increasing precision or recovering a single fixed lift does not settle the choice problem.
 
 The [network construction](WINDING-NETWORK.md) rules out a universal polynomial bound on exact lists of either successful or failed affine regions. The [span-program characterization](WINDING-PROGRAM.md) gives a polynomial representation for the entire rejection predicate at this transition. Success at an input means some binary linear functional separates the target from every enabled row.

@@ -1,5 +1,11 @@
 # Research provenance
 
+## Recurrence transfer and decoder example
+
+The maintainer suggested studying a collection of theorem statements attributed to Levent. Formulations of the Skolem and positivity problems motivated the progression argument. The shared files contained proof placeholders. No claim about the underlying work, its authorship or its verification is needed for the [transfer note](research/RECURRENCE-TRANSFER.md). Codex developed the argument, formalized its finite part and prepared the implementation and checks. The CRT encoding of SAT, exponential-polynomial descriptions of recurrences, cyclotomic degrees, Boolean interpolation and Walsh restriction are established tools. The note links background sources. The [order comparison](research/RECURRENCE-BARRIER.md) reuses the project's earlier 91-variable example. Historical priority for the combination has not been established.
+
+## Project background
+
 The repository is maintained by [sirlordofderp](https://github.com/sirlordofderp). The maintainer directed the research question, set the standards for originality and reproducibility, and authorized publication. OpenAI Codex proposed the conjectures, worked through the proofs and counterexamples, wrote the Lean and Python sources, ran the checks, and prepared the notes. This attribution describes the discovery process. It does not imply endorsement or human peer review by OpenAI, the Lean community, or the upstream project.
 
 The work began with samples of actual assignments preserving patterns of falsified clauses. The next stage studied trees supporting those patterns and the certificate degree that a hidden tree guarantees. The present note asks what can be learned from labelled intersection sizes alone. The separation between promised counting and recognizing the promise emerged by comparing normal equations with a nonnegative residual, then constructing parity populations indistinguishable at the preceding order. The differential tests use direct pointwise equations and explicit small populations as reference calculations.
