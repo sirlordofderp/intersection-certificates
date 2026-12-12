@@ -1,5 +1,9 @@
 # Research provenance
 
+## Coded witness recovery
+
+The maintainer set the goal of eliminating inconclusive exits on unrestricted SAT. Codex developed the [interval argument and reader](research/CODED-TRANSPORT.md), [coverage bound](research/TRANSPORT-BARRIER.md), Lean proofs and replay as part of the investigation of witness-preserving transformations. The construction uses classical polynomial evaluation codes, binary Hadamard words and Welch–Berlekamp decoding. The notes distinguish the formal core from the written arguments and link background work on local generators. No priority or peer-review claim is made.
+
 ## Recurrence transfer and decoder example
 
 The maintainer suggested studying a collection of theorem statements attributed to Levent. Formulations of the Skolem and positivity problems motivated the progression argument. The shared files contained proof placeholders. No claim about the underlying work, its authorship or its verification is needed for the [transfer note](research/RECURRENCE-TRANSFER.md). Codex developed the argument, formalized its finite part and prepared the implementation and checks. The CRT encoding of SAT, exponential-polynomial descriptions of recurrences, cyclotomic degrees, Boolean interpolation and Walsh restriction are established tools. The note links background sources. The [order comparison](research/RECURRENCE-BARRIER.md) reuses the project's earlier 91-variable example. Historical priority for the combination has not been established.

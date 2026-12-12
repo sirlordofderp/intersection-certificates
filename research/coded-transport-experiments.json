@@ -1,0 +1,41 @@
+{
+  "supports_by_radius": [
+    167,
+    20802,
+    42686,
+    1879,
+    1
+  ],
+  "antipodes": 8,
+  "decoding": {
+    "messages_with_noise": 1530,
+    "minimum_distance": {
+      "1": 20,
+      "2": 16,
+      "3": 20,
+      "4": 64,
+      "5": 56,
+      "6": 64,
+      "7": 176,
+      "8": 160
+    }
+  },
+  "recovery": {
+    "bits": 544,
+    "heavy": 2,
+    "light": 34,
+    "centers": 4,
+    "light_patterns": 17179869184,
+    "verified_messages": [
+      23,
+      53
+    ],
+    "cap_declined": true,
+    "yes_miss": true
+  },
+  "guard": {
+    "fixed_messages": 16,
+    "visible_on_guard": 1,
+    "code_bits": 176
+  }
+}

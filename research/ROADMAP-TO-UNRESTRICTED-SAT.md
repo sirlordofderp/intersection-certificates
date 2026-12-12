@@ -1,6 +1,10 @@
 # From the quadratic SAT compiler to unrestricted decision
 
-## Current target — select a rejecting input to a binary span program
+## Current target — preserve one recoverable model
+
+The [coded reader](CODED-TRANSPORT.md) makes polynomially many predictions sufficient if the high-impact bit count is logarithmic and at least one correct prediction has a sound certificate of the specified kind. The [coverage bound](TRANSPORT-BARRIER.md) rules out demanding that all models have such certificates in a natural local regime. Start with transformations that can merge solutions. Seek a deterministic construction from the clauses alone and a checkable argument that a model survives whenever one exists. Charge the cost of finding and composing transformations, including failures. Track impacts of the composed circuit. Test on families hiding the encoder and on formulas with a unique model, where merging offers no advantage. Without a general construction the reader may still miss every solution.
+
+## Alternative target — select a rejecting input to a binary span program
 
 **A sufficient route through the choice problem.** Try mapping free bits to candidate terminal cuts before testing opposite crossings. The [recurrence transfer](RECURRENCE-TRANSFER.md) gives a finite search under a bounded local representation, while [sparse solution sets](RECURRENCE-BARRIER.md) obstruct that representation even after bijections. The [decoder question](DENSITY-DECODERS.md) specifies the construction and cost guarantees needed for arbitrary inputs. It remains open.
 

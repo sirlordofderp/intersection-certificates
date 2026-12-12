@@ -44,7 +44,8 @@
     "WindingNetwork": "0c362f88999bb6ec9be9c7460e66fbbd2838f203fd78f65e2538a16fb7542890",
     "WindingProgram": "9bfd443d4972b005c1131bd446a4b94a0e520d115973d09ffb4d7fbaa2053877",
     "CutGram": "6db9a95c01bcfb3610a2e55b5fe37fc6a7fb951e45c4d7b36147e5515fcac501",
-    "LocalHit": "28df7c40d803fc9221bcb216475524240dd1e864081fb76e25c4e9d58da57198"
+    "LocalHit": "28df7c40d803fc9221bcb216475524240dd1e864081fb76e25c4e9d58da57198",
+    "CodedTransport": "1bec19987457f29db80c4920db29db05899b8b67c92cbce55c16f1a68d94af68"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1571,6 +1572,21 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "CodedTransport.from_sums": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CodedTransport.shrink": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "CodedTransport.recover": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1618,6 +1634,7 @@
     "check_winding_program.py": "matched",
     "check_cut_gram.py": "matched",
     "check_recurrence.py": "matched",
+    "check_coded_transport.py": "matched",
     "check_phase_barrier.py": "matched",
     "check_block_sum.py": "matched"
   }

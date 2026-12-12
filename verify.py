@@ -20,7 +20,7 @@ MODULES = ("ClauseIntervals", "ClauseTrees", "ClauseSpan", "IntersectionOrder", 
            "PfaffianSlice", "FullSpanTarget", "LocalSelector", "TailCover", "SpinGram", "ParityRetraction",
            "SwitchedPencil", "CollectiveJoin", "PairedSection", "PrincipalParity", "TargetCover",
            "CycleElimination", "PhaseCover", "WindingLift", "WindingNetwork", "WindingProgram", "CutGram",
-           "LocalHit")
+           "LocalHit", "CodedTransport")
 EXPERIMENTS = {
     "check_experiments.py": "experiments.json",
     "check_clause_trees.py": "tree-experiments.json",
@@ -66,6 +66,7 @@ EXPERIMENTS = {
     "check_winding_program.py": "winding-program-experiments.json",
     "check_cut_gram.py": "cut-gram-experiments.json",
     "check_recurrence.py": "recurrence-experiments.json",
+    "check_coded_transport.py": "coded-transport-experiments.json",
     "check_phase_barrier.py": "phase-barrier-experiments.json",
     "check_block_sum.py": "block-sum-experiments.json",
 }
