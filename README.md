@@ -8,6 +8,8 @@
 
 **An integer repair for the span-program construction.** [Private carries and folded heights](research/WINDING-PROGRAM.md#repair-by-private-carries-and-folded-heights) turn every separating vector into a proper coloring of a polynomial-size graph with the specified winding residues. The extra cycles cancel multiples of eight that can obstruct realization in the original construction. The result holds at every supplied input. Finding a successful input still encodes SAT.
 
+**A small search space can still miss the only witness.** [The binary cut matrix](research/CUT-GRAM.md) admits a logarithmic-rank relaxation for every distinct-variable signed triple system. On a family with a unique satisfying assignment, the entire column space of one such feasible matrix misses every compatible cut. [Lean algebra](research/CutGram.lean) · [Replay](research/cut-gram-experiments.json)
+
 ## Earlier certificate and additive results
 
 **Unrestricted SAT still has no polynomial bound here.** Our new result for review is a separation between two ways of proving that every assignment violates a clause. For an unbounded family of signed 3-CNFs, fitting the constant one to total squared error below one requires exponentially many weighted intersections of clause failures, even allowing arbitrary real weights. Signed quadratic phases give a linear-size exact certificate on the same inputs. For arbitrary affine supports the lower bound concerns total absolute coefficient weight. [Theorem, proof and corrected restriction argument](research/PHASE-COVER.md) · [Lean scope](research/PhaseCover.lean) · [Replay](research/phase-cover-experiments.json)

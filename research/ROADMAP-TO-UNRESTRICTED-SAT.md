@@ -12,6 +12,8 @@ The [network construction](WINDING-NETWORK.md) rules out a universal polynomial 
 
 [The carry repair](WINDING-PROGRAM.md#repair-by-private-carries-and-folded-heights) overcomes wraparound on a new graph for every supplied setting. It preserves the existence of a one-step lift in the source graph. Applications to unrestricted SAT must also preserve the final decision on the original input.
 
+**A first selection rule fails.** [Logarithmic binary cut rank](CUT-GRAM.md) makes the entire column space small enough to search. That space can exclude the unique model. Any repair must show how to select or modify the matrix using global information, maintain a genuine cut when one exists, and bound the total number of modifications. Use the seven-clause planted example before trying a large benchmark.
+
 ## Previous target — coordinated selection from three-element sets
 
 Our new [signed decomposition](PACKING-AND-SUM.md#4-the-unresolved-product-contains-graph-3-coloring) isolates a small local alphabet where the general difficulty persists. Take one nonzero two-bit label per vertex and edge of a graph. Require $p_u+p_v+p_{uv}=0$ at every edge. A solver must find such labels or prove they cannot exist. This is exactly 3-coloring and transfers to signed SAT in both directions. Minimum degree two suffices to block the current pruning and period tests. Even the target and the shapes of all the local images can be specified in advance. Further reducing the local table budget alone cannot settle this family.
