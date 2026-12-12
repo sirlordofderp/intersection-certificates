@@ -1,0 +1,55 @@
+# The expressive power of a single winding obstruction
+
+[Graph construction and converse](winding_program.py) · [Lean](WindingProgram.lean) · [Checks](check_winding_program.py) · [Outputs](winding-program-experiments.json) · [Definitions](WINDING-LIFT.md)
+
+**Characterization for review.** The Boolean functions represented by *failure* of a mod-four winding assignment to have an admissible mod-eight child, with the free parent bits specified by affine functions of the input, are equivalent up to polynomial construction and size to binary span programs. The lower construction always supplies an admissible parent. It can even use literal and constant substitutions in a suitable forest. In the opposite direction we count an invalid parent as failing.
+
+A binary span program has a target vector and a list of vectors, each available under a specified input literal or always available. It accepts when the target is in the binary span of the available rows. This classical model is due to [Karchmer and Wigderson](https://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/KW93/proc.pdf). We use ordinary nonmonotone programs. No conjecture about their lower bounds is needed.
+
+## From a graph to a program
+
+In the notation of [the lifting theorem](WINDING-LIFT.md), write the parent $u=b+2p$ with fundamental parities $b$ and affine bits $p$. Beyond length ten every residue of the right parity is allowed modulo eight. Indeed odd lengths at least nine allow $\pm1,\pm3$, and even lengths at least twelve also allow four. Thus one can enumerate simple cycles through length ten. For each, enumerate the at most $2^{10}$ settings of the parent bits on its chords. With those bits fixed the cycle gives no condition, an equation $az=d$ on the new bits, or the contradiction $0=1$. Use the augmented equation vector $(a,d)$ under the corresponding conjunction of tests. The child equations are inconsistent iff $(0,1)$ is in the span of the available vectors, by binary elimination. `rejection_rows` returns this intermediate representation.
+
+Here are explicit conversions to ordinary literal controls. For a condition requiring a parity of input bits, use a layered graph with two states per layer. Start at parity zero and move from a state to its XOR with the next bit using an edge under the corresponding literal. At each fixed input this is a matching between adjacent layers. Concatenate such tests in series at their designated endpoints for conjunction, using private vertices. They connect start to finish as an undirected graph exactly when all tests pass. Constants can be simplified first.
+
+To guard a vector $v$, give each private graph vertex its own coordinate except at the start, whose coordinate is deleted. Insert the binary edge incidence rows under their controls, with zero in the program coordinates. Insert one unconditional row with $v$ and the finish coordinate. To cancel private coordinates while using this last row, finish must connect to start. Necessity follows by summing coordinates in the finish component if it excludes start. Sufficiency follows by summing along a path. A condition known to be true just supplies $v$ directly. Private coordinates are disjoint between guards and the span target is padded with zeros. This proves the upper translation.
+
+## From an arbitrary program to a graph
+
+Write the program rows as $a_i$ and the target as $h$ in dimension $d$. The program rejects iff there is a separator $y$ with $h y=1$ and $a_i y=0$ on every enabled row. This is the elementary dual of span membership, extending a basis of the row span when $h$ lies outside it. More generally use equations $a_i y=b_i$, including the target equation always enabled. We build one graph in which the parent has a child exactly when these equations are consistent. Therefore **program acceptance equals failed lifting**.
+
+### Base cycles
+
+Make a bouquet of edge-disjoint cycles with a single common vertex. Each cycle is simple with its own other vertices. Pick a traversal on each.
+
+* One triangle with prescribed total $1$ modulo four forces $1$ modulo eight.
+* Each coordinate $j$ has a length-twelve cycle of total zero modulo four. Its lifted total can be $4y_j$, with either bit allowed.
+* Each equation has two private length-six cycles with the same parent total $s_i$, zero when enabled and two when disabled. Call their lifted totals $p_i,q_i$.
+
+For each equation require total zero modulo eight around the word consisting of its selected coordinate cycles once each, four traversals of the triangle if $b_i=1$, then its two private cycles in opposite directions. Thus
+$$
+4\left(\sum_{j:a_{ij}=1} y_j+b_i\right)+p_i-q_i=0\pmod 8.
+$$
+An enabled pair forces $p_i=q_i=0$ by the length-six test. A disabled pair permits either $+2$ or $-2$ independently, so the difference supplies zero or four at will. Private choices do not affect other equations. Each word already has total zero modulo four.
+
+### Enforcing each word by an ordinary simple graph
+
+Write its closed vertex sequence as $v_0,\ldots,v_{k-1},v_0$. Here $k$ is even and at least twelve, the $v_i$ can repeat, but consecutive vertices are distinct. Make five new rings of length $k$ with distinct vertices at each position and layer. Join corresponding positions successively from the word through all five rings. Cap the fifth ring by a new center adjacent to the even positions. All added vertices are private to this word. The ring strips have square faces, as does the cap. Repeated vertices on the word never identify new vertices or create parallel edges.
+
+Every admissible mod-eight child has zero total on every square. Summing around one strip transfers the word total to the next ring by cancellation of radial edges. The cap squares sum to the final ring, forcing total zero. This direction does not assume that there are no other short cycles.
+
+Conversely put the desired totals on one edge of each base cycle with zeros elsewhere. Copy the word edge labels horizontally onto every ring, assigning zero radially. Around the cap extend by prefix sums, assigning the outward edge from the center to even position $j$ the sum of the first $j$ word labels. This is consistent exactly because the word total vanishes. Apply this construction both modulo four for the parent and modulo eight for a proposed child. Reduction commutes with it. Normalizing on any fixed spanning tree gives the desired chord coordinates.
+
+**Check every cycle.** A closed walk avoiding cap centers projects back to the bouquet by collapsing radial links and copying ring edges to the corresponding word steps. Its sum is unchanged and only radial steps disappear. Their number is even by layer parity, so the allowed set for the projected length is contained in the original one. The bouquet tests suffice by decomposition into simple cycles and reversals. A simple cycle touching a center and the bouquet has length at least twelve, since they are six layers apart in both directions. It has the right parity. To see this globally, propagate the potential for edge labels minus one modulo two from the bouquet, alternating along radial edges. At each cap all even-position prefix labels give the same required center potential since the index is even. All cycles of length at least twelve therefore pass. A cycle touching a center and avoiding the bouquet stays inside one disk. Within the positive layers the labels are exact potential differences by prefix summation, and the ring-and-cap graph is bipartite. Its sum zero is allowed. This completes the sufficiency argument for both precisions.
+
+The mod-four family is affine because changing a switch adds two on a specified list of edges, followed by linear forest normalization. For literal substitution use the tree containing every base cycle except its labeled edge, all outward radial links and just the link to cap position zero per disk. All tree labels vanish. Each remaining edge depends on at most one switch, since each disk implements one equation. The implementation instead uses a standard BFS tree and returns the resulting affine coordinates.
+
+## Costs and limits
+
+For explicit input length $B$ plus two, the graph-to-program direction has at most $2^{10}B^{10}$ cycle settings up to constant factors, $O(B)$ additional states per guard and $O(B^{11})$ total coordinates and rows. Even dense vectors, Gaussian elimination and sequential table manipulations admit a loose fixed polynomial bit bound, for example $O(B^{50})$ with direct indexed loops for construction and elimination on bit arrays. In the other direction each word length is linear in the number of nonzero row entries plus a constant. There are only five layers per word. The graph has linear size in the listed rows, dimensions and nonzeros. Constructing its coordinates, the affine substitution and a child from a separator fits the same loose bound. Polynomial-time evaluation at a fixed input follows in both directions.
+
+For an arbitrary choice of the original input bits, existence of **some** rejecting setting of a span program already captures SAT. For a direct example, give every clause its own terminal path as in [the network construction](WINDING-NETWORK.md), enabled edge by edge when the literal is false. The target is the incidence of the terminal pair, and the available vectors are edge incidences. A path supplies the target by summation. Disconnection precludes it by summing on the start component. Include an unconditional terminal edge for an empty clause. Every satisfying assignment disconnects the terminals and conversely. This distinction prevents using the characterization as a polynomial SAT claim.
+
+A successful mod-eight child on the disk construction need not realize an integer coloring in the given class. Take the three enabled binary equations $y_1=1$, $y_2=1$, $y_1+y_2=0$. Modulo eight the two shared cycle totals $4,4$ work. For an actual coloring all square relations must hold over the integers. The triangle total must be $1$ and the enabled private totals zero, by their lengths and prescribed residues. Thus both single-coordinate words force shared totals $-4$, and the third word cannot have sum zero. Use the [pinned construction](WINDING-LIFT.md) or [connectivity construction](WINDING-NETWORK.md) when a terminal coloring guarantee is needed.
+
+[Tests](check_winding_program.py) enumerate the controlled spans and all candidate children on three small graphs. In the other direction they test every switch setting on three assembled graphs up to 598 vertices. They compare brute-force equation solutions with elimination of actual square and bouquet equations. In positive cases a full mod-eight vector is independently separated by the short-walk oracle, including cycles not named as faces. In negative cases inconsistency on a subset of actual cycles suffices. Lean checks the six-cycle switch, its simultaneous elimination with shared variables, and telescoping across a strip. The full graph equivalence, guard construction, and cost arguments remain written proofs. This is AI-assisted research for review, with no claim to priority.

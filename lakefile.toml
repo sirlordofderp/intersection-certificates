@@ -23,6 +23,7 @@ defaultTargets = [
   "PhaseCover",
   "WindingLift",
   "WindingNetwork",
+  "WindingProgram",
 ]
 
 [[require]]
@@ -191,4 +192,8 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "WindingNetwork"
+srcDir = "research"
+
+[[lean_lib]]
+name = "WindingProgram"
 srcDir = "research"

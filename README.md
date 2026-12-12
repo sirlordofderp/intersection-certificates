@@ -2,6 +2,12 @@
 
 ## Current operating belief
 
+**One winding step is polynomial. Choosing a step that survives the next one already encodes unrestricted SAT.** The [cycle construction](research/WINDING-LIFT.md) produces every immediate extension of a given admissible parent as one binary affine space, with a loose written single-parent bit bound of $O(B^{20})$ for explicit graph and query length $B$. Deciding whether a specified parent has a grandchild is NP-complete even on bipartite graphs supplied with a coloring. On the signed SAT encoding, a surviving choice recovers a genuine model. The complete control enumerates up to $2^{r-1}$ choices for cycle rank $r$.
+
+**The choice of representation matters on both sides of this test.** [A connectivity construction](research/WINDING-NETWORK.md) requires exponentially many affine regions to list either the successes or the failures, although one graph traversal decides each setting and recovers a witness on success. [A pair of translations](research/WINDING-PROGRAM.md) characterizes mod-four to mod-eight failure by binary span programs up to polynomial size. Selecting the input to such a program remains the central unresolved task. These are written proofs for review with selected Lean lemmas and replayable tests. [Verification record](verification.json) · [Research priorities](research/ROADMAP-TO-UNRESTRICTED-SAT.md)
+
+## Earlier certificate and additive results
+
 **Unrestricted SAT still has no polynomial bound here.** Our new result for review is a separation between two ways of proving that every assignment violates a clause. For an unbounded family of signed 3-CNFs, fitting the constant one to total squared error below one requires exponentially many weighted intersections of clause failures, even allowing arbitrary real weights. Signed quadratic phases give a linear-size exact certificate on the same inputs. For arbitrary affine supports the lower bound concerns total absolute coefficient weight. [Theorem, proof and corrected restriction argument](research/PHASE-COVER.md) · [Lean scope](research/PhaseCover.lean) · [Replay](research/phase-cover-experiments.json)
 
 **Quadratic phases face a weight obstruction of their own.** A different family of width-36 formulas requires exponential total absolute weight even with arbitrary quadratic phases on affine flats. Exponentially large coefficients can still use polynomially many bits. The result leaves that route open. [Proof and exact constants](research/PHASE-WEIGHT.md)

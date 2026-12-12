@@ -1,0 +1,39 @@
+{
+  "to_program": [
+    {
+      "rows": 26,
+      "parents": 8,
+      "failures": 8
+    },
+    {
+      "rows": 134,
+      "parents": 64,
+      "failures": 52
+    },
+    {
+      "rows": 24,
+      "parents": 8,
+      "failures": 6
+    }
+  ],
+  "to_graph": [
+    {
+      "vertices": 134,
+      "rank": 134,
+      "parents": 2,
+      "failures": 1
+    },
+    {
+      "vertices": 538,
+      "rank": 534,
+      "parents": 8,
+      "failures": 1
+    },
+    {
+      "vertices": 598,
+      "rank": 600,
+      "parents": 4,
+      "failures": 1
+    }
+  ]
+}

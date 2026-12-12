@@ -1,6 +1,16 @@
 # From the quadratic SAT compiler to unrestricted decision
 
-## Current target — coordinated selection from three-element sets
+## Current target — select a rejecting input to a binary span program
+
+The [cycle-winding investigation](WINDING-LIFT.md) makes the cost of a fixed step polynomial. It also places a complete SAT encoding inside the first two steps. Uniform subdivision moves the same question to bipartite graphs with a supplied coloring. Increasing precision or recovering a single fixed lift does not settle the choice problem.
+
+The [network construction](WINDING-NETWORK.md) rules out a universal polynomial bound on exact lists of either successful or failed affine regions. The [span-program characterization](WINDING-PROGRAM.md) gives a polynomial representation for the entire rejection predicate at this transition. Success at an input means some binary linear functional separates the target from every enabled row.
+
+1. **Search for an input and a separating functional together.** Group rows by the controlling bit and polarity. For each bit, a functional must annihilate one whole group or the other, while taking value one on the common target. This is exact since the bit can then be set to enable the annihilated group. Empty groups impose no restriction. Keep the resulting subspaces implicit. The challenge is to preserve at least one jointly feasible functional or prove none exists.
+2. **Challenge every operation on the simple signed instance.** Take one path per clause, with an edge enabled by a false literal and target the terminal pair. A separating functional is a vertex cut. Repeated controls can force incompatible choices on different paths. A rule that can always coordinate these cuts in polynomial total time already suffices for SAT. A rule requiring independent controls misses this case.
+3. **Use both obstruction families.** Test exponential affine lists on the series and parallel network, and wraparound on the three-equation disk example. Keep count of all intermediate spaces, unsuccessful choices and bit costs. Any complete polynomial decision procedure yields recovery by variable pinning on the original CNF. A polynomial fixed-input evaluation gives no such decision guarantee.
+
+## Previous target — coordinated selection from three-element sets
 
 Our new [signed decomposition](PACKING-AND-SUM.md#4-the-unresolved-product-contains-graph-3-coloring) isolates a small local alphabet where the general difficulty persists. Take one nonzero two-bit label per vertex and edge of a graph. Require $p_u+p_v+p_{uv}=0$ at every edge. A solver must find such labels or prove they cannot exist. This is exactly 3-coloring and transfers to signed SAT in both directions. Minimum degree two suffices to block the current pruning and period tests. Even the target and the shapes of all the local images can be specified in advance. Further reducing the local table budget alone cannot settle this family.
 

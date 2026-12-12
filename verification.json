@@ -40,7 +40,9 @@
     "TargetCover": "47ea7d8b5f87d396363304b57f031ef173550c97e91e4978857f028dbd8b255c",
     "CycleElimination": "21af6a9f716daace447096250410c90db7af5fb149d338d912ee87774b56c858",
     "PhaseCover": "9b0b1cbdf7f0c14eebdd37ca329384b4f071fb3da32f76da4531222d093f06cf",
-    "WindingLift": "1fca3b37bbc1673283178ed9c0fbea4044f98301e73bb7269637e362d0499cca"
+    "WindingLift": "1fca3b37bbc1673283178ed9c0fbea4044f98301e73bb7269637e362d0499cca",
+    "WindingNetwork": "0c362f88999bb6ec9be9c7460e66fbbd2838f203fd78f65e2538a16fb7542890",
+    "WindingProgram": "b28e69d330c2a0c744bfe0f4434e5f678021d6c6e9696911a6ffb70145c860bb"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1454,6 +1456,39 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "WindingNetwork.same": [
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingNetwork.seam": [
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingNetwork.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingNetwork.connector": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingProgram.gate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingProgram.switchSystem": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "WindingProgram.strip": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1497,6 +1532,8 @@
     "check_cycle_elimination.py": "matched",
     "check_phase_cover.py": "matched",
     "check_winding.py": "matched",
+    "check_winding_network.py": "matched",
+    "check_winding_program.py": "matched",
     "check_phase_barrier.py": "matched",
     "check_block_sum.py": "matched"
   }
