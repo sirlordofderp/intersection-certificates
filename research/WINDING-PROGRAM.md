@@ -53,3 +53,42 @@ For an arbitrary choice of the original input bits, existence of **some** reject
 A successful mod-eight child on the disk construction need not realize an integer coloring in the given class. Take the three enabled binary equations $y_1=1$, $y_2=1$, $y_1+y_2=0$. Modulo eight the two shared cycle totals $4,4$ work. For an actual coloring all square relations must hold over the integers. The triangle total must be $1$ and the enabled private totals zero, by their lengths and prescribed residues. Thus both single-coordinate words force shared totals $-4$, and the third word cannot have sum zero. Use the [pinned construction](WINDING-LIFT.md) or [connectivity construction](WINDING-NETWORK.md) when a terminal coloring guarantee is needed.
 
 [Tests](check_winding_program.py) enumerate the controlled spans and all candidate children on three small graphs. In the other direction they test every switch setting on three assembled graphs up to 598 vertices. They compare brute-force equation solutions with elimination of actual square and bouquet equations. In positive cases a full mod-eight vector is independently separated by the short-walk oracle, including cycles not named as faces. In negative cases inconsistency on a subset of actual cycles suffices. Lean checks the six-cycle switch, its simultaneous elimination with shared variables, and telescoping across a strip. The full graph equivalence, guard construction, and cost arguments remain written proofs. This is AI-assisted research for review, with no claim to priority.
+
+
+## Repair by private carries and folded heights
+
+For related boundary extension questions compare [Three-coloring triangle-free graphs on surfaces VI](https://www.sciencedirect.com/science/article/pii/S0095895623000965). The use of winding constraints on quadrangulations has a long history. Here the boundary is a word that can traverse a base cycle repeatedly. We explicitly choose and fill each disk, without any hypothesis that the assembled graph embeds in a fixed surface.
+
+**Stronger theorem.** For every binary span program we can construct a graph and a family of prescribed mod-four parents such that for *every* input the following are equivalent.
+
+1. The program rejects.
+2. Its parent admits a mod-eight child.
+3. Some proper coloring has that mod-four parent.
+
+Every separating vector yields a coloring. Every compatible coloring returns a separating vector by reading the length-twelve coordinate totals modulo eight and dividing by four. The construction is uniform over inputs. It allows us to reselect auxiliary high bits. We make no claim that every particular child is realizable.
+
+Use `Program(..., exact=True)`. For an equation of weight $k$ and right side $b$, add
+$$
+R=\left\lfloor (k+b+1)/2\right\rfloor
+$$
+private length-twelve cycles, each prescribed zero modulo four. Append **two** traversals of each to the boundary word. For modified word length $K$ use $K/2+1$ rings. Twice each new total vanishes modulo eight, so every child must still solve the same enabled equations. The parent is admissible by the same projection argument. The extra depth only increases the distance to a cap.
+
+Conversely take a separator $y$. Choose shared integer windings $4y_j$ and triangle winding one. For each equation let $T$ count selected coordinates with $y_j=1$ and let $e=(T+b)\bmod 2$. An enabled equation has $e=0$. Use $p=q=s$ for $e=0$, and $p=2,q=-2$ for $e=1$ (necessarily disabled). The uncorrected winding sum is $4(T+b+e)$. The integer $c=(T+b+e)/2$ is between zero and $R$. Give the first $c$ private cycles winding $-4$, the others zero. Their repeated traversals contribute $-8c$, so the entire word now has winding zero **over the integers**. The correction costs linear space before filling the word.
+
+Color each base cycle of length $l$ and chosen winding $w$ by taking $(l+3w)/2$ steps $+1$ and the rest $-1$, starting at the common vertex with color zero. Each count is integral and in range. Lift the signed steps of each boundary word to integer prefix heights, starting at zero. They return to zero, even when the word visits the same vertex many times. Repeated visits can have different heights but always agree in color. A height at position $i$ has magnitude at most $\min(i,K-i)$.
+
+To fill a ring, replace each height $z$ by $z-1$ for $z>0$ and by $z+1$ otherwise. Vertical edges now have unit differences. Adjacent integers still map to adjacent integers, including the pair $0,1$ which is exchanged. After $K/2$ applications all heights are between $-1$ and $1$. One more puts every height in $\{0,1\}$. The final ring alternates, so the even positions agree. Give the cap center the opposite height. Reducing modulo three yields a proper coloring of the entire graph.
+
+To check its class, subtract the desired mod-four labeling from the coloring's winding labeling in forest coordinates. The difference has zero sum on each base cycle and each square. It is therefore a potential difference on the bouquet. Extend the potential to each next ring along the radial links. The strip squares enforce every horizontal link. The cap squares make the extensions to the center agree. Thus the difference vanishes on all cycles. This argument also works modulo eight for the specific child chosen by the construction.
+
+With $S$ the explicit program and input length plus two, the sum of modified word lengths is $O(S)$ and the sum of their squares is $O(S^2)$. This bounds vertices and edges, including all layers. Reading the switch bits, elimination for a separator or inconsistency, filling the disks, computing coordinates, and checking each edge and parent use polynomially many operations on $O(S)$-bit quantities. A loose $O(S^{20})$ total bit and space allowance suffices even with sequential table scans. The graph is built once. The affine map is obtainable by evaluating the parent at zero and each input unit vector. One may also split long binary sums into unconditional partial-sum equations of weight at most three, enabling the final test only under its original control. Each resulting word then has bounded length, giving a linear number of graph elements. The implementation uses the quadratic-size version.
+
+**Consequence.** Composing both translations converts the entire single-step acceptance predicate of any given graph into a family of genuine coloring requests on another graph of polynomial size. It preserves the existence of an immediate lift at each specified input. It need not produce a coloring of the source graph, and it gives no efficient choice among all input settings. The construction controls only the carries it deliberately introduces.
+
+The repaired tests cover all 96 switch and candidate-vector pairs in three systems, recovering 51 colorings with the required winding data. A failed vector test is not a search over all graph colorings. Necessity uses the square and base-cycle proof above. Lean additionally verifies the integer reserve, preservation of unit steps, the iterated height bound and the final two-value range. Assembly of the global coloring, the normalization argument and all complexity bounds remain written proofs.
+
+
+An additional [standalone stress test](stress_winding.py) runs the four-path example through all 168 spanning trees (1,344 parent tests, 336 checked failures). It then uses signed clauses to build a controlled incidence system, enumerates cuts on the tiny input graphs, and checks the repaired coloring and parent on the corresponding large graphs, up to 16,087 vertices. Run `python -E -B research/stress_winding.py` separately. This extra check is outside the automated verification count.
+
+
+The standalone test also compares all three lift steps through modulus sixteen with simple-cycle enumeration on 162 seeded graphs of orders six through fourteen. It checks both scaled four-path failures at modulus eight and compares complete winding sets with brute-force coloring on the smaller random graphs.

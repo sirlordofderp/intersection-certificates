@@ -51,10 +51,36 @@ def lower(n, rows):
     return dict(vertices=g.n, rank=g.r, parents=len(table), failures=dead)
 
 
+def repaired(n, rows):
+    p = Program(n, rows, exact=True)
+    tested = yes = witnesses = 0
+    for bits in range(1 << len(rows)):
+        off = {i for i in range(len(rows)) if bits >> i & 1}
+        u = p.coordinates(off)
+        live = False
+        for x in range(1 << n):
+            tested += 1
+            ok = all(i in off or parity(x & a) == b for i, (a, b) in enumerate(rows))
+            try:
+                colors = p.coloring(off, x)
+            except ValueError:
+                assert not ok
+                continue
+            assert ok and p.graph.check(colors)
+            assert tuple(w % 4 for w in p.graph.winding(colors)) == u
+            live = True
+            witnesses += 1
+        yes += live
+    return dict(vertices=p.graph.n, assignments=tested, live_parents=yes, colorings=witnesses)
+
+
 if __name__ == "__main__":
     graphs = [Graph(4, combinations(range(4), 2)), graph_nae(3, [(1, 2, 3)]),
               Graph(7, [(i, (i+1) % 7) for i in range(7)] + [(0, 3), (1, 5)])]
     print(json.dumps(dict(to_program=[upper(g) for g in graphs],
                           to_graph=[lower(0, [(0, 1)]),
                                     lower(2, [(1, 0), (2, 0), (3, 1)]),
-                                    lower(3, [(7, 1), (7, 0)])]), indent=2))
+                                    lower(3, [(7, 1), (7, 0)])],
+                          exact=[repaired(2, [(1, 1), (2, 1), (3, 0)]),
+                                 repaired(2, [(1, 1), (2, 1), (3, 1)]),
+                                 repaired(4, [(15, 1)])]), indent=2))

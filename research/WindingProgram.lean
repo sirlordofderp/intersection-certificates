@@ -45,4 +45,43 @@ theorem strip (n : ℕ) (u v r : ℕ → ℤ)
     rw [Finset.sum_range_succ, Finset.sum_range_succ]
     omega
 
+/-- The lift chooses t active coordinates. A disabled discrepancy
+contributes one further unit. The reserve suffices to pay every carry. -/
+theorem carry (t k b e : ℤ) (ht : 0 ≤ t) (hk : t ≤ k)
+    (hb : b = 0 ∨ b = 1) (he : e = 0 ∨ e = 1) (ok : (t+b+e) % 2 = 0) :
+    ∃ c : ℤ, 0 ≤ c ∧ c ≤ (k+b+1)/2 ∧ 4*(t+b+e) + 2*(-4)*c = 0 := by
+  exact ⟨(t+b+e)/2, by omega⟩
+
+def foldHeight (z : ℤ) := if z > 0 then z - 1 else z + 1
+
+theorem foldEdges (u v : ℤ) (edge : u-v = 1 ∨ u-v = -1) :
+    (foldHeight u - u = 1 ∨ foldHeight u - u = -1) ∧
+    (foldHeight u - foldHeight v = 1 ∨ foldHeight u - foldHeight v = -1) := by
+  unfold foldHeight
+  split_ifs <;> omega
+
+def after (z : ℤ) : ℕ → ℤ
+  | 0 => z
+  | n+1 => foldHeight (after z n)
+
+theorem foldBound (z : ℤ) (n : ℕ) :
+    -max 1 (|z| - (n : ℤ)) ≤ after z n ∧ after z n ≤ max 1 (|z| - (n : ℤ)) := by
+  induction n with
+  | zero =>
+    simp only [after, Nat.cast_zero, sub_zero]
+    have h := neg_abs_le z
+    have k := le_abs_self z
+    omega
+  | succ n ih =>
+    rw [after]
+    unfold foldHeight
+    split <;> omega
+
+theorem cap (z : ℤ) (n : ℕ) (h : |z| ≤ (n : ℤ)) :
+    after z (n+1) = 0 ∨ after z (n+1) = 1 := by
+  have := foldBound z n
+  rw [after]
+  unfold foldHeight
+  split <;> omega
+
 end WindingProgram

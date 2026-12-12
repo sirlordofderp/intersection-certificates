@@ -35,5 +35,25 @@
       "parents": 4,
       "failures": 1
     }
+  ],
+  "exact": [
+    {
+      "vertices": 5671,
+      "assignments": 32,
+      "live_parents": 8,
+      "colorings": 14
+    },
+    {
+      "vertices": 8526,
+      "assignments": 32,
+      "live_parents": 7,
+      "colorings": 13
+    },
+    {
+      "vertices": 10603,
+      "assignments": 32,
+      "live_parents": 2,
+      "colorings": 24
+    }
   ]
 }

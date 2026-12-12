@@ -38,8 +38,9 @@ class Program:
     The parent has a child iff the active equations a.y=b are consistent.
     The graph is fixed for every setting of the switch bits.
     """
-    def __init__(self, n, equations):
+    def __init__(self, n, equations, *, exact=False):
         self.n = n
+        self.exact = exact
         self.equations = tuple(equations)
         edges, self.faces, self.loops = [], [], []
         size = 1
@@ -61,9 +62,13 @@ class Program:
             word = [v for i in range(n) if a >> i & 1 for v in shared[i]]
             word += anchor * (4*b)
             word += loop(6) + [0, *reversed(loop(6)[1:])]
-            self.disks.append((word, size))
+            reserve = (a.bit_count()+b+1)//2 if exact else 0
+            for _ in range(reserve):
+                word += loop(12)*2
+            depth = len(word)//2 + 1 if exact else 5
+            self.disks.append((word, size, reserve, depth))
             prev, length = word, len(word)
-            for _ in range(5):
+            for _ in range(depth):
                 nxt = list(range(size, size+length))
                 size += length
                 edges.extend(zip(prev, nxt))
@@ -77,9 +82,7 @@ class Program:
             size += 1
         self.graph = Graph(size, edges)
 
-    def coordinates(self, off, y=None):
-        """Canonical parent, or a child using a separating vector y."""
-        mod = 4 if y is None else 8
+    def totals(self, off, y):
         vals = [1] + [4*((y or 0) >> j & 1) for j in range(self.n)]
         for i, (a, b) in enumerate(self.equations):
             s = 2 if i in off else 0
@@ -87,20 +90,33 @@ class Program:
             if flip and not s:
                 raise ValueError("unsatisfied active row")
             vals.extend([s, -s if flip else s])
+            reserve = self.disks[i][2]
+            if self.exact and y is not None:
+                carry = ((a & y).bit_count()+b+int(flip))//2
+                assert 0 <= carry <= reserve
+                vals.extend([-4]*carry + [0]*(reserve-carry))
+            else:
+                vals.extend([0]*reserve)
+        return vals
+
+    def coordinates(self, off, y=None):
+        """Canonical parent, or a child using a separating vector y."""
+        mod = 4 if y is None else 8
+        vals = self.totals(off, y)
         labels = {(p[0], p[1]): v for p, v in zip(self.loops, vals)}
 
         def step(i, j):
             return labels.get((i, j), 0) - labels.get((j, i), 0)
 
-        for word, start in self.disks:
+        for word, start, _, depth in self.disks:
             value = 0
             for k, (i, j) in enumerate(zip(word, word[1:] + word[:1])):
                 length = len(word)
-                for d in range(5):
+                for d in range(depth):
                     v = start + length*d
                     labels[v+k, v+(k+1) % length] = step(i, j)
                 if k % 2 == 0:
-                    labels[start+5*length, start+4*length+k] = value % mod
+                    labels[start+depth*length, start+(depth-1)*length+k] = value % mod
                 value += step(i, j)
             assert value % mod == 0
         g = self.graph
@@ -110,6 +126,32 @@ class Program:
                 if g.depth[i] < g.depth[j] and (min(i, j), max(i, j)) in g.tree:
                     potential[j] = potential[i] + step(i, j)
         return tuple((potential[i]+step(i, j)-potential[j]) % mod for i, j in g.chords)
+
+    def coloring(self, off, y):
+        """Construct an actual coloring in the specified parent for the repaired graph."""
+        if not self.exact:
+            raise ValueError("requires exact=True")
+        colors = [0]*self.graph.n
+        for p, w in zip(self.loops, self.totals(off, y)):
+            plus = (len(p)+3*w)//2
+            for i, v in enumerate(p):
+                colors[v] = (2*min(i, plus)-i) % 3
+        for word, start, _, depth in self.disks:
+            heights = [0]
+            for i, j in zip(word, word[1:]+word[:1]):
+                step = (colors[j]-colors[i]) % 3
+                assert step
+                heights.append(heights[-1] + (1 if step == 1 else -1))
+            if heights.pop() != 0:
+                raise ArithmeticError("word failed to close")
+            for _ in range(depth):
+                heights = [z-1 if z > 0 else z+1 for z in heights]
+                colors[start:start+len(word)] = [z % 3 for z in heights]
+                start += len(word)
+            assert len(set(heights[::2])) == 1
+            colors[start] = (heights[0]+1) % 3
+        assert tuple(v % 8 for v in self.graph.winding(colors)) == self.coordinates(off, y)
+        return tuple(colors)
 
     def necessary(self, parent):
         """Test square and base-loop equations on actual graph chords."""
