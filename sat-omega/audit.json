@@ -2537,6 +2537,93 @@
           ]
         }
       }
+    },
+    {
+      "batch": "15",
+      "module": "BlindTranscript",
+      "4.8.0": {
+        "path": "sources/Batch15/track5/BlindTranscript.lean",
+        "sha256": "752c1c91f0f39236cf312a526ed6670baec216e13fbe2443f580ee75fa177827",
+        "axioms": {
+          "SAT.B15.BlindTranscript.baseline_budget": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B15.BlindTranscript.untouched_trace": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B15.BlindTranscript.budget_leaves_alias": [
+            "propext",
+            "Quot.sound",
+            "Classical.choice"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch15/track5/BlindTranscript.lean",
+        "sha256": "752c1c91f0f39236cf312a526ed6670baec216e13fbe2443f580ee75fa177827",
+        "axioms": {
+          "SAT.B15.BlindTranscript.baseline_budget": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B15.BlindTranscript.untouched_trace": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B15.BlindTranscript.budget_leaves_alias": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "15",
+      "module": "SingletonAveraging",
+      "4.8.0": {
+        "path": "sources/Batch15/track6/SingletonAveraging.lean",
+        "sha256": "d6f1f566344379686c4b3fe13682a852885c2ee340263c136e848a5a88178800",
+        "axioms": {
+          "SAT.B15.SingletonAveraging.exchange": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B15.SingletonAveraging.pointwise_cost": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B15.SingletonAveraging.half_cost": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch15/track6/SingletonAveraging.lean",
+        "sha256": "d6f1f566344379686c4b3fe13682a852885c2ee340263c136e848a5a88178800",
+        "axioms": {
+          "SAT.B15.SingletonAveraging.exchange": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B15.SingletonAveraging.pointwise_cost": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B15.SingletonAveraging.half_cost": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
     }
   ]
 }
