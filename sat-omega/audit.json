@@ -2624,6 +2624,86 @@
           ]
         }
       }
+    },
+    {
+      "batch": "16",
+      "module": "FibreObstruction",
+      "4.8.0": {
+        "path": "sources/Batch16/track5/FibreObstruction.lean",
+        "sha256": "5c6e85a746f606baab4489e3eff7dff56b25f1f3e6ea514222e663d21f453227",
+        "axioms": {
+          "SAT.B16.FibreObstruction.invisible_shift_in_kernel": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B16.FibreObstruction.trivial_kernel_forbids_nonzero_invisible_shift": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch16/track5/FibreObstruction.lean",
+        "sha256": "5c6e85a746f606baab4489e3eff7dff56b25f1f3e6ea514222e663d21f453227",
+        "axioms": {
+          "SAT.B16.FibreObstruction.invisible_shift_in_kernel": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B16.FibreObstruction.trivial_kernel_forbids_nonzero_invisible_shift": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "16",
+      "module": "TwinTriangles",
+      "4.8.0": {
+        "path": "sources/Batch16/track6/TwinTriangles.lean",
+        "sha256": "58a5bc9a4c1f7fd886991a8f5e309e1edf42e47c564f7bcc345fcca891093b18",
+        "axioms": {
+          "SAT.B16.TwinTriangles.degree_two": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B16.TwinTriangles.six_edges": [],
+          "SAT.B16.TwinTriangles.paths_stay_in_component": [
+            "propext"
+          ],
+          "SAT.B16.TwinTriangles.disconnected": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch16/track6/TwinTriangles.lean",
+        "sha256": "58a5bc9a4c1f7fd886991a8f5e309e1edf42e47c564f7bcc345fcca891093b18",
+        "axioms": {
+          "SAT.B16.TwinTriangles.degree_two": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B16.TwinTriangles.six_edges": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B16.TwinTriangles.paths_stay_in_component": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B16.TwinTriangles.disconnected": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
     }
   ]
 }
