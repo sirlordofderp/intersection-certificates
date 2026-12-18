@@ -27,6 +27,11 @@ defaultTargets = [
   "CutGram",
   "LocalHit",
   "CodedTransport",
+  "OmegaProjection",
+  "OmegaCharts",
+  "OmegaLinear",
+  "OmegaRepair",
+  "OmegaKeys",
 ]
 
 [[require]]
@@ -211,4 +216,24 @@ srcDir = "research"
 
 [[lean_lib]]
 name = "CodedTransport"
+srcDir = "research"
+
+[[lean_lib]]
+name = "OmegaProjection"
+srcDir = "research"
+
+[[lean_lib]]
+name = "OmegaCharts"
+srcDir = "research"
+
+[[lean_lib]]
+name = "OmegaLinear"
+srcDir = "research"
+
+[[lean_lib]]
+name = "OmegaRepair"
+srcDir = "research"
+
+[[lean_lib]]
+name = "OmegaKeys"
 srcDir = "research"

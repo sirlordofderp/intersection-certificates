@@ -45,7 +45,12 @@
     "WindingProgram": "9bfd443d4972b005c1131bd446a4b94a0e520d115973d09ffb4d7fbaa2053877",
     "CutGram": "6db9a95c01bcfb3610a2e55b5fe37fc6a7fb951e45c4d7b36147e5515fcac501",
     "LocalHit": "28df7c40d803fc9221bcb216475524240dd1e864081fb76e25c4e9d58da57198",
-    "CodedTransport": "1bec19987457f29db80c4920db29db05899b8b67c92cbce55c16f1a68d94af68"
+    "CodedTransport": "1bec19987457f29db80c4920db29db05899b8b67c92cbce55c16f1a68d94af68",
+    "OmegaProjection": "7987afc7a6aad03f7ece1e143eebfdcf7062ba88b273a410ca746a1eafa4033f",
+    "OmegaCharts": "880dccc2e6cd958e36331561a36efcd41b8593de1ae316ce10fadf120489ac5e",
+    "OmegaLinear": "14209bbd27b09f9287daa6cb77490d7d42cd8b9a1dce33ebe6093d2e7e9b1ee7",
+    "OmegaRepair": "af055f3891d566ce17d8967e1aebc2817418bf78341b57ea6f114c6c32d27bfa",
+    "OmegaKeys": "9837bf691b8af2ff5a875bc5573d5cdd04906cdb1441691f1c6d3345de3c9c90"
   },
   "axioms": {
     "ClauseIntervals.gap_iff_two_completions": [
@@ -1587,6 +1592,74 @@
       "Classical.choice",
       "Quot.sound",
       "propext"
+    ],
+    "OmegaProjection.forced_or_free": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaProjection.projection": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaProjection.compose_lift": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaCharts.preserves": [],
+    "OmegaCharts.lift_point": [],
+    "OmegaCharts.covered_iff": [
+      "Classical.choice"
+    ],
+    "OmegaCharts.disjoint_refutes": [],
+    "OmegaCharts.hull_full": [
+      "propext"
+    ],
+    "OmegaCharts.joint_failure": [],
+    "OmegaLinear.linear": [
+      "propext"
+    ],
+    "OmegaLinear.split_value": [
+      "propext"
+    ],
+    "OmegaLinear.substitution": [
+      "propext"
+    ],
+    "OmegaLinear.forced": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaLinear.eliminate": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaLinear.length": [
+      "propext"
+    ],
+    "OmegaLinear.exact_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaRepair.serial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaRepair.joint": [],
+    "OmegaRepair.stale": [
+      "propext"
+    ],
+    "OmegaKeys.read_slot": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaKeys.patterns": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OmegaKeys.key_injective": [
+      "Quot.sound",
+      "propext"
     ]
   },
   "experiments": {
@@ -1635,6 +1708,7 @@
     "check_cut_gram.py": "matched",
     "check_recurrence.py": "matched",
     "check_coded_transport.py": "matched",
+    "check_omega.py": "matched",
     "check_phase_barrier.py": "matched",
     "check_block_sum.py": "matched"
   }

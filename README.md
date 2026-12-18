@@ -2,6 +2,8 @@
 
 ## Current operating belief
 
+**SAT-Ω formal verification.** The [proof ledger](OMEGA-VERIFICATION.md) now records exact private linear recovery for each fixed public input, the shared chart criterion, repair composition and a representation-specific obstruction. The unresolved step is constructing affordable progress for every reachable residual while preserving a genuine witness on satisfiable inputs.
+
 **We can sometimes recover an assignment without finding a successful seed.** Given a predictor of an error-correcting encoding, [one decoding per setting of the high-impact bits](research/CODED-TRANSPORT.md) recovers every model covered by the stated local tests. The written cost is $O((2^h+1)(L+2)^{20})$ with the predictor included in $L$. [Lean](research/CodedTransport.lean) checks the combinatorial core. Building such predictors with logarithmic $h$ and at least one covered model on every satisfiable input remains open. An empty candidate list alone cannot justify UNSAT.
 
 **Why aim for one witness?** On [a family of width-three formulas](research/TRANSPORT-BARRIER.md), no polynomial list of predictors with polylogarithmic input dependence per output and polylogarithmic certificate arity can expose every model, even with arbitrarily many certificates. The proof is written. This leaves room for transformations that merge many solutions. [Replay](research/coded-transport-experiments.json)

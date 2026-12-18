@@ -1,0 +1,12 @@
+{
+  "projection": {
+    "feasible": 26251,
+    "infeasible": 39285
+  },
+  "charts": {
+    "SAT": 14311,
+    "UNSAT": 50601,
+    "OUTSIDE_yes": 600,
+    "OUTSIDE_no": 24
+  }
+}
