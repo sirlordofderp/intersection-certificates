@@ -2704,6 +2704,64 @@
           ]
         }
       }
+    },
+    {
+      "batch": "17",
+      "module": "BidirectedCover",
+      "4.8.0": {
+        "path": "sources/Batch17/track5/BidirectedCover.lean",
+        "sha256": "046dd38d74e12a6667ef73361c47afbbecb662fceb8d33f50c0bc85b69122925",
+        "axioms": {
+          "SAT.B17.BidirectedCover.edge_forces_return": [],
+          "SAT.B17.BidirectedCover.retained_acyclic_iff_cover": [
+            "Classical.choice",
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch17/track5/BidirectedCover.lean",
+        "sha256": "046dd38d74e12a6667ef73361c47afbbecb662fceb8d33f50c0bc85b69122925",
+        "axioms": {
+          "SAT.B17.BidirectedCover.edge_forces_return": [],
+          "SAT.B17.BidirectedCover.retained_acyclic_iff_cover": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "17",
+      "module": "TernaryHole",
+      "4.8.0": {
+        "path": "sources/Batch17/track6/TernaryHole.lean",
+        "sha256": "1c9265cca26b6075fdd7a2685aa65b8f03e6a38e27ea893e6bac82aaceb9743b",
+        "axioms": {
+          "SAT.B17.TernaryHole.full_binary_projections": [],
+          "SAT.B17.TernaryHole.missing_triple_survives": [
+            "propext"
+          ],
+          "SAT.B17.TernaryHole.no_pairwise_presentation": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch17/track6/TernaryHole.lean",
+        "sha256": "1c9265cca26b6075fdd7a2685aa65b8f03e6a38e27ea893e6bac82aaceb9743b",
+        "axioms": {
+          "SAT.B17.TernaryHole.full_binary_projections": [],
+          "SAT.B17.TernaryHole.missing_triple_survives": [
+            "propext"
+          ],
+          "SAT.B17.TernaryHole.no_pairwise_presentation": [
+            "propext"
+          ]
+        }
+      }
     }
   ]
 }
