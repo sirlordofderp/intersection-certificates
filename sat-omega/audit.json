@@ -2762,6 +2762,78 @@
           ]
         }
       }
+    },
+    {
+      "batch": "18",
+      "module": "ForwardOnlyOr",
+      "4.8.0": {
+        "path": "sources/Batch18/track5/ForwardOnlyOr.lean",
+        "sha256": "ce9a6f530c507661e18fd425feb86aec4510234ec3ee170f1b33de256febd500",
+        "axioms": {
+          "SAT.B18.ForwardOnlyOr.exact_implies_forward": [
+            "propext"
+          ],
+          "SAT.B18.ForwardOnlyOr.surplus_iff": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch18/track5/ForwardOnlyOr.lean",
+        "sha256": "ce9a6f530c507661e18fd425feb86aec4510234ec3ee170f1b33de256febd500",
+        "axioms": {
+          "SAT.B18.ForwardOnlyOr.exact_implies_forward": [
+            "propext"
+          ],
+          "SAT.B18.ForwardOnlyOr.surplus_iff": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "18",
+      "module": "CountHullGap",
+      "4.8.0": {
+        "path": "sources/Batch18/track6/CountHullGap.lean",
+        "sha256": "5472ccc235e48fe94d88dbdb4f233c214ac1eebc588ef14d001350a673fedbdf",
+        "axioms": {
+          "SAT.B18.CountHullGap.full_difference_lattice": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B18.CountHullGap.exact_convex_interval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B18.CountHullGap.quota_one_in_both_hulls_not_support": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch18/track6/CountHullGap.lean",
+        "sha256": "5472ccc235e48fe94d88dbdb4f233c214ac1eebc588ef14d001350a673fedbdf",
+        "axioms": {
+          "SAT.B18.CountHullGap.full_difference_lattice": [
+            "propext",
+            "Quot.sound"
+          ],
+          "SAT.B18.CountHullGap.exact_convex_interval": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "SAT.B18.CountHullGap.quota_one_in_both_hulls_not_support": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      }
     }
   ]
 }
