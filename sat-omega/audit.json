@@ -2475,6 +2475,68 @@
           "SAT.B13.CollapsedLabels.no_label_readout_at_false": []
         }
       }
+    },
+    {
+      "batch": "14",
+      "module": "CubicInverseCorner",
+      "4.8.0": {
+        "path": "sources/Batch14/track5/CubicInverseCorner.lean",
+        "sha256": "6b902a776d4d1fbe4fb8c6dc2c0e3930b84a4be0dd3f2309d48ac055fe5de8df",
+        "axioms": {
+          "SAT.B14.CubicInverseCorner.forced_corner": [],
+          "SAT.B14.CubicInverseCorner.quadratic_cannot_match": [],
+          "SAT.B14.CubicInverseCorner.no_quadratic_inverse_corner": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch14/track5/CubicInverseCorner.lean",
+        "sha256": "6b902a776d4d1fbe4fb8c6dc2c0e3930b84a4be0dd3f2309d48ac055fe5de8df",
+        "axioms": {
+          "SAT.B14.CubicInverseCorner.forced_corner": [],
+          "SAT.B14.CubicInverseCorner.quadratic_cannot_match": [],
+          "SAT.B14.CubicInverseCorner.no_quadratic_inverse_corner": []
+        }
+      }
+    },
+    {
+      "batch": "14",
+      "module": "FibreChecks",
+      "4.8.0": {
+        "path": "sources/Batch14/track6/FibreChecks.lean",
+        "sha256": "89aa1f5ef0044895f3f5c22fb0b37fdb6352f42022e0a27e10ffa58328831bd5",
+        "axioms": {
+          "SAT.B14.FibreChecks.flip_twice": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.identity_inverse_iff": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.collision_on_true": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.erase_injective_iff": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch14/track6/FibreChecks.lean",
+        "sha256": "89aa1f5ef0044895f3f5c22fb0b37fdb6352f42022e0a27e10ffa58328831bd5",
+        "axioms": {
+          "SAT.B14.FibreChecks.flip_twice": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.identity_inverse_iff": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.collision_on_true": [
+            "propext"
+          ],
+          "SAT.B14.FibreChecks.erase_injective_iff": [
+            "propext"
+          ]
+        }
+      }
     }
   ]
 }

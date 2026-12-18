@@ -1,6 +1,6 @@
 # SAT-Ω · Boolean proof library
 
-Trevor Ponto and Dots developed this research. Dots supplied the batch formalizations. Codex checked the SAT routing, source digests and Lean replay separately. This edition covers Batches 01–13 through 18 December 2026.
+Trevor Ponto and Dots developed this research. Dots supplied the batch formalizations. Codex checked the SAT routing, source digests and Lean replay separately. This edition covers Batches 01–14 through 18 December 2026.
 
 [Research overview](../README.md) · [Earlier five-module ledger](../OMEGA-VERIFICATION.md) · [Report catalog](reports.csv) · [Source map](sources.csv) · [Declaration audits](audit.json)
 
@@ -32,9 +32,9 @@ The [catalog](reports.csv) contains the 480 historical titles and SHA-256 digest
 
 The track numbers in the source folders refer to formalization assignments. The G numbers below refer to the original research tracks. SAT work retains original namespaces, including GSD where the source used it. The totals here count SAT modules only.
 
-## The 59 modules
+## The 61 modules
 
-The 230 named checks include supporting lemmas. Batch 05 supplied three compatibility files for Lean 4.36.0. Two correspond to Batch 04 originals and one to Batch 05. They cover the same 14 names as their originals. Select a module for its original source or the adjacent version link for its compatibility copy.
+The 237 named checks include supporting lemmas. Batch 05 supplied three compatibility files for Lean 4.36.0. Two correspond to Batch 04 originals and one to Batch 05. They cover the same 14 names as their originals. Select a module for its original source or the adjacent version link for its compatibility copy.
 
 | Batch | Research | Lean source | Names | Checked scope |
 |---|---|---|---:|---|
@@ -99,6 +99,9 @@ The 230 named checks include supporting lemmas. Batch 05 supplied three compatib
 | 13 | C31/G6 | [MissingMeetCorner](sources/Batch13/track5/MissingMeetCorner.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch13/VERIFICATION.md). |
 | 13 | C73/G6 | [CollapsedLabels](sources/Batch13/track6/CollapsedLabels.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch13/VERIFICATION.md). |
 
+| 14 | C16/G6 | [CubicInverseCorner](sources/Batch14/track5/CubicInverseCorner.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch14/VERIFICATION.md). |
+| 14 | C78/G6 | [FibreChecks](sources/Batch14/track6/FibreChecks.lean) | 4 | Scoped mathematical result; see [batch verification](sources/Batch14/VERIFICATION.md). |
+
 ## Reproduce the checks
 
 The repository's main verification command covers the earlier development. This library uses an isolated runner so the original sources and compatibility files can coexist. Python 3.10 or newer suffices for the integrity check. Run from the repository root.
@@ -120,4 +123,4 @@ For historical replay, start in a separate prepared Mathlib checkout at commit b
 lake env python /path/to/intersection-certificates/sat-omega/check.py --replay 4.8.0
 ~~~
 
-The runner checks byte hashes before compilation and appends the named axiom checks to temporary copies. The [audit file](audit.json) records both Mathlib revisions and the expected dependencies for each declaration. The dependency sets differ for 56 of the 230 names between versions. Only propext, Classical.choice and Quot.sound appear. Use the version-specific record for comparisons. Replaying both versions counts each name once.
+The runner checks byte hashes before compilation and appends the named axiom checks to temporary copies. The [audit file](audit.json) records both Mathlib revisions and the expected dependencies for each declaration. The dependency sets differ for 56 of the 237 names between versions. Only propext, Classical.choice and Quot.sound appear. Use the version-specific record for comparisons. Replaying both versions counts each name once.
