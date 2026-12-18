@@ -1,6 +1,6 @@
 # SAT-Ω · Boolean proof library
 
-Trevor Ponto and Dots developed this research. Dots supplied the batch formalizations. Codex checked the SAT routing, source digests and Lean replay separately. This edition covers Batches 01–08 through 18 December 2026.
+Trevor Ponto and Dots developed this research. Dots supplied the batch formalizations. Codex checked the SAT routing, source digests and Lean replay separately. This edition covers Batches 01–13 through 18 December 2026.
 
 [Research overview](../README.md) · [Earlier five-module ledger](../OMEGA-VERIFICATION.md) · [Report catalog](reports.csv) · [Source map](sources.csv) · [Declaration audits](audit.json)
 
@@ -32,9 +32,9 @@ The [catalog](reports.csv) contains the 480 historical titles and SHA-256 digest
 
 The track numbers in the source folders refer to formalization assignments. The G numbers below refer to the original research tracks. SAT work retains original namespaces, including GSD where the source used it. The totals here count SAT modules only.
 
-## The 38 modules
+## The 59 modules
 
-The 171 named checks include supporting lemmas. Batch 05 supplied three compatibility files for Lean 4.36.0. Two correspond to Batch 04 originals and one to Batch 05. They cover the same 14 names as their originals. Select a module for its original source or the adjacent version link for its compatibility copy.
+The 230 named checks include supporting lemmas. Batch 05 supplied three compatibility files for Lean 4.36.0. Two correspond to Batch 04 originals and one to Batch 05. They cover the same 14 names as their originals. Select a module for its original source or the adjacent version link for its compatibility copy.
 
 | Batch | Research | Lean source | Names | Checked scope |
 |---|---|---|---:|---|
@@ -77,6 +77,28 @@ The 171 named checks include supporting lemmas. Batch 05 supplied three compatib
 | 08 | C62/G6 | [ExposureParity](sources/Batch08/track6/ExposureParity.lean) | 4 | A parity constraint from the specified matching bijection. |
 | 08 | C43/G6 | [WideExclusions](sources/Batch08/track6/WideExclusions.lean) | 3 | Counting pin patterns for a single exclusion. |
 
+| 09 | C06/G6 | [CornerOrientation](sources/Batch09/track5/CornerOrientation.lean) | 4 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 09 | C38/G6 | [CutBudget](sources/Batch09/track5/CutBudget.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 09 | C05/G6 | [TagJoin](sources/Batch09/track5/TagJoin.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 09 | C44/G6 | [CanonicalLift](sources/Batch09/track6/CanonicalLift.lean) | 4 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 09 | C75/G6 | [DoubleIncidence](sources/Batch09/track6/DoubleIncidence.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 09 | C77/G6 | [FibreTable](sources/Batch09/track6/FibreTable.lean) | 4 | Scoped mathematical result; see [batch verification](sources/Batch09/VERIFICATION.md). |
+| 10 | C07/G6 | [IncidenceCut](sources/Batch10/track5/IncidenceCut.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 10 | C14/G6 | [OverlappingChoices](sources/Batch10/track5/OverlappingChoices.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 10 | C04/G6 | [PairProjection](sources/Batch10/track5/PairProjection.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 10 | C70/G6 | [GraphCount](sources/Batch10/track6/GraphCount.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 10 | C48/G6 | [LayerRigidity](sources/Batch10/track6/LayerRigidity.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 10 | C53/G6 | [TriangleOrders](sources/Batch10/track6/TriangleOrders.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch10/VERIFICATION.md). |
+| 11 | C09/G6 | [InducedMatchingResidual](sources/Batch11/track5/InducedMatchingResidual.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch11/VERIFICATION.md). |
+| 11 | C20/G6 | [SinglePinBlindSpot](sources/Batch11/track5/SinglePinBlindSpot.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch11/VERIFICATION.md). |
+| 11 | C60/G6 | [RandomTapeBound](sources/Batch11/track6/RandomTapeBound.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch11/VERIFICATION.md). |
+| 11 | C76/G6 | [UniformOrbit](sources/Batch11/track6/UniformOrbit.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch11/VERIFICATION.md). |
+| 12 | C39/G6 | [IdempotenceNotPreservation](sources/Batch12/track5/IdempotenceNotPreservation.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch12/VERIFICATION.md). |
+| 12 | C01/G6 | [UnaskedSingleton](sources/Batch12/track5/UnaskedSingleton.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch12/VERIFICATION.md). |
+| 12 | C63/G6 | [IntervalHoles](sources/Batch12/track6/IntervalHoles.lean) | 2 | Scoped mathematical result; see [batch verification](sources/Batch12/VERIFICATION.md). |
+| 13 | C31/G6 | [MissingMeetCorner](sources/Batch13/track5/MissingMeetCorner.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch13/VERIFICATION.md). |
+| 13 | C73/G6 | [CollapsedLabels](sources/Batch13/track6/CollapsedLabels.lean) | 3 | Scoped mathematical result; see [batch verification](sources/Batch13/VERIFICATION.md). |
+
 ## Reproduce the checks
 
 The repository's main verification command covers the earlier development. This library uses an isolated runner so the original sources and compatibility files can coexist. Python 3.10 or newer suffices for the integrity check. Run from the repository root.
@@ -98,4 +120,4 @@ For historical replay, start in a separate prepared Mathlib checkout at commit b
 lake env python /path/to/intersection-certificates/sat-omega/check.py --replay 4.8.0
 ~~~
 
-The runner checks byte hashes before compilation and appends the named axiom checks to temporary copies. The [audit file](audit.json) records both Mathlib revisions and the expected dependencies for each declaration. The dependency sets differ for 41 of the 171 names between versions. Only propext, Classical.choice and Quot.sound appear. Use the version-specific record for comparisons. Replaying both versions counts each name once.
+The runner checks byte hashes before compilation and appends the named axiom checks to temporary copies. The [audit file](audit.json) records both Mathlib revisions and the expected dependencies for each declaration. The dependency sets differ for 56 of the 230 names between versions. Only propext, Classical.choice and Quot.sound appear. Use the version-specific record for comparisons. Replaying both versions counts each name once.
