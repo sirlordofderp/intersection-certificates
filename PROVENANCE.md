@@ -1,5 +1,9 @@
 # Research provenance
 
+## SAT-Ω · 18 December 2026
+
+Trevor Ponto and Dots developed SAT-Ω. The [first ledger](OMEGA-VERIFICATION.md) identifies the five Codex formalizations and their independent finite controls. The [eight-batch collection](sat-omega/README.md) preserves the received proof sources and three separate compatibility copies. Codex independently checked the source hashes and compiler records. The collections overlap in subject matter. Their declaration counts measure different audits.
+
 ## Coded witness recovery
 
 The maintainer set the goal of eliminating inconclusive exits on unrestricted SAT. Codex developed the [interval argument and reader](research/CODED-TRANSPORT.md), [coverage bound](research/TRANSPORT-BARRIER.md), Lean proofs and replay as part of the investigation of witness-preserving transformations. The construction uses classical polynomial evaluation codes, binary Hadamard words and Welch–Berlekamp decoding. The notes distinguish the formal core from the written arguments and link background work on local generators. No priority or peer-review claim is made.

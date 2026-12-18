@@ -2,6 +2,8 @@
 
 ## Current operating belief
 
+**18 December 2026 · SAT-Ω.** The [Boolean proof library](sat-omega/README.md) collects 38 modules from eight batches, including examples where separate checks succeed but a common witness fails. Browse the [80-cycle report catalog](sat-omega/reports.csv) or the [source map](sat-omega/sources.csv). The 171 audited names include supporting lemmas. The general problem remains open.
+
 **SAT-Ω formal verification.** The [proof ledger](OMEGA-VERIFICATION.md) now records exact private linear recovery for each fixed public input, the shared chart criterion, repair composition and a representation-specific obstruction. The unresolved step is constructing affordable progress for every reachable residual while preserving a genuine witness on satisfiable inputs.
 
 **We can sometimes recover an assignment without finding a successful seed.** Given a predictor of an error-correcting encoding, [one decoding per setting of the high-impact bits](research/CODED-TRANSPORT.md) recovers every model covered by the stated local tests. The written cost is $O((2^h+1)(L+2)^{20})$ with the predictor included in $L$. [Lean](research/CodedTransport.lean) checks the combinatorial core. Building such predictors with logarithmic $h$ and at least one covered model on every satisfiable input remains open. An empty candidate list alone cannot justify UNSAT.

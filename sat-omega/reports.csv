@@ -1,0 +1,481 @@
+cycle,track,historical_title,report_sha256
+C01,G1,C01/G1: guarded rectangular hidden-pair section,24f828005248adce573947b544207e878cdf7d6fb73d028acc691154fd19e36c
+C01,G2,C01/G2: witness-preserving pin verification and constructor barriers,b7385b6702ccdba3ca09603931240cbdc2dfae41a3f879c54fd787887d8aaede
+C01,G3,C01/G3: exact compression after Walsh projection,2d8cab68d38a14ea5a2e177105f5bc9a75fbaad69a47a08c52c8d55e235d2ec3
+C01,G4,C01/G4: portfolio barriers and complete composition contract,4fdf3a11eccca9a2591382fc1998863c2af325bbc3e7d405c708cbb64fc2af69
+C01,G5,C01 G5: exact affine detector locality,30a6d27048475550c0fcc66b47b0f0fb8b25e3da9229359c1ba984a0563f180d
+C01,G6,C01/G6: independent antagonist,4e70317fb9f1e814a0faff82adf936f43744d499caea91c66786b20a40409ae4
+C02,G1,C02/G1: spectral pencil removes the C01 guard,01e8d68dc6d0f846c5498bfe72c22e0a7cf484711c2816c9dbc2b061cc8098e2
+C02,G2,C02/G2: degree-bounded Horn interface selectors,5fee1f686d0ee9bc64681b4cbae77bd50e01793c7d4079c3032eeb08fd2f223c
+C02,G3,C02/G3: certified suffix quotient and nonmonotone cap admission,7f82dd569c9724f37b7ae40c53a18dd0b29f4346fc0a8a6470a6d7c5d03a69b6
+C02,G4,"C02/G4: exact quotient tree CSP, genuine independent interface periods",1d50aedd2be14c4aa5dcc131ded2ccd0fbec320b1b7b7971b7a56c9b54d9e8d0
+C02,G5,C02 G5: quotient-block rank and Hamming slices,2a645aab0691cfc02946d698dfef18aff1ec174df286d87aa3cb25f5558a58b8
+C02,G6,C02/G6 adversary: equivariance and semantic period hardness,3e2645f1e913305d58aa645b0a28e39359e2db0ecc13f60c344d470cd21979f5
+C03,G1,C03/G1: rank-gap spectral recovery with inert coordinates,66880aaf305483247674e07231743514a6e9cbb92e682d9d9414b58826ad4c25
+C03,G2,C03/G2: exact staged resolvent elimination and shared reverse circuit,49499bafc611a935ef676bf1f6ecca19e167005fadca3ab2e7c9776da4716124
+C03,G3,C03/G3: pinned executable comparison,9e601c7194497236c837eca28873f89ff5948fa49c5dcb75e308e5a2a0cde658
+C03,G4,C03/G4: constructible parity quotient and grouped incidence forest,4022b56e831c5f74f2bad977267fa05de0836773e23fa879172fcf5fa1c08103
+C03,G5,C03 G5: geometry of minimum-support rational detectors,339416a4de2c1019e69e9692003cbfaad6565488b60b5b5c1825cf877c504515
+C03,G6,C03/G6 common radical exact quotient and non-removable singularity,130c7f463af5eb6761aa42f417f5453ff74495147a9019be16d4f54e5b0f02ee
+C04,G1,C04/G1: exact hidden-axis nonidentifiability and constructive invariant recovery,889b3749fd6a3a05d3a01098e95dec0ec98479e4805959a656e8604982f31509
+C04,G2,"C04/G2: small hidden components with shared boundary, CNF merge certificate",e7c7372046586b1baa06f90bef77b9260e9fed7c1a13ba028d26c72af9ce2a5f
+C04,G3,C04/G3: exact affine necessity contraction,ec69437fe27cc451b5ea3a6d8226951161533421f9064d82f5c948e080423a16
+C04,G4,C04/G4: basis-independent cut interfaces and optimal fixed-order interval hierarchy,8ef2ebcdcfe019f0939f0cf26f95d1a16dfd657929df83396b8ab69a3afd1b9c
+C04,G5,C04 G5: sharp next support and near-top coefficient shapes,3a9a6a3e3a1066625b4fefe5380c52f22b1039e5573053d788d020eed70ebdad
+C04,G6,C04/G6: minimum affine certificate codimension exactly vertex cover,9db0cd7f8c8bab36805cb08084d57177eb29c6d7873570dbcf8eff9d86373030
+C05,G1,C05/G1 triangular pinned sections,eb74b537607ef913cdd0ecfa13880247aa2aa20b783406ddf3b28ebd919aea79
+C05,G2,C05/G2 compact dual-Horn unions via descending upper caps,05d9ab80335ee8264a09ef50e65d19d0db63a2dceb934d5ba6e8827fcefddab7
+C05,G3,C05/G3 bounded cluster affine necessities plus sequential portfolio,5846058a81af8d5aa6439f75245bf35345e0f21508b98445272d396f3241e67c
+C05,G4,C05/G4 construct order via grouped incidence separators,47b4dcd3c1058d86ede9635e39d3ffa8ddc34f8d11518f6b5cea2c8ab26d48d9
+C05,G5,C05 G5: derive a signed graph-cut SAT route from clause syntax,e13b78643a03ed97f33da88d0c4cc95a1738b2c69b31aa336c1ea171b48088cf
+C05,G6,C05/G6 semantic join-closure recognition and portfolio score,af90403d1350ed23112d562890b5d8b37698c8bc8ce69710ddfc0a10cd7ad9da
+C06,G1,C06/G1 coefficient-derived triangular certificate,72980c560ca74ec909a630a902df61dc42910889cc9af2473393fb50bb620c2a
+C06,G2,C06/G2 certified majority closure for compact residual unions,bc61ca5becb08c543b4736d25de1d53ce11367be7741ef00ce865f43e463c9e9
+C06,G3,C06/G3: guarded prefix trie and exact affine hull,c5c06426910da6855fc25f8abdc176dac61989c94db72c5bb89b165accaf0724
+C06,G4,C06/G4 intrinsic redundancy core,e81a2c02abe3030a54bbe148bf61452bca6f1be2da7865446d6f6593e509db75
+C06,G5,C06 G5: zero-set closure and hidden polarity recognition,4d1402af979d8e76c7b5d917dd7e6624b95c4bace1632a7caaf7292910b02cfe
+C06,G6,C06/G6 renamable-lattice recognition barrier,832c66af786de10570e2f00b9fee7480b766bc21df4fb586f1eaeb645a44933b
+C07,G1,C07 G1 exact marked two-output independent-diagonal triangular discovery,206d76ad9e08c61b99ffcff16b636f7916d49c5d64c0bc4d5beed62c55124699
+C07,G2,C07 G2 certified affine union + hull and mixing barrier,adb6c2a2e278412bc02dc2e51f28a32a44d9c8211be15a2c907dd6003303ad7a
+C07,G3,"C07 G3 layered diagrams exact hull, order-sensitive intersection hardness",2d80a757f478bb720f141451a7086baf2c3d86b9e17b2dc1e3d98f308fb52118
+C07,G4,C07 G4 dependency-generator separators,6b298b9a308d7bc3d1fd75087371d1edee50e463115497b7f6981a50fdb17c11
+C07,G5,"C07 G5: exact switching, a density obstruction, and controlled non-coordinate relabeling",e25ee9aff86d64b89bab6ccb4d41548636f84be61449e7ca84496a9406f32caf
+C07,G6,C07 G6 minimum prefix order exactly graph cutwidth,45f77f2af7286b5abd215909bfe277caafffee69587537f873e5b9b22bfe25cf
+C08,G1,C08 G1 exact two-output marked triangular charts with dependent covectors,2fb7b298ebb49658493145896d9267ce44a1c9cff54a25892d85a9e970fd17bf
+C08,G2,C08 G2 Horn-plus-XOR effective rank exact algorithm,51c10968a4e3fede42eb96e37c5e8b84d138f041ee8c94a5d71c7e3b971a409e
+C08,G3,C08 G3 exact interleaving of two differently ordered OBDDs,698b0384cf858cfe0e31c5c1a8cc87b01ce022266999e3eda8e8487b4613d4f8
+C08,G4,C08 G4 higher-order dependency generators and separator ranks,b193a5c33a48a9ff9d6c301de347c6f4afc33f74cbdd878d8ebc138e533c127f
+C08,G5,C08 G5: witness retention versus replay capacity for conditional private fibers,d9cbf7936b7f3909f1839f2b4259864d14cd380ece4a0a2d614119504fbb2370
+C08,G6,C08 G6 same-order unbounded products and exact-state lower bound,df7c293b8e4682a827e95851ee7a92fcbbb31bea27b2cfd0b1bc8481ca111d0d
+C09,G1,C09 G1 exact marked triangular chart search via joint radical parameter,44db535e4b3a2102d8b5865c7dfb6a10740bda9280efb1aa2ac85faed6df166b
+C09,G2,C09 G2 Horn-XOR component seam DP,65596ec2483692c4858139a31eac014eae509127528354141472f394f9179e07
+C09,G3,C09 G3 joining local OBDDs with discovered running-intersection tree,9e24d9daffee1f73091c7effb593245f521944608f24a90656dc32fb1ad64db7
+C09,G4,C09 G4 minimum coordinate conditioning to eliminate ungenerated dependencies is Vertex Cover,a2562f92ac51fb9ab319c6bb91ec34ef42dd5d80d669d7335f71fc9afdfb8eed
+C09,G5,"C09 G5: sparsity-driven local access, exact black-box cost",8d69a31f90d0ee5cb406f052c0b12821f353a9803bec5cf402281df8be67e4e4
+C09,G6,C09 G6 optimized-order exact OBDD barrier on easy SAT,8a9cf9b1f8b9d1df45777a2c0650b10bc176aa16518fdcb25e94c6e5b27fa641
+C10,G1,C10 G1 rowwise exact marked triangular chart search,d7cb656381d321b3401ae7319c2f9768a53417de82f78e21c4e29bb5dbfd7c26
+C10,G2,C10 G2 polynomially chosen subspace tree and near-tight deficit,7594c38e0b625b483fe66aaa3f8d92db42feea1928a089cf604b0fe5546d7da1
+C10,G3,C10 G3 parity-space OBDD leaf summaries in exact cut DP,08c381ba1063ebf6aa750e08ffbd7c2f56197d726e95b820ab372d254bc4945d
+C10,G4,C10 G4 implicit rank-pinning packing approximation and exact rank-one residual,000ee0d57175ee084d3b38b3e57b9714990eaca2b14ec8da8cb7a45a3f534cfe
+C10,G5,C10 G5: graphical coefficient construction on a symbolic mask panel,d67449345d606c0ef160fabb3b857249456504b783deb84ffc0064364581571a
+C10,G6,C10 G6 NP-complete fixed vertical basepoint section realization,e4924d4d12317a0e37193f8cec6d6d1fe4d3accb7faa73ab123c2d6be5c0ff62
+C11,G1,C11 G1 construct decoder from recognized syntactic deletion backdoor,ad1ccec5077b0e6a6c4d2d610967483f6c290fb2cad2d09122570a5f988e65d3
+C11,G2,C11 G2 automatic visibility certificates for explicit ANF predictors,41e2f6b35f127c6bcc7ceab111d49cea0d4b4820d6215149bc21521a3bcefa55
+C11,G3,C11 G3 source-only exact same-scope quotient of forbidden assignments,55aefef61fde70f2ba0ce82928db971d01a5016c618e50b3ec91c16a58d391f0
+C11,G4,C11 G4 basis-independent 2approx common-isotropic backdoor for quadratic compiler,9a79cb625558aeebfb20e23e6a106f6dab9ba1308670771e4ee301f81b34761a
+C11,G5,C11 G5: exact affine-coset equivalence for clause-wise parity transport,b9670063cb784d70165ae71f9382aea793a57a757e215c2e1860b09d4065325d
+C11,G6,C11 G6 monotone retraction onto all models iff internal lattice,330fa424ce7478dd80dfb79c3ba1de0930bcdfbecd8d26ba28715806914bf526
+C12,G1,C12 G1 simultaneous nonlinear substitution with exact cubic cancellation guard,2badb5792f89dec52d9661b09b291b58e1d18a5e6510d9a4445068670c769653
+C12,G2,C12 G2 verified source predictor via branch-control erasure completion,06b652f5cbb8b8aa5a56e8b26c89209c2a4a02960965bf07c841b53201be1963
+C12,G3,C12 G3 exact bounded-clause period discovery across different scopes,08378e52c4c37176e1b3f8389da161f63c49114bd89830ea9e3a97a2519a5d83
+C12,G4,C12 G4 local isotropic backdoors + exact span separators,5a484ec8b5972a94a433814e2dade8496954afc10c9af3b8f5ffceec6e47e42b
+C12,G5,C12 G5: local falsity-certificate branching for decoded SAT,5a75cb9cdc2a0dcbb4720a79b7d943d6d41a6d3a46742f91b5db1bde72e364c8
+C12,G6,C12 G6 unique-witness non-increasing local descent obstruction,f492907ec9e507ce6f52dd9b9b03c555493f55fed224c028f3a11c4211a2efc1
+C13,G1,C13 G1 exact constant pivot coefficient selection,476885096bd5bec2987b35a4afde5f77e231ad64dc64313df79c0ba89fe5ccd5
+C13,G2,C13 G2 rank-list completion beyond decoding radius,b2360d4124d2887dfb3cebdaed5169c2275010ca326006132b2b5578787be6a2
+C13,G3,C13 G3 FPT spectral period recovery for union of k forbidden cubes,0c7abb0f7685ec82b0f4e81ef07b0398217946b2ac1acd2ad18177504eef590c
+C13,G4,C13 G4 output-sensitive local affine chart projections and row factor reuse,3109028e11e0719345f75e5cf4a3d8a8e6f6d2f0eb9f048eb15589a06e9c7f1b
+C13,G5,C13 G5: source-only Horn closure and rank-bounded seed construction,ad174130f8bdef8cbcbea4f227797255441f2c21eeb1155a155642bbeb15cc14
+C13,G6,C13 G6 uniform named-interface one-witness decoder degree/Lipschitz barrier,9964eb76073cd0d6530ac8a7c061581a2518dcfc0497a674740c363ee8358c59
+C14,G1,C14 G1 polynomial selection of simultaneous degree-safe prescribed lift blocks,13c067d5554d2fe4402e4e55a98edb4efd8db715aa0e64d432341e36e19ce382
+C14,G2,C14 G2 binary-field outer code arbitrary forced linear measurements,97d413124c274899426e5ca7a240b3729229aaf7dd72460c965c9eba71cbf546
+C14,G3,C14 G3 single-exponential period detection via linear weighted reachability,122cc033dbbb41bef01e681f7a1c3bfb07176e3754ece9d176e2cb66cbfe6ccd
+C14,G4,"C14 G4 eliminate chart variables by coefficient classes, not full chosen assignments",960f8eef5988af6ba28080a9b1a6406b5d35f21409d406bee617c5a471ba40ee
+C14,G5,C14 G5: union-to-span closure state and rank-only hardness,007e5bf535562740dd937fa0eb8a865f80be1871e6d716003dfab1087905b515
+C14,G6,C14 G6 nonconfluence of greedy degree-safe graph-lift elimination,df676e63c4985f6105234c2e8c50aa7d2aeff66127b102b53b2ec161d28d09e3
+C15,G1,C15 G1 guaranteed safe fixed-palette selection and canonical decomposition,0bb75abd674ee44bec02df6dd1de2ce4e2e1a30f7985fc4685cafa1e32af8dd5
+C15,G2,C15 G2 exact alternating sound affine and 2CNF feedback on source,f3bf1966265612c5b749046f24b9dea86401041d9208023881a53ebcbc4f236d
+C15,G3,C15 G3 general read-once rational weighted program exact period,fdd17db068577961cc0db3a384c5b75d0fa3e601ffd9deae50cbe7b20f91c40d
+C15,G4,C15 G4 nilpotent coefficient pencil branch-free common-image elimination,e8c9c1253d38caa11cade5d9899ec9e54316192f0709c6a7ac1fc4a208b9dea6
+C15,G5,C15 G5: sufficient state for limited multi-premise Horn interactions,5ed01ae600229e98225130c6f55678c82c03e876fa7680ab85d6037970ebffcd
+C15,G6,C15 G6 joint-nilpotent pencil certificate strictness,69eec6237a23eb438383fc330f3cfdba6fc26635947d6839d3d298a7ba0843ef
+C16,G1,C16 G1 bounded-degree polynomial left inverses and direct quadratic lifts,57bc60f91832ae10ec886f2920bfe3eec4be6259a209f9e0738223a74f49ffa0
+C16,G2,C16 G2 one-witness dominance quotient,39efec326751ce8b03d9f7ddcd0981908133ae48f8a470900e5574922d7aa42e
+C16,G3,C16 G3 rank-one cuts factor weighted programs even differing orders,647ca557a6175d27ab1952fc5c8bda7e0259b854416badd5eff3852efa1861f5
+C16,G4,C16 G4 exact uniform invertibility within recognized monogenic algebra,86ed89378314c4d4b0a5e0635a41a2b4cf786abcd34599acb39ae9cab89ed692
+C16,G5,C16 G5: signed prefix certificates and energy filters,d367d9720e5086732a81e512946f133c2c3e35b86a74c3af891863a1cdff5bb6
+C16,G6,C16 G6 bounded inverse degree and bounded lift distinct,249869fe1abd9a45d4b7b2c638790cc454f11f0b3fdbcec25b669b0a52297218
+C17,G1,C17 G1 joint selection of polynomial pivots and blocks by linear solve,a5eaeb6c2588ecc8008a60a24145e72852dfb72cca09379c646d4f6c2a8ccdfc
+C17,G2,C17 G2 clause contribution dominance and threshold options,acb525713ea83568fbbd4d82c69b1b8b35dc5626097ee56ca60fd3dd896aa028
+C17,G3,C17 G3 differently ordered weighted program tensor contraction,c6ffcf41c949c1772797f6e26e0a601bbbc340d3f46f0984009e4b8b34b6d7a6
+C17,G4,C17 G4 simultaneous invariant-block uniform invertibility,ca3491f0d8937f2f09f848a5c7050fe679dcc6007b34654ffc61e027e1519a3c
+C17,G5,C17 G5: certified small vibration spectrum from CNF syntax,38dbaa8ecf19b7091899dde05473a6f011a07d639fc262c50df5aa4afb4115e2
+C17,G6,C17 G6 coefficientwise degree guard vs semantic relation,76cb3fae010a279d4c1c6e7e099943c40e378d6da6a4143d01cc23071fccbf3d
+C18,G1,C18 G1 certified retained-guard degree reduction,77bf05f9440305ec19c830699e93e22a599764a377eb3161f60daf4a07ec5cde
+C18,G2,C18 G2 signature tables certified binary plus whole renamable Horn,d409f8aea023a08771960a07dfa05db6c7f8414fb34c8ea5bf5252fd54b38694
+C18,G3,C18 G3 constructive weighted source sweep and centroid order,8497ea965c59ee33e926bf94a55b030ecc357739652069555d65e8d3ef711a5b
+C18,G4,C18 G4 exact thin matrix variation universal nonsingularity,73fc8fd24da22e900ec0993e7902ded7d91672728f517e593d4b2f401d9319f7
+C18,G5,C18 G5: sparse corrections to exact clause-failure generating polynomials,70d041db14d3fe1995dc5dba4e8d1f162510b5489c32e1a630fb7d277b49469d
+C18,G6,C18 G6 uniform raw moments barrier realized by explicit width2 cycle,278d6cddc8b805770b0b67201f909c112b5fad553e8bb4fbf4c9b441ae800ff2
+C19,G1,C19 G1 certified guard generation and named sparsity optimization barrier,7e7c022f53e1e37c2638e151b8554f99189456080bead9259972408c6c5663ad
+C19,G2,C19 G2 source-only module and local Horn-backdoor discovery,004f4ea7986f01f3d1d7a03da3dfe2bb917b09ff73b2dcc6cd9bc1bf86d0bfe1
+C19,G3,C19 G3 source-treewidth tensor decomposition and routed private bonds,7226d58b6d273df51fed6ba61945b459ee0575592f20884ef91e53462d6078c8
+C19,G4,C19 G4 exact mixed thin-penciled guard without cancellation,459d2c4674ce6e955ac6f6d961fb4ceacef66952bc6227efa1f0c5474b48ca37
+C19,G5,C19 G5: no cross-level blowup for source-found crossing components,e1f29ce6b56823b6a547026e31215333759f46dbcc2e463fdd61ffba74f4840f
+C19,G6,C19 G6 adaptive low-moment observation lower on hidden cycle,687c4610d70086ce94f27ddc59d12f7d9bd8bd8871394095cf75edfeb1a830c1
+C20,G1,C20 G1 repeated guarded contraction cost and joint-pivot max support hardness,f22a51d2029c6c96958dbb732b1a268a20298dab6caf87f6870cbdd6225aea6c
+C20,G2,C20 G2 discover overlapping biconnected modules with protected shared signatures,fd4dbe9d716fce64979fe37f325d4c359e2a570f6f1fa0bcdb3ed4ca1e5f7f28
+C20,G3,C20 G3 exact bijunctive recognition for supplied weighted programs,48cd8539c95aa97e2d39e3e4572ba5ceca4fe40819a1dafc0e57f22e2436a435
+C20,G4,C20 G4 adaptive polar-row rank leaf solving + exact chart pipeline,2c0e52c2762d03e5cba9d07b1d5908c9ddb96fdc78de24a384a26b727ad778f2
+C20,G5,C20 G5: construct conditioning interface without a supplied decomposition,04f70b3e294f23d37e602561f531be86229ddbdc0940931c8ada00edaaa2d5b1
+C20,G6,C20 G6 sharp hidden-cycle moment visibility and one-pin impossibility,7ce0c1127198ed65ebb6bd260a119d6318be97d0cb95bea6c16d885e874318a0
+C21,G1,C21 G1 source-certified one-witness affine fold,21995aed5bed2f61ce65df09900e7039abd46fe556783856398448f75eb0c5ed
+C21,G2,C21 G2 source separator packet recursion beyond articulations,015964f0b725d8836c9f8732c90d307117eb1d142e977e73e479a8d141e82224
+C21,G3,C21 G3 implicit Horn support for weighted read-once programs,451a379ba19d100907fd07b54465a9db75e9e3b07756aab4cc71aaa6ed9849a1
+C21,G4,C21 G4 output-syndrome cut DP,f26ee999be08533f7f6b316497377efffaa2acef76cc2d1f78427f8ebd4d0b88
+C21,G5,C21 G5: source-certified signed symmetry quotient and exact witness lift,b6d2e553ed68b36ae67346de32a00492e6c64c757f31c50e041e6abd6967a665
+C21,G6,C21 G6 fixed edit-language obstruction and commuting repair,ea41f3edccd848a8103c2cdba3ba42a32ec1f648a827fb278e57c22a0bee803f
+C22,G1,C22 G1 source-certified nonlinear isotropic translation folds,7e149fb3d61e33ce034ffbc57f3b9b2183434985f7a431b45dc4e24a04adeb31
+C22,G2,C22 G2 polynomial source discovery of two-lane separator,4f637537a83705e3f24a19b5fa7e5e0b4b9a0368e83ba7e1e7ecde3e27311903
+C22,G3,C22 G3 exact source-derived common renamable-Horn discovery,9f3fd3125283df3d73dbcb28b78aa5f0ebd71ee2f2d36e175bb5957f6a6f2b0c
+C22,G4,C22 G4 joint shared-input and shared-output seam DP,6034cc87143e4c09967834bc2b5753c75911d465695d01b490b1d85121f626cf
+C22,G5,C22 G5: construct latent XOR-period quotients by exact positive reweighting,2c71338257d32cc0b965bf7d62bf73a5d02ca5708de3c8032ae000f9f05944fa
+C22,G6,C22 G6 heterogeneous closure and shadow obstruction,c6103fe1da57c3baa0180ec13cb7f2830b2e5f400d52e83c1ddc9ec50cef7b2e
+C23,G1,C23 G1 nonlinear folds beyond isotropic W,2f3a66455aaa8820ad12b54b72f55b17984529e4a689976cf42421ec4a969062
+C23,G2,C23 G2 local mixed-class separator projection,2d7fd79d45d5326b0cf86051c045efe7ff8e13965697748f58554aca734420a2
+C23,G3,C23 G3 Horn closure evaluation for few affine checks or low-degree polynomial targets,5cc20c2bb1593b464c865867b9b289c219709db63b77945922b5855e85cf9af8
+C23,G4,C23 G4 exact periodic coset compaction of joint seam,8e692cbecdb1059f2aa230959a9c47fcb65c783de040ace6e507d797604414ea
+C23,G5,C23 G5: dual-guided exact optional Fourier rank search,c996456a85c9a0a3cce7cbb068203fd160baa68c721dac83dbc2186a357cf6f2
+C23,G6,C23 G6 high-order mixed seam shadow blindness,7bd311a21a177596555c72aadfed35d5197c6b56f8fabe0866de3e1e1754a711
+C24,G1,C24 G1 source-derived circuit folds beyond polynomial degree,989be24d459e616975530137250b922910d83df3fcc624e9578d4a231a7d600c
+C24,G2,C24 G2 affine-flat complements and common Horn recoding,5cffc7cf8832c900b27388ca6c6587de878238b3972cd895e1ebf4bf03bd267c
+C24,G3,C24 G3 Horn-plus-affine parameter boundary and projected output compaction,378b7763e058b4a9b54601b8a641156b84454831d10db166fbac3fbc78ab934f
+C24,G4,C24 G4 source-derived nonlinear interface gauge,c73ef8501ade4a180dc17fe6315f13c6c68ef434266e9d3092e7858bf529ba3b
+C24,G5,C24 G5: exact zero-set geometry vs cheap witness-only extraction,9b1a8209413b24e0bad26531f02c6c92c49211261222c868ff4658363023eee6
+C24,G6,C24 G6 optimum common isotropic backdoor equals vertex cover,7e9dbcdeeaf76167cd3be62dfb7cfea4b69fd3820b860619bca99cd953773db9
+C25,G1,C25 G1 paired circuit implication certificate for side residuals,4ea96e79f6230a0256dcb7f8a93804112d316ee9e4a75032ff40199f2a896249
+C25,G2,C25 G2 source-discovered adapted affine coordinate basis,b1c4d4920af15f55738a3c94894b6e6f12408903547e73fe5451a9ac44adb3e0
+C25,G3,C25 G3 overlapping Horn blocks with certified affine output unions,6be78635b0c24292dd82b205a72b8baaba9291d97f0ce3ba2ba3f1b706230b93
+C25,G4,C25 G4 source-only monomial atom and joint span compiler,15a3eb3bfe615125ec29cc903cc24cf24bf7d02f6d7e70a0777d7d7ac0f4c7cd
+C25,G5,C25 G5: direct projected-affine branching for witness-only detection,636f27a9ded2d607efcbc854ce58f4c53777e035921b91676f9fe0763377f8dc
+C25,G6,C25 G6 affine decoder auxiliary width obstruction,33f270037349fc4d4322c83a940cc14e525f82de5add87c7cd79ae8f8448f14d
+C26,G1,C26 G1 source-derived nonlinear core decoder,f4d2afb7f040a1417808296b438ec6eb691b63a302e52c21a9e53dfe47fe95f6
+C26,G2,C26 G2 cyclic monotone nonlinear gate weakening preserves one witness,7fa5b443079260984bcd8af7c924f711f12651ca2a9fc9a1c57a409e2a15077e
+C26,G3,C26 G3 exact periodic-coset parity output summaries,d9455853a1aef6fed078a39a55e18ca29d02453d1b973c8897c44f9b58f4b5ca
+C26,G4,C26 G4 source monomial-label nullity solver,747fac6da509351106c8d47a75fe6eaf8fcac700f999c187bbc46bccb958d456
+C26,G5,C26 G5: quadratic nonlinear readout can increase detector rank,809b2c692b2f972b9be39db276aa6783b5ca3539e03734f716cbe9b458f5b8e1
+C26,G6,C26 G6 supplied quadratic decoder universal soundness verification hardness,c1d6e9d1629769b19e77d88eab9dac2a6c9f4378c7ee0dea980496a1f4accda8
+C27,G1,C27 G1 simultaneous source-row linear block decoder,34f20f1cc0692e677858c01c4a625db355360502716cc6dc6317780d9d1790f3
+C27,G2,C27 G2 protected positive-output cone for cyclic monotone gates,c0a64cabaa45c3e6bb5067cf29da0d49376c747d5f4463c9007b23d598ce72dc
+C27,G3,C27 G3 source factorization and separator sum of nonaffine quotient labels,da4a36838a7279cf5c22df0646a2f79f5928530a6cbb924a843209d38b7db08f
+C27,G4,C27 G4 affine label consistency recoding into 2SAT,96ca2923d11516b9301a57c1cd879bb4786067e1b1b2fbb24abbaaa012464488
+C27,G5,C27 G5: coefficient-discovered commuting quadratic readouts,649e6fd94520b225dcb3d85f3d8b38aa362a2d711628a17b888036e88ac2bb20
+C27,G6,C27 G6 prescribed gate feedback core optimization hardness,10f85e80e9a4e65afdba894f0f007f192573538b08ead4c8b401d0c9d3f2eaa6
+C28,G1,C28 G1 exact common one-linear-marker discovery,856e3bee12fa155409e672b766bee5ad17c1c7aa3c5d0dbfccbffb32a371fb18
+C28,G2,C28 G2 source-derived support-key compression,c80b4105b921fdefa08b6a4109abed4d459995cc509cb075c1595d3baa1af27f
+C28,G3,C28 G3 source incidence parity-message solver (strict fixture repaired),1b51474ad0536eaf13cecad178eb9b0cf3e8cf73c43aab83eaf12daaa6f9db89
+C28,G4,C28 G4 direct rank-two adapted basis characterization,5a3e93db6dab31eabf5e8280689ac5f31b2b80db1830378473eeeeb5cc96f8a9
+C28,G5,C28 G5: irreducible polar pencil and exact field-fiber rank,e2af0c90c065941b45c7ef7f835eb687d842016064e383d2f4c291e5e6cfad1a
+C28,G6,C28 G6 protected-output count cannot bound support decisions,21bc427f29620691c9c2cbf0e29337260f329bf1f390c779716913250a3991dd
+C29,G1,C29 G1 exact FPT small linear-marker discovery,85ed9fc01fd8ffae9c55ad053c490cbe2a70a9ef965d9ca1a8c5416534406ce3
+C29,G2,C29 G2 two-support Horn closure-union compiler,7035196f54b395c773ee7b580b53c6247fe4b998494934ef874667487bf0aa82
+C29,G3,C29 G3 exceptional factor basis and source incidence sparsification,8a3e92cfc7ef75711afef9b05788d53e4d9ed2350b62ce77968d795f2489d4c1
+C29,G4,C29 G4 semantic renamable-Horn consistency of affine monomial labels,7d6c04d0ce9253478581db91ffb65fee45fc8269eaeb3d2bb27e36056b8f2ee2
+C29,G5,"C29 G5: squarefree field blocks, partial output traces and affine alignment",08166c24ae99a0b18f227d45787196734b0de2f0de5a5697339d8bd741b17614
+C29,G6,C29 G6 field polar alignment and exact origin repair,bfeb5a4b5ea417a9da821e701931759d50210ec590b6cc61693161c58fa649d0
+C30,G1,C30 G1 hybrid source row-span gates plus restricted-tail markers,0a98db0caa0ec4c81c92826a7fd9c53fbdb9f2e9d4d931b57425b011054c54f6
+C30,G2,C30 G2 finite support-domain conflicts without global Cartesian enumeration,e199d601ab453442358b90952d3b6dde94acf6ca201666b2f1d7e9e215b64acf
+C30,G3,C30 G3 exact label kernel nullity and conditional affine pass,5dd15f2c5a602bb50d3472c9069d1afd57252812056b407419102eda5b6bdd21
+C30,G4,C30 G4 semantic majority and affine passes for source monomial-label portfolio,82b1026ea2f22d778087eb5e2d37b8c359f516ddca0a531776b54dc0ec7788d5
+C30,G5,C30 G5: exact counts and optimal product-readout rank via trace seams,32994b29dc676309fd68a95bbbfa0260bfd9cea10ccea9f09bfd3c1651d577fe
+C30,G6,C30 G6 local one-marker systems do not compose freely,6dee8d94500d0eb944e33a20d8b856212782765b377636ccae6794549315082f
+C31,G1,C31 G1 fixed full-branch transport and hard narrow-container folds,c4f3f752d2c59eead99b018f77cfc91c3695cb81e88aacd5974e422ffcf9bf86
+C31,G2,C31 G2 all source gate packets with certified RHS agreement,12c2010706c47eb97d3c8b171d99e5f6f99b26512452c2be290a6518e3a770a9
+C31,G3,C31 G3 implicit Horn on exact label-fibre preimages,7ca9a34b148bccab6ad78269b37bbd38c32871dae08451beb8960a1698d8af03
+C31,G4,C31 G4 actual sparse majority-obstruction strong backdoors,f9996f9fb7d1eee114ab5406437d124a2209987b364b5ee415ab9b0b4b2cfc6f
+C31,G5,C31 G5: exact detector rank for a field quadratic modulo one invisible bit,ccd663cb296889daf5d0cc75eacc2c28ba322406431b0812e5614202211f3a2d
+C31,G6,C31 G6 different-order constant-width joint Horn recognition hardness,ddfb0198eb77a88621a216a016d1601698d7a2a490cb4168c8466e4863e6d829
+C32,G1,C32 G1 polynomial source output mixing + translation for fixed input basis,8998df68edb0b879a159b9096a0dab3b948626d39fdd1488c0366043c34a4074
+C32,G2,C32 G2 protect all necessary definers via comparison-aware Horn conditioning,fe11c3654df95332bef06b88c566e07bf0a2c654345d63d005a6b998e7ce3f0c
+C32,G3,C32 G3 exact FPT source-local strong majority backdoor,273f89a3d8292b859812236dd0668bdc576af9efaa56764080554031dbacde50
+C32,G4,C32 G4 exact sparse backdoor search and pair-difference marker comparison,852ec34fb56e495d352e846137ad4223987535614d34467b5b8701594c8c64ce
+C32,G5,C32 G5: two invisible binary directions,fd11149128851cd4495a20b46f690822c99b25b62cba17720b74711bd0a1427a
+C32,G6,C32 G6 uniform safe-fold discovery hard even both branches known SAT,caed6114b77996b87787a20c154b4d94673d0d9b6b0397e749cd9e45a8daac46
+C33,G1,C33 G1 source affine transport for single effective quadratic branches,ce82647006a0f60b60a1e9c6544fa849dba64fb89b19608502681abf61aac346
+C33,G2,C33 G2 conditional Horn implication compaction of required comparisons,a175d19182d1f16f323ca7315b5130e6920a7f7bcf5f2c70d073ac1bae4193fb
+C33,G3,C33 G3 branch-wise renamable Horn strong backdoors via column symmetry,9be0394aaf6968557f4d38d65fa4c48f5a0d6ecde4db96b8ced154453aa779c2
+C33,G4,C33 G4 exact local affine-hull contraction and dependency splitting,25987c715762f1f94b04fae80d0948afa6bb35156cbc24b31d38517c102bbe4f
+C33,G5,C33 G5: close the two-invisible-bit nonsplit zero gap,22d9a83c465669b1eafaae304b18b7a897b53299d62573909ab48a3fa532bbc0
+C33,G6,C33 G6 Σ2P synthesis barrier for latent constant shift + circuit reevaluation,3f4f14685656632e43337b80cd8c84f8081e7e3833a29b83ecc89798e3fa11de
+C34,G1,C34 G1 source disjoint quadratic-block affine transport,3ca3dfe6342ec3f645dc2ad8a092fbb0584de9c0f40d90babe99f539f565e770
+C34,G2,C34 G2 exact affine seed packet + cyclic gate decoder,cc7e9753e457620557fd9a5db101f7aa6d3ac3630a10139b8d50304b999cfd6e
+C34,G3,C34 G3 exact factor-preserving parameter quotient and type-parity merge,65c7f605955dca4457daaf8dc38114697c73b1bf8da8dad07bc9964688761937
+C34,G4,C34 G4 bounded-block exact affine-hull propagation,121fb12841a23ce277318fbd43e7e510a5cd82e792d1a2bd8d0fe9f3e1d19cce
+C34,G5,C34 G5: exact partial-trace optimization for sparse invisible dimensions,ec5b039ec85d1fd3499510d5ead9620359177b78e19e45cc724d012798ffa897
+C34,G6,C34 G6 exact affine-hull inference locality barrier,fd8431b940c6eaed1979f9cf7dcfcda03c2e662b9e080904ee0a4b73758a69ba
+C35,G1,C35 G1 disjoint polar blocks with coordinate-aligned radical absorption,5943fc05feefa1a7cf5aea981de60823f2b73b9e755210d84ef65014552400d4
+C35,G2,C35 G2 necessary affine seed facts across overlapping clauses,a7f52045f5654dd2bc3e267b7ce44c36cea1f6a3d195dd3ba29d98c18c6ebe44
+C35,G3,C35 G3 linear vs nonlinear interface under marked updates,378a3c639c6f7efbc49885214ed433bdd2a140a61492a0ba299ba12612e21046
+C35,G4,C35 G4 rank-bounded grouping recognizes closure invisible individually,57ecdbffdf500545a122a1469bda41dc9a909fdccaba9552798bb3f5befa7f65
+C35,G5,"C35 G5: exact optimization beyond the one-plane gap, and true partial-product optimum",9b5008307eadbc189aa57c2eb1e82d1af5b36ef5b9c7e212fdef86c47f323b6f
+C35,G6,C35 G6 semantic Horn recognition hard even explicit promised-SAT width3 source,03d1ffe23dbd1c5a6e8672d30e6566dcbca0aa7fc8682b0d08aca3361b5581e3
+C36,G1,C36 G1 radical quotient aggregate constant invariant for disjoint polars,7a7c89be8cb2043c00ce4ee1830f20e2d51c95d24e70bfa84a5bb59eb8685ff7
+C36,G2,C36 G2 invariant-preserving monotone repair with affine gate-side facts,07d202e1d91442d1c8ca4c3182bfde32101e914dfbc68f516916d6b0942e3598
+C36,G3,C36 G3 uniform sparse-forbidden fibre repair and block removal,c005bd07386ebe78ba9e01f0f74eb29572523acd3184460d2fc7da2a025cad1b
+C36,G4,C36 G4 heterogeneous exact articulation-block solver,95f888b5cdf3e3a23c68730936c89795647c936590bff27f49ae7e61e7ba003b
+C36,G5,C36 G5: source-only conditional 2-SAT decoder by guard closure,b4c95e89b30503233c89137dcc8f09f7668e4d736256d9cdcbc9e2ee1291ccac
+C36,G6,C36 G6 marked projected affine-equivalence hard despite equal counts/hulls,ba71e34088d7da34e0bf62b72f63c53355943ca2c09a35f342dfab97a675ea4e
+C37,G1,C37 G1 exact disjoint-polar solver with bounded projected coupling rank,5119b88b92ef3f8e9477232424823686d334bece08c52c7477e06eb1642662b8
+C37,G2,C37 G2 sparse monomial-support invariance certificate,fc2d12398d01d13ae5f524389833290bb5a57500986d3f108a712a978f3027ca
+C37,G3,C37 G3 overlapping-event forest uniform fibre repair,ef5133e769728d92c355862150e99d7e61a39bb4bc83f896037cfdab33f378ad
+C37,G4,C37 G4 symbolic binary separator messages across heterogeneous bags,8c0d32643c7b60a797223ca1677b18f5cf4749a13e2ce11395de50ee37c0a2f7
+C37,G5,C37 G5: guard circuits and exact monotone-boundary solving,1a912dc716acf8805cdc6cb636f0fbe11a3d80e64192d2673b59459d62c29918
+C37,G6,C37 G6 uniform guarded-private repair recognition coNP-complete,aa09a9907d8679679b130a1ffb9471bf3576e98d00df5b9fcef2290eb0d857b4
+C38,G1,C38 G1 exact source local mark tables and projected span-cut DP,1559fec061f7e1d44a514885b3c7ac46871bbc813fff198fd04c9d989441d953
+C38,G2,C38 G2 global affine invariance via local pre-syndrome and exact post-hulls,a016f31e6c1eeaff3c19dc6df46efe00755d9bccb79bab46b8d83dfaf2fb32cf
+C38,G3,C38 G3 bag-forest uniform repair and boundary strata,65c160e495b884b330753df3cb1b175246b0ef71b8013f6891a4de08cca4020d
+C38,G4,C38 G4 symbolic exact projection of private AND DAG unit demands,69a0d0fef2d355b13afe5ff19e9602ef10c25f204e7fa75c16b1b1070787dccc
+C38,G5,C38 G5: source-derived private refutation-guided witness search,0be492ba9c4f5b464a54b3544c7442cd06b68d572f4ca84617c5aaf3c27b5be6
+C38,G6,C38 G6 optional uniform repair selection MAX-CUT and bounded-order blindness,d417603220bafe2407f703b29c65ee60b12ffc11b99dc6ce19473e6065c1001b
+C39,G1,C39 G1 source polar local tables and arbitrary binary span-join tree,a81932030cbf3d13f0ba8fdd19741906c15def7dddee4a982d60932afbc3d611
+C39,G2,C39 G2 local terminal syndrome image avoids demanding affine invariance,9394397bcd95abf6424331f1d7303b380422226deec3066802afa379cd1634c0
+C39,G3,C39 G3 exact exterior max-potential via span-seam optimization,01fa4fb587e53dbaab33086954756ab52ed22d9896b15bd29fb2f604c21b05d1
+C39,G4,C39 G4 exact cyclic positive AND projection by SCC selectors,e6fd2527da2c6ee3729d1efd6111c517b9134d65718d0143ea10f5ce03defb5e
+C39,G5,C39 G5: lazy Horn separators verified by private SCCs,da805e155a924438b10eb758f1e1c7b9e608ed695db0f7e6ff083bc93e5227fa
+C39,G6,C39 G6 compact monotone update invariant checking coNP-complete,9ea10a9992e3afe7c766d5e1806947674a882a8c94d5ed303ca97d9b84393b5c
+C40,G1,C40 G1 exact counting for source disjoint-polar mark/seam solver,ddf3e0dae4029fbb491bf981cae369702c09d60bcd8d49c966362aa41cd781c2
+C40,G2,C40 G2 exact terminal-image gluing through shared frozen seed ports,874ac274ee3fc38d0e2f5df1a1d8b5a39297101f71a507e258a4c4212e31d525
+C40,G3,C40 G3 exact connectivity certificate for uniform repair by bag potential,e2967bb1be8a16581615ef7f84e5654365f283c1f887eb5fd099dfd5cf681647
+C40,G4,C40 G4 exponential explicit projection from private AND DAG with exposed gates,813c3da8546bb4d5f7369c55a8a1ba18b28d14c9747e7f69ca25a42533fd6a3a
+C40,G5,"C40 G5: closure-relative Horn learning, final source bridge and scoped audit",b215c824061f110bc1a5fe5ad2b5e4b95fe0e636bbab860bbf9ee3d6c4750147
+C40,G6,C40 G6 rank-one terminal affine equation NP-complete for compact weak-update description,138be28a4b52a297890e19cfe59c6726f9c48a0bcf05dc33824d4590f7e615f7
+C41,G1,C41 G1 private quadratic pair peeling and raw-rank noninvariance of ease,56340483c9798469f6a945ee0cad4bd63d16a9731fca88eac85bd03f8a74f45a
+C41,G2,"C41 G2 exact nearest witness repair hardness, arbitrary repair easy",16bbd7eb60e3b4c5285907d258f9c704c8efe15f709fd685e314e24639f9b7b4
+C41,G3,C41 G3 exact bounded-component event projection,e02555203e3bb6a2a1b28982bbe3398fa6877ddc9ad9b479aefd8bcc8440ed6e
+C41,G4,C41 G4 total-work ownership mass conditional theorem,41eac047e854377e3194ba206b48dd0175063cf1cb05b371b6aaa0507a4a73fe
+C41,G5,C41 G5 existence of ANY fixed-polarity Horn separator is coNP-complete,f16c3f92e52d6aa7f8807904efa73ed393a19c249a28d22aa341bb64997ac4e1
+C41,G6,C41 G6 shared-center padding escapes private-pair recognizer,ebf76bbeba978b2d6681a8d1d962768979ff1d131f160ff1e2c621906556216c
+C42,G1,C42 G1 shared private block triangular affine seed elimination,cc03d5bbec05291112ce5979bdf96d17ca4311199cebb50bcbb1857c1f70edf0
+C42,G2,C42 G2 overlapping meet-closed boundary relations with actual nonlocal repair,8cf929bae06d93f9dd43997c2bdaf5517eebdc1125f7a1c506e2113a5fb7329e
+C42,G3,C42 G3 Horn plus positive binary obligations via exact bounded provenance,89c06b54a8241e319ce88b86a3950348cf0ac4326315e30f73738ee4b4d81816
+C42,G4,C42 G4 source block-cut memo ledger + local strong Horn backdoors,0e3d5b0cb4cf1936de137371442b9335adbeb39e6024235b43e77caeb8fdff36
+C42,G5,C42 G5 — Non-Horn escape versus the cost of narrow sound blockers,270e04a3e40e613d07815a5d5a3e7c8f86228ffd0cb51eb162499bcca5a52a78
+C42,G6,C42 G6 small exact projection and affine-seed barriers,433e2e1c52e272ce2dfda52807f14ba34682ce678bc8f05d1e1478b24bbe1909
+C43,G1,C43 G1 shared-guard circuit decoder avoids expanded ANF,53b9adf2fd6db575d578c63a281181cde1d33561b40436b77ab0ac0acd263ff4
+C43,G2,C43 G2 exact common polarity from explicit local tables,46df86841c51415c644fd4660e111b07c5db5186a483e55187a1c93422e082bb
+C43,G3,C43 G3 exact two-port island projection avoids provenance expansion,269512b5b2ed269de4259d1478c3369d321f2c1bce5c3d69273b3734438860dc
+C43,G4,C43 G4 exact source-linear memo signature on verified factor tree,a35ce391e28fa58833bd34e273caab76589242126c40241f4bb892bebdccb40d
+C43,G5,C43 G5 — Conflict-interval descent beyond fixed Horn,738da8da02f9b1b99cd8f3c7ea885439867a03ee04b7c5f5cebf5db038a9d86b
+C43,G6,C43 G6 compact representation verification/semantic cache boundaries,62fc2d8614cb8ccdc0ed01ae73e0cc8934c889482425f46972640247a1e60154
+C44,G1,C44 G1 source forced guard + row-space decoder closure,36da44f0550e7df66d525ca1779242db2d1a8ba16bed0a047cc20679dbfad822
+C44,G2,C44 G2 compact certified meet closure of union of Horn modes,97c2ccf59eedb37e130fa52acb94abdba7bc50306e46d59791675c9e9ebb3571
+C44,G3,C44 G3 exact typed finite-domain min CSP from source one-hot groups,14ffc683fa0b512cf09f769bea719089d2693713885953584874dabe6cfe32ec
+C44,G4,C44 G4 dynamic source signature-chain interval ledger,36468873bd0cf4df9d5d0da19a8b32bbb72e29b361c1d67ada2168041ded03d6
+C44,G5,C44 G5 — Choosing a source-native interval score,6ec3be85a47d2e4171812a2df8a10b14ce154addb78a291bfe5ebc7b229b34bb
+C44,G6,C44 G6 ordered-interface composition and lex-lift optimization,8b5b8649806dd9aab99bbba8524a79a0b0cc4b2e07b2e52e05e7d23a14bbc563
+C45,G1,C45 G1 exact fusion of two affine guard branches,a5d84350c59473e836cd9f2c792a61fee2a6d8acd3241f42faa5b5abbba94b0f
+C45,G2,C45 G2 lazy exact repair with optional mode split; semantic closure hardness,f5cb63a635c17f60290270320684936a72f2eb15c71dbfb134ca72c4871ff829
+C45,G3,C45 G3 projected min-closure certification via fixed-width powerset DP,debce7322c15df651b49e93448737830cf871d9dba14638bc95e495e6587b73b
+C45,G4,C45 G4 tight batched source-certified interval edit ledger,ef7d327b639c0e0010a66a7b3ba7fda0ba8346f61f5be0b019206609d5617d27
+C45,G5,C45 G5 — Exponential score cover despite linear source-shared reconstruction,5dbd6f8d2c40683081ea72ee1ae1e214fc32e0133b355042f0d0b9b1f84158cd
+C45,G6,C45 G6 global cost certification hard for fixed cheap decreasing transition,e5a3e4cfcb2657e22527776b9c044b3600ebd22a392f46fff76ef742049d9868
+C46,G1,C46 G1 canonical affine live frontier,7935db95c44b867b7bdb770308581d29c36e76a0fe4cffa99be0503461e40ed0
+C46,G2,C46 G2 exact live-boundary mode merge and semantic dominance hardness,ea407c922065ab1f73443b911281b9bd9d068cb4df5c5b604fcdcd16297cff94
+C46,G3,C46 G3 exact opposition-footprint state for guarded DAG consistent paths,1272a0b582d3254f10f59812ab900e54b1df5e9f4f6c732ec77e9f66549ceb40
+C46,G4,C46 G4 exact residual signature on distinct open-clause suffixes,0a30bbb3364334af5f2cf9971679ab63812da5b73196f1c37e55595dfbe42f53
+C46,G5,C46 G5 — Live commitments for source reconvergence,68a0d9d25ef0c54f40cbaf32e0993cd1b9112e081a70cb41b4f9d4b538608aa5
+C46,G6,C46 G6 exact reconvergence counterexamples and reused-control hardness,e3e8d33f07293dd47241e019596ed57d0d1aeeb5dce3d14b42efed9f23509306
+C47,G1,C47 G1 row-invariant quotient,3452eb81662ca01b5c79a642818c663be55abbf27bffe2adb418ae1f23db224c
+C47,G2,C47 G2 Horn-mode witness dominance,c69fdc77988b30477421511e46da9d57e8b93f3ce6fd9e87ea2b5dc2a071ec19
+C47,G3,C47 G3 least-prefix source certificate,f6538f9fe1c256b5e1e97e5ff82381bd3a261f97cd1466b641f54dbc0305bd58
+C47,G4,C47 G4 subsumption cache,1a3a0d8637d6bd2712da7b3fabb0f80f74f40493b6f3ff490a32a9a8042757da
+C47,G5,C47 G5 — Source-native polarity fixing by synchronized dominance,a7b7c8e95529125b8a3198d77c14fa68de4f87280b537644baef2559da27efb8
+C47,G6,C47 G6 — Hard semantic dominance and large exact frontier antichains,5764d208c1547430fbfbb8da519c781bffbda8f759994885cdc4bfcc380f8adc
+C48,G1,C48 G1 directed quadratic selector translation,46efc8945e598d4ba59859aec6867b54f7f4ab81a44e9a4cf90e5118079b8d8c
+C48,G2,C48 G2 protected Horn closure repair,699e5a73dbfa965b48e51d90b0960849d9064f84890570076a5caa0e707cbea4
+C48,G3,C48 G3 nested guard intervals,aca8ff4208c89d93cdecc912d83a09af9885b89c7e4551b1b1a528a1ab584a03
+C48,G4,C48 G4 canonical component orbit ledger,e6dcf78e48bc270d7a94545a1291a7ccd93e2583cb6d5faab2da9df11d4a4242
+C48,G5,C48 G5 — Synthesizing globally consistent witness repair,197a21fa9a60c5046bf6325129d3048b9cc0921c7bc84d108c56d2a5c1f91859
+C48,G6,C48 G6 — Affine repair synthesis under total fibers and sequential pin failures,974294c88032716545efbc3a1112f1523f7712088d46b02ee166f9ac780837d9
+C49,G1,C49 G1 affine shear synthesis and source saturation,1b726f3d503b7c13f56d2bdf43ea7b5891de73586e533d0e018c61276206daa5
+C49,G2,C49 G2 bounded Horn provenance,2d6cf144177834184346388178f809f9511d1bcc23812467b4feafe5f4699476
+C49,G3,C49 G3 crossing-component interval decomposition,5138bfebdfdfa57b90c9830d938d63c30d4e33f192ae88b89c3b2ab953ba84f1
+C49,G4,C49 G4 decremental relation ledger,1816c58d24260054392cad6d4fa59b77c4b0e439d9799bc9fb7fa26e79ce7e34
+C49,G5,C49 G5 — Reachability-restricted translation synthesis,17db083799f99b5a2fd446df21a706d4b2cae2947460602f50ce8e8e73fc1ff6
+C49,G6,C49 G6 — Tight affine domains and relaxed certification,5362a2f0a5201945646caca4005f6bcc1dd122e2edf5f403d04af27765d8c80f
+C50,G1,C50 G1 joint isotropic displacement,882d7698b96338cfd4ec2a8d6941aa145d91a3f3c1b5e67a0f0be061bbeac9b2
+C50,G2,C50 G2 source-relative conjunction-map synthesis,afec38490496d1aa55dec3e15de07dc64fb01823ecde45109ca2ead8164f8211
+C50,G3,C50 G3 exact redundant crossing guard elimination,fc402d2f35aa9f72ab45034f87fd0e6c9222b5305f5a74ce89ee7f41784eda42
+C50,G4,C50 G4 finite lease exact global ledger,1ce0d44a64cf438fe507cb5b5962ac28eb2f164769c56b9278ec15cb14de0b70
+C50,G5,C50 G5 — Algebraic quotient of repeat consistency,905b62939e79b4bf9deef8d8f64792f6394ef57aef541ec64b4edc7bff51ac1d
+C50,G6,C50 G6 — Same-source blind spots and C46–C50 antagonistic audit,8d7800717e99d2f980878ff789f235f639cb73798a3f92c6703e111fe8d3ab33
+C51,G1,C51 G1 layered nonlinear block repair,348dc6fc67959f0c898d12555081071fffd4dcac68f4b001b4521e4fc6a8332d
+C51,G2,C51 G2 depth-capped repair tree,ad22b90e49e17283430d7d39581eb13326382773a32e4b6b4a407bb08475e7c7
+C51,G3,C51 G3 parallel-fibre witness repair,0b24805625eae4f9f410886253e0094d62b8cbffb2706425b76244cde25633a6
+C51,G4,C51 G4 monotone overlapping repair worklist,597c881eb024922c8ae9785e040904e5ab9f2eec0c31fd22f540afa6589b144d
+C51,G5,"C51 G5 — Integer marginal coherence, sound face pruning, and a joint-moment barrier",51096a5c334d815a026486d8a659b3b83e3a5421663b8a4ff39f2ca093e65ad0
+C51,G6,C51 G6 — Constructive schedule obstruction for certified local repairs,acc765d14007221dfa89bb55a528dbcedeb23d628a3b66a71cf7d7943e82fb4c
+C52,G1,C52 G1 source-detected coupled repair layout,ab17951c3915ddbbb6789dabfae11732dd701117543a9a9c0f2012008f222c5f
+C52,G2,C52 G2 per-output scoped truth tables,a9477004aed72ff630fc50c9d531c504a22c431d27e90809ec976544d216443f
+C52,G3,C52 G3 correlated catalogue factorization,f40624db6c95b0807c3a7e66279336736c203c5f5c051a2bb35f017223f10191
+C52,G4,C52 G4 signed SCC forced-port policy,dbc7becbacb50d129126f60a3b7aff6fbb3b760ed9a274a54d772efbbb2ecdfc
+C52,G5,C52 G5 — Exact marginal gluing for streaming path blocks,825b53647da96899c8e6ba579bab1a4a9f7759f0dcbec9d536479be02aa052f0
+C52,G6,C52 G6 — Independent local repairs can glue fractionally but not globally,9a53d250b39ae0b10a7170cbc751c8c56ee4c5d9db29c57823c004665679a4c6
+C53,G1,C53 G1 row-span elimination with known wires,ad96496112cf1526e3bb5ee084bfa2532303adf468f463f5a05bda18804155e8
+C53,G2,C53 G2 functional determining scopes,6a81da5d883b997181cde7ea4f362e7ad2353d1a0882e866793592640ae03b10
+C53,G3,C53 G3 whole-layer seam factorization,e6cdcd9cb420892f6d6e5ec743e809a0c8b28c49faa738e326be0fc2fd5e6e6a
+C53,G4,C53 G4 eliminate acyclic corridor before monotone closure,d177301ac21599007c4367e1152c4cb6b7c544e1fca9edb0cd366604e4018436
+C53,G5,C53 G5 — Source-certified reordering rather than full continuation retention,0f46cda3cd6134122c0be454043e2e858b9cddb350a946bc0c1a14e6985715b6
+C53,G6,C53 G6 — Discovering any valid common min-order is NP-complete,9dc3e7803db2ab6fe9442333cdc2f155bc082185b3a25ccb59d722512256df76
+C54,G1,C54 G1 pointwise Gaussian witness circuit,b48595575230b2b3cc876c2645d20becc8447a41932ab488c2fa7542f60a127b
+C54,G2,C54 G2 lazy Horn boundary cuts,4e5c5ccf86489e1cbfb38b2d0d42a44c545ab111ea18e6a278393d641b4450b7
+C54,G3,C54 G3 dominated finite catalogue values,6b4d9ec41a0c638a2cb525223344db0a854874e516aa6a661829a67559dfbfb9
+C54,G4,C54 G4 joint preferred-port profile,b538e21d32747e208fc2d8af4e550ba9388a7b33a404793bab673a8c927b55b1
+C54,G5,C54 G5 — Twisted swaps with scope-preserving selector repair,da9c292bc4e201dbe0f2fccbb0a1b26f9033805e35975cbca93f35974f6d3a9d
+C54,G6,C54 G6 — Exact black-box cost of witness-only contraction,d9b554e56b6e7f4dfd66e1eb11cfb76e76a6d4878709610b6099a1e296e973c1
+C55,G1,C55 G1 marked-affine end-to-end residual,281fd19ea7fdfc3766fac54c8d9235156e2a825ae29b25469ad295b9e25a2d4a
+C55,G2,C55 G2 lazy 2CNF master and SCC aliases,00f57666c373ed27c3ed64b8a358b368249ad04479d6ce6f16a2503769461caa
+C55,G3,C55 G3 joint replacement covers,7dd26399da54b44bb686ad845e935b0eb3ad3010c87844c6c4a61c067a89b650
+C55,G4,C55 G4 uniform dominant module coverage,c08d12a3ab28052fca0f50dd7d5e3a36f1c3a76eee91ea55a6601e5130975436
+C55,G5,C55 G5 — Affine transport of joint selector constraints,a51046c711cbfdd1030a3351ba66957759913e1c0780de19886fec77e4a4c7c7
+C55,G6,C55 G6 — Universal menu coverage versus deterministic witness construction,8095e09f1d8eed929724bbe9626087540f97da41b767bffe4d41412908d25a44
+C56,G1,C56 G1 constant attainable image,8c76ddf1522c8a042676571701164df2601c175b20abab277de34aa8e80c93a3
+C56,G2,C56 G2 static mixed-cut backdoor,839e6e9a6c8041932f6d61d855d0a4eecebd82f81d6f4c8142bd82e1c01b4068
+C56,G3,C56 G3 blocker profile compression,6ff88dbb9ad53f4a496f073301797016f16a551bf8af73dba26fdb032bb28509
+C56,G4,C56 G4 flip-syndrome laminar consumer solver,c9ae2446546814842a7be7ef1ae3ccd4349e0d826394a14d8bacb8ed8f31486f
+C56,G5,C56 G5 — Witness-suffix quotient by synchronized gauge repair,1a12d9831fc36ed91b8dc80cc35e3940ac76a4eafd3bd271811aa52b720dc5a1
+C56,G6,C56 G6 — Recognizing low-rank conflict quotients is hard despite cheap fibres,4c8cbd1304b7d07b94aecf5eb34272a02eaa52447308c8426b385b0d1bbda786
+C57,G1,C57 G1 constant attainable core and few quadratic quotient,5258c32ee14d07158727cef0b7a67a956ff9b149d090c2b58b99df526d4d9e0e
+C57,G2,C57 G2 dependency compressed mixed backdoor,9f1069be6f6d60d04da12d9e51c83871e1f28c4f3efedd8290e087b7e074af02
+C57,G3,C57 G3 ordered relative blocker boxes,c92375e9a50febeded1a1bba4cc1e0d47fa98f2ae90f6ae1a735e4838068356f
+C57,G4,C57 G4 affine complement cut filter,eaeb90f16ff61db2a5407a7cfdca41090382410b13ae34dadb3046ffdb3d574a
+C57,G5,C57 G5 — Exact polynomial synthesis of long-block selector translations,59e10643f4211a6d62aaaec2155915007afd96e1923a6a9cbfd900d5b625a100
+C57,G6,C57 G6 — Finding any budgeted determining anchor can be NP-complete,3c9d7fbf4080f55fce80e5b798fc4d4909895fc5b987e728e7d85c0d193f41f8
+C58,G1,C58 G1 maximal bounded-degree witnessed core,2b2d565785863b015ddeafe503c14a8c99c4886b0df48669c7cb7acf4b97a3fe
+C58,G2,C58 G2 minimal-cover positive-cut branch,9d9f9d352a1a196a043ed511c71174fb01c71f0ea494441769c674e1d1c82559
+C58,G3,C58 G3 threshold-bijunctive coverage,19c9078df208b2739f720f19f4694cad29b5d58494c704fbac3bcb076d6550ce
+C58,G4,C58 G4 source incidence forest decomposition,0af6e4bc3c1c7d7b4fce8a99271a98dbaefc37e5b601069dc06e0d50cfbcbeba
+C58,G5,"C58 G5 — Directed, causal witness repair",6b51b457377e1b95b07f0b151881eae262edfe449a09b8852dad0cf33a134d3c
+C58,G6,C58 G6 — Uniform inner-core membership of affine pencils,2e1fd62b9188a6f574890382b8133570d4d8eafa233cfefcedc9114fd102e6e2
+C59,G1,C59 G1 triangular attainable core growth,855966af7b4e173083d2a028ccb91c8567f109330223502786f5b3f249cd9c0b
+C59,G2,C59 G2 Horn lookahead cover,7003dca9fc66de2ce51b80d86662cf72dbbbe99717462194bae5e31dff812a08
+C59,G3,C59 G3 heterogeneous articulation coverage,66d8a702a1d522cdd229428971d4ecbd6db539d2085c3316a2097e2b093df109
+C59,G4,C59 G4 block-cut factor contributions,d04e235476544e6ca158beafe38e78649a0794476fa514230eb357970f0072ea
+C59,G5,C59 G5 — Nonaffine causal repair certificates,0543fc8d7f78a87bd08dab8abcde675710cda6a6557920fa3825c39327c2a5d7
+C59,G6,C59 G6 — Causal repair with cheap local carriers can require full QBF,6ec058fb475ce4b5154ae5d9ca63a44892558d5158a759cdfd443eadf3de3f19
+C60,G1,C60 G1 local-profile SCC core closure,527bf36430a291ba8b1618a6a333bf5535e76c7e0e057404f1d8788a2f327089
+C60,G2,C60 G2 symbolic positive binary consequences,85b626221a0632c3827724a06fd7e620315c0ed0a4111e7d5cef75b28e57f645
+C60,G3,C60 G3 sequential certified contextual deletion portfolio,a7b612ff3cdc0b7815365c614a6627b420b6299a0926faf7b7359b06dfcb2709
+C60,G4,C60 G4 composed exact cost ledger,1424e62ee28e3e927c3d024646560ac72f6982d7a8f0fdb9abbc1947f02db57c
+C60,G5,C60 G5 — Minimal-face witness selection,dddf97aa617284e7f0acccc35ded8b45d7fe56e6e7c1800c107c4e6250a0a531
+C60,G6,C60 G6 — Existential merging versus implementing a single causal policy,e06bd40041288cff774af3696e57631cdb892b5c29cc0c81e10b6237a9269b94
+C61,G1,C61 G1 radical-output descent,7c89785383f6f82bede564d18c1df6cec3f6432dc37fe4ed3902b8f62bc69086
+C61,G2,C61 G2 FD compressed tree master,cee980f7cd2e1f45a6ca714090db521b69e4a491fe72c57c9d998935284369b6
+C61,G3,C61 G3 contextual batch composition correction,276944ef67500ee279f8b7db6d7bdffc573cb41f4b3df0a8af0b7240bba1fb03
+C61,G4,C61 G4 actual ordered obligation quotient,336cfa7c77851a079609fcaa2f2c386873435232385084ee37f1e902f4857934
+C61,G5,C61 G5 — Alternating-cycle quota repair with a sharp arity threshold,49593b371180618357865328edb0d32ff2d3e3dfb0f4602f2ff145faea8d6a8f
+C61,G6,C61 G6 — Arbitrarily wide local facts in an easy global conflict,e1fe9222758c85428c6cf7279672f08952f6c663c3d7b7628e300f802b13e54c
+C62,G1,C62 G1 independent affine factor palette,192a1c0692d3054d82004048412d22fac0ce18208ba2394084000702243e1111
+C62,G2,C62 G2 shared affine row quotient and affine-hole contraction,0537234b04d23974c57b4130217b0ccd71daac4bc528d480db02a7f5c2373e1e
+C62,G3,C62 G3 functional root joint repairs,a284a3403813feebcec5c67a2963cc9423dd60f8b9a26984fbfee018cda78ec2
+C62,G4,C62 G4 affine-relative forbidden-flat keys,06d5aac90976cf85d534dfac2454b8948d51a8e847ed540d2de965d4f61c62ab
+C62,G5,C62 G5 — Matching-port coherence and an exact projected reduction,af45baec4397883ccf348228e76ab290cc54da5a79703b57225e9d580b76b479
+C62,G6,C62 G6 — An exact matching-gadget coherence obstruction for token splitting,ceee111b18361136cc9ba4dcab68e41aaf24218ab56e4272095c29d20482c3dd
+C63,G1,C63 G1 dependent factor palette variation rank,99caae46cb603fb41672d3c2cdbaa027a27e1018209e473f93f4bff127bfa5c5
+C63,G2,C63 G2 literalization backdoor inside shared affine groups,6944f2b1f66afdbdd5ac461bc1014475e6217b78625c3dc7f4c35f7250b9fdcb
+C63,G3,C63 G3 affine multi-root boundary contraction,75a920da0f15f47279395453b66c12feeb3b7592fb3641ec0dee41dce43bf02c
+C63,G4,C63 G4 exact forbidden-flat union compression,e91143b5adbd6664a0e5eeeaf49781c2ecb6b68bca71ef1c9aadd4d081995026
+C63,G5,C63 G5 — Source-owned matching blocks and categorical quota reconciliation,d898af78ffbafa224f6306875cb6d6e7add2293a71c7c61f1958098098d1564d
+C63,G6,C63 G6 — Rank-one matching quota gaps survive convex and lattice checks,98323871c24ba2bce862d786acc4ca5ea81e98bbc259f346310cda29f0eee97f
+C64,G1,C64 G1 exact SCC anchor syndromes + direct-sum composition,b1d07f6491b312358fba3773a6ce469107276760a61ea65c03902ea59266aa83
+C64,G2,C64 G2 actual local profiles + alias master,0ccf7d5f0add4109d0081b8fe018f24e7edbe2d236a4e91e3dbe5610fff41362
+C64,G3,C64 G3 coordinated chart shift quotient,d6a21573d3e0c2ff89d05d5daa558513287822d45940ad96d0d0681767ef40aa
+C64,G4,C64 G4 linear-functional join tree,44b8332963842eca20fb90bb53bae317f335e31b6989b7a5bae2f49b9e4a70fd
+C64,G5,C64 G5 — Multi-token quota reconciliation by matroidal exchange,073c762b84e7570d8713fe1cb0a8f642199291ed3b108876da18223317e86031
+C64,G6,C64 G6 — Actual local polymatroids still require actual shared interfaces,970c4688f142e7621d4c5b4bd08cf799b4c2322bf7907012ccd711277de4ed34
+C65,G1,C65 G1 exact overlap sum tree,b5611d6fbe69ec2cd343c2606df1f305384c6c4e543e02df261cfd065039627c
+C65,G2,C65 G2 compact oracle extension of linear-functional gluing,5e1ef7da21653e1ab71fa16411b59328647d2b38f604b714d7d94d3dda8900f1
+C65,G3,C65 G3 coordinate gauge fixing,f08c8e47bca9da070ec911d4ec260a7a7bc44b83b4bd81bf9964a61ed17d1ead
+C65,G4,C65 G4 low linear gluing defect repair,6ed6c897196811aa209094de8b013ff185027d1980f1060c69223af2a1e0fbdf
+C65,G5,C65 G5 — Exact mixed quota architecture and an auxiliary-grammar no-go,497350c1c2ff1d2176fca4bafd45186e534e4f8651f539e063317a8cbc6a6889
+C65,G6,C65 G6 — Independent unit catalogue blocks plus affine forest constraints,e7e283b2b3d6065328dc7b552035952f424bf7a26c887e3f109d2a7cb56a37e9
+C66,G1,C66 G1 witnessed parity cancellation and laminar flow,81cfb05c2648081a3f1e72650d783100c8e5f3d91cba6be0bb070c2dfa2f6686
+C66,G2,C66 G2 full cut functional interfaces,213f012342b713ab22efaeaba2485a586c2059f4176e0d1b699e2007eeb52ebe
+C66,G3,C66 G3 dependent gauge pins and sparse syndrome,816d7f243307febd5ef143721157cdf9d6c095e1342f6b0feba9cf16209adb0b
+C66,G4,C66 G4 cut-local affine defect filtering,d0c847077297b6e52c56241438bd228c3c93e19b6946ffa2cbe27e9ada6644c1
+C66,G5,C66 G5 — Exact incidence-tree coupling and a succinct-oracle obstruction,365d02ce6fdeaf5b263fef48718e82d45c561ef6e6ae58f0124e228e9173e55c
+C66,G6,C66 G6 — Finding an exact low-width order is hard even for local eight-option catalogues,4aa9eed2c8d90660e84ba7d62b227993e7e613de4e5149c8c7140e25c8b189fd
+C67,G1,C67 G1 unit generator parity selection via matroid intersection,c048c37a2f4469c3a31e26094059a1e5e1dabbb7c661a73555d838b55f189848
+C67,G2,C67 G2 source anchor/group decomposition,13f30177adc981c9c584f4c9494dd07d99c4da36ca0dd8337477e3944ebcb28f
+C67,G3,C67 G3 factored dependent syndrome regions,f867f5e2325f9a3f0b0aec4bac610bb2f7c6f145416f523e1810293700230173
+C67,G4,C67 G4 combined group-row graph,5cd2d94ca420855df59f9bd874e6f3b92f499b74170de00cf18377663ed86513
+C67,G5,C67 G5 — Exact parity-hole messages for assignment blocks,b92d6300f3af659e9a274894b8d83b3b5ec972c501a9d45204e8c79a96754d18
+C67,G6,C67 G6 — Hereditary parity gluing fails already at two-generator options,58d869255a7ad1e39a7abdcede51f073b057c7a7b2d189e6344d4a8047277af2
+C68,G1,C68 G1 graphic parity T-join,e49c02dc705af269a176d40955704591935cf3af82381cd5abcd131dddbeab1e
+C68,G2,C68 G2 sparse attainable anchor driver,5dea4e481bd3c33f6a2c84aa9ff4f9eea0cca4bb920c236e80b957f9538696c1
+C68,G3,C68 G3 simultaneous contextual repair 2SAT synthesis,3875bf3c6d5d3cba081f12c2cef0c435c3debce1767eea77afb5b38163859485
+C68,G4,C68 G4 exact observed mask ownership split,12936388f531edc813ca18c421eb440feabaa39e1e221d082bc0b616175075d2
+C68,G5,C68 G5 — Coherent pair catalogues by multipartite cores and bounded exceptions,afe1600e59a38d148db876a3d54b982da1189fe250a476e96d815deda0da072e
+C68,G6,C68 G6 — Exact budgets and component connectivity are not minimum T-join,dbe0eeb9949ade514e1bdc29bcaebade8fdfbad673b1b4f23fb78bca34245671
+C69,G1,C69 G1 graphic skeleton + low-rank exception,4d47939664d2258dd79f8393099b8d38c1f2e47936ee7963a9fe8d5014662234
+C69,G2,C69 G2 joint prefix oracle intersection,5e7324013b0e1153f1cc6085c45f226b215673d1b5cc1014cca21f22d349c9eb
+C69,G3,C69 G3 higher-arity exact repair policy table extraction,db880aab322eda50e87c995f165ff1d5af27862c2fec9fed484e8fe9bb18f9e1
+C69,G4,C69 G4 bounded normalization schedule,c444197082ce87a4ab9bd0f5720f63276918be8b3d9f2b805f101d4b6a6651ab
+C69,G5,C69 G5 — A single shared exceptional color can carry exact cover,02fdf3f62cdb794a941e0c5accfc8f7517235a3ac765ee4adbd0df33707ee651
+C69,G6,C69 G6 — Same exception syndrome can hide different residual ownership,30511b1fc37ee878d4dbac7c7df9e8093b9a1d4aae3837127ee8df2cb4e8f006
+C70,G1,C70 G1 exact live contraction owner profile,d52f55b2488b2c7e7a75483e20797b5526b4cd9249e38c9b82b62059718fe7fc
+C70,G2,C70 G2 exact affine-deviation profile intersection,6ba23cdc512398df0edaab776d58c14fa52d2c9c58374b2c1dab4d42f0326ea5
+C70,G3,C70 G3 simultaneous repair to affine residual,f82e2bd9c2dbedc2c5623d1a967b46715c001de79dd17da9c5f6caff63638a2a
+C70,G4,C70 G4 affine absorption + exact bounded portfolio,b6ce6c8f31cdffbdca80fb96195ecf66aca4bca622cfd3ab0b5fe2bc4c8b4edc
+C70,G5,C70 G5 — Exact quota characters and the noncancellation barrier,af3573fa541e31f54c53ac6e58ec66b1879b43fc7ecd9cc8d59f6a76c41a2088
+C70,G6,C70 G6 — Exact binary owner interfaces: necessity and tight quadratic exponent,b95ecb5133917cd79cdcb8cfe2db56230ea0cd95f8801c3e10f1b20e52dd4a37
+C71,G1,C71 G1 prescribed direction hardness and Hunter estimator,dbc21bd5fd91317c6e91ce3fb173b0c37bdf7c1b8034e154ad4d02d527647c6d
+C71,G2,C71 G2 source-certified sparse excluded points,41eb92518eb9f32d625c428988350352d48b4410230d5ced8cfdb92acc4fb747
+C71,G3,C71 G3 bounded local repair bandwidth,1349d7417392ad23a199069367d6ee59ad5f50740118a68e4e5bf085cbeb9578
+C71,G4,C71 G4 exact bounded-resolution negative obstruction,c11ef4252d8ec432037ecc0e5b840a6a022ba008442d34276ab2ed725ca52a12
+C71,G5,C71 G5 — An exponential lower bound for rejecting by projected quota characters,9f1ba46f154d778512a9e09ec1fe3b3ae8b180229b08724aa590f2925de3b4b8
+C71,G6,C71 G6 — Local soundness and polynomial depth cannot certify global polynomial work,968054f83d333a26cfeb93db7eaf70b83de7e9734149fc3844f11f890fc4d9dd
+C72,G1,C72 G1 exact affine-event Hunter forest,68fe5d059a78e9735ca24ba992f4d46507630fea81e5880e7adeb99202b4a829
+C72,G2,C72 G2 exact relative Horn clause repair,f6fd4a3d2d6a8cd4c5ec08b7216d431c10fd8537a2fa90f0f4034115e302d2ea
+C72,G3,C72 G3 affine marker gate staging and common protected cosets,e34bf9718efe291751b75cb9ba20a68434a906d1b2d6fcf9564354c6c6c56fa4
+C72,G4,C72 G4 AND lift defeats raw affine closure; source packet recovery,49491ea4cbd3e33a2060a8278d04162e4189459464226c6fd72bfb022c165e8a
+C72,G5,C72 G5 — Compiling a nonlinear zero-defect test into ordinary path cost,3a2e8d1f23f21ca6d20758b6acf995471dbc9455030846635d4c55b06ac2bc2c
+C72,G6,C72 G6 — Histogram equality certificates need high degree on an easy source,f18b9445737a4245e2695c81a030e83d44ae7826a9c0f7a4ba4d565b59fc5c17
+C73,G1,C73 G1 exact factor and flat-dictionary event union,04336e7106eb60c1f24290dc5b69d394b0a302c2116fa0aeddbd8fd5420f727f
+C73,G2,C73 G2 q-Horn common exact master/core,66b36c98270745e42df7f2a696b1e985e90074bb67e14e01a0f9f98e0bdb8cfb
+C73,G3,C73 G3 optimal bounded-degree effective markers,7eca359308c4f93abf6d63ab40b0fc467a3847d6b34ea2a4baa762c893b6bef7
+C73,G4,C73 G4 source ANF additive-block quotient,22dbad328c3a286c0744ca321bc3a2a44639966f17ff89370bbf6d070da6dd40
+C73,G5,C73 G5 — Exact tropical interaction quotient for quadratic path objectives,a8d0e383ecf8fb102ae11b80a09b8448a79d9895b18b30072c37579d53139b3b
+C73,G6,C73 G6 — Exact source gate discovery versus cheap local packet checks,5464acf5794be994aa98342a8300d66a64079f725eba39971e8484683473dd75
+C74,G1,C74 G1 affine-flat Gram-span certificates,644104b1ca8045f3b7172fed8d5ac0e934cb35c27846fe55c52989489cb0769d
+C74,G2,C74 G2 fixed-qHorn learned cut global bound,936221680b37a3912e0ac6a79c679ecba515315c9dc3de64289aee14e6abb614
+C74,G3,C74 G3 bounded-degree terminal affine saturation,60806380aa20ed06b3dafc04a767b551cb75a994d8cde8118cfeb71ccd8aba99
+C74,G4,C74 G4 static bounded formal-degree refutation,be90aa5bb4894f62a755791b66f559ffb700325ad273d9a1a9cc50022732e999
+C74,G5,C74 G5 — Bitwise occupancy lifts and the carry-free incidence barrier,8b7181c986765a6400e1fd59ed2d08809aa4b1bbad13f81f2f1385fca2d03c5f
+C74,G6,C74 G6 — A short positive-definite inequality is not yet a cheap certificate,769016f4a3295ab5755017012cb84bd4990590acee0c0b9b6388a14e7300c2d6
+C75,G1,C75 G1 exact moment interval controller and parity obstruction,9716de39f03b0f07950c3b197115abd643f788e891095197c6c8e31cc1097785
+C75,G2,C75 G2 exact fixed-weight separator characterization,a1482cf344d4a2524e0d66f18b6e5c6989038047ffc965bedacc50718b2f4429
+C75,G3,C75 G3 bounded-degree section and uniform dual,996c29564ed646feeff58c6b3180a0d66d8af0810b5ad4a6073ac4efb3948137
+C75,G4,C75 G4 exact source demand-capacity flow,cd51b2de9011e9a70ac45848aa6496e8218059246c27e43de8c1ae5c79e56211
+C75,G5,C75 G5 — Universal reusable witness provenance can require all witnesses,f4bf848d05c28625819936f7844677556cb92b255eb13a755cb104512a40434e
+C75,G6,C75 G6 — A polynomial NO trace cannot always compile to raw resolution,2b9c424c6edd147f4e4fd8e7ae067a1264f0f14bac8f0df49cdc9b1e83ba4a09
+C76,G1,C76 G1 private quadratic reserve exact test,ea273231ccaf4839f8e77324ecf16b4cc2af3b54b5295deabf3f1b750c24c4ec
+C76,G2,C76 G2 reweighted compatible separator hardness + fixed-width switch,23ca71b6e18d0148a23ed3394ab2b306a89c9eeddc91a7de1f3318fe6fa75632
+C76,G3,C76 G3 branchless context-linear exact projection,51d82c4b0dc920a93760dd12f19414cbc27d3f4f4a4eb5f2570906f1752039fd
+C76,G4,C76 G4 universal safe-side equivalence and proof-language accounting,ae512a6c68aeaa1696d9af373f7ba208e94ef5b375d51d2a59f22ba6d8f79f13
+C76,G5,C76 G5 — Exact low-order overlap barrier and source-conditioned witness extraction,2b876f398b70d1d5d07d2c838d4e774c738d4c162a0cb143b31fdf6fd90a2872
+C76,G6,C76 G6 — Equivariant strict witness selection can fail on an easy raw source,ba14b287831b33e76c9409449289adf5365c300dc2ad1fd8e8f5f8ad622f6a72
+C77,G1,C77 G1 triangular invariant-output reserve,f0fbe0755336319b9f76421b0aa3187536abf3361b4602ed40809b049dee3e25
+C77,G2,C77 G2 simultaneous rejected-point interface gap,2801bc812265e90a98581de9869274e6bf8cdc1ef5f9db4a61a8ed7819ca0d55
+C77,G3,C77 G3 exact rank≤2 affine bad cells via common frame recognition,7838ca2b7c15ecd07e6880ee4607966c0a252a956066ee86661417b17cb93c08
+C77,G4,C77 G4 strong heterogeneous backdoor,b3f8931742b85a667949b4a7897556fa8fa39df41393e4471c923da88169ec72
+C77,G5,C77 G5 — Two constant-width sources and optimal ownership synchronization,ca20a20d1b5691028a189daf612033583972ffc10e65fe26b427ce89de15fc49
+C77,G6,"C77 G6 — Same-source failure of low-port, affine hull, marker, and Horn/binary guards",54bce60773f6f55975fff0ac36064de878b7ac919da014a70515c25610e54995
+C78,G1,C78 G1 bounded-degree inverse chart certificate,03bd038ce77b97e3f504ebbf4ae69e92ca735e51626533e8a24caf583cb325d2
+C78,G2,C78 G2 exact small actual table boundary and affine backdoor,9b5a2af622350ecc80d7b1586e1774f9919cfc29ede19674cc6cf7f4d95cdd65
+C78,G3,C78 G3 affine-literal resolution before common frame,6671ef78601ffa3a7164c70304bb3da6ca5bb4ec0e222bac4fcd10670452c17e
+C78,G4,C78 G4 source twin-class packet extractor,d48ba30799fdc47aa033af341c0af78de6397481a44558fd71d6abb79a26b360
+C78,G5,"C78 G5 — Exact arbitrary-order overlap via a bilinear group, and a marginal-closure obstruction",90ea458ddff6dd2698636e04e6aed6d71bcf791342198ccc5ca2f1deb7a474db
+C78,G6,C78 G6 — Known easy inverse does not make arbitrary inverse verification easy,4a48a5807a2dbbf4af8616ba7d783acb1a2a3932ad6792a1717cab8e4010b67c
+C79,G1,C79 G1 local multi-slice sections and global affine shell,7964d3bf3757b53cbdd444437b9518076433bf9f63050a606ebaf490d2f3d263
+C79,G2,C79 G2 full-cut local ghost solver,a4e8da80426a5f217a30149e0d24ada19d1a33102a94678338f71659f3b18fce
+C79,G3,C79 G3 affine sunflower terminal guard,5fb061249bea8a4f5fffb9fc191e61af6cc450d2f706f997de8e5d1393b37e3f
+C79,G4,C79 G4 actual flat-CNF finite prototype,4c335ef6aa3bc11a2b4f8e1ac27b82f63af5bf503dbc0acbd26c0e82668feb12
+C79,G5,C79 G5 — A capped white-box prototype and the exact remaining guarantee,2e4e5d4990c7db6657651f40af9197c5f4d0de41ad7c67e85994073d06a3f07d
+C79,G6,C79 G6 — Global affine chart covers can blow up despite tiny exact local charts,5aa457717af252322e5bf82ed46fd7921497d1eb02145a9709fc83c2c950b1bb
+C80,G1,C80 G1 — final algebra audit,6e3f5eb59a6f0ad020d5a10ec6e2757d4340c55013c9672826cf8c0c9439b70a
+C80,G2,C80 G2 — witness and exact joining audit,2d39bd27c52c2d4562a5e648835330377c8ea07f198ab1e1a68ed67c735abe6f
+C80,G3,C80 G3 — exact projection and repair audit,edf12f3ef25a58ab0fb3e12508b8ec0e16afcc8f826017c0d412e4f6cb01e934
+C80,G4,C80 G4 — complexity and independent proof replay,8bf5956cc79c41fa0705bb4303ad393e12afbfbdb7030211261fc4dfb0a00faa
+C80,G5,C80 / G5 — Final proof-scope audit and implementation handoff,98bbc79ecedd85f4b6452f3949521a760fb063e46e27287afc63f8dfbb391769
+C80,G6,C80 G6 — Final independent antagonist audit and exact surviving gap,b8b139338a942f5ab19fb79a8f86cc33df0ccdc5764bdaa21738d853a29333ab

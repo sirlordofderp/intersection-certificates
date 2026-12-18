@@ -1,0 +1,1773 @@
+{
+  "mathlib": {
+    "4.8.0": "b5eba595428809e96f3ed113bc7ba776c5f801ac",
+    "4.36.0": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "modules": [
+    {
+      "batch": "01",
+      "module": "Midpoint",
+      "4.8.0": {
+        "path": "sources/Batch01/track5/Midpoint.lean",
+        "sha256": "830b7c57c813eb52a81df59e16f21adcf954270c2d849caea359b16e9d58b6d4",
+        "axioms": {
+          "SATArchive.C08.midpoint_injective": [],
+          "SATArchive.C08.midpoint_lower": [],
+          "SATArchive.C08.midpoint_sharp": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch01/track5/Midpoint.lean",
+        "sha256": "830b7c57c813eb52a81df59e16f21adcf954270c2d849caea359b16e9d58b6d4",
+        "axioms": {
+          "SATArchive.C08.midpoint_injective": [],
+          "SATArchive.C08.midpoint_lower": [],
+          "SATArchive.C08.midpoint_sharp": []
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "module": "NegativeInterfaces",
+      "4.8.0": {
+        "path": "sources/Batch01/track5/NegativeInterfaces.lean",
+        "sha256": "8eca2c512bace57df4f9030b51d7dde359562cf2353a1873248d6209798796e4",
+        "axioms": {
+          "SATArchive.C46.incoherent_two_reads": [],
+          "SATArchive.C46.hull_exact_of_closed": [],
+          "SATArchive.C46.one_coordinate_closed": [],
+          "SATArchive.C46.two_points_closed": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C46.marginals_full": [],
+          "SATArchive.C46.hull_ghost": [],
+          "SATArchive.C46.affine_join_false_positive": [],
+          "SATArchive.C48.maps_original": [],
+          "SATArchive.C48.last_pin_undoes_first": [
+            "propext"
+          ],
+          "SATArchive.C48.simultaneous_target_empty": [],
+          "SATArchive.C48.actual_residual_composition": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch01/track5/NegativeInterfaces.lean",
+        "sha256": "8eca2c512bace57df4f9030b51d7dde359562cf2353a1873248d6209798796e4",
+        "axioms": {
+          "SATArchive.C46.incoherent_two_reads": [],
+          "SATArchive.C46.hull_exact_of_closed": [],
+          "SATArchive.C46.one_coordinate_closed": [],
+          "SATArchive.C46.two_points_closed": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C46.marginals_full": [],
+          "SATArchive.C46.hull_ghost": [],
+          "SATArchive.C46.affine_join_false_positive": [],
+          "SATArchive.C48.maps_original": [],
+          "SATArchive.C48.last_pin_undoes_first": [
+            "propext"
+          ],
+          "SATArchive.C48.simultaneous_target_empty": [],
+          "SATArchive.C48.actual_residual_composition": []
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "module": "SwapObstruction",
+      "4.8.0": {
+        "path": "sources/Batch01/track5/SwapObstruction.lean",
+        "sha256": "cf3b45bbda4972d9ec6900afac4f4e4a569a09c0d62449ece6e0af83343387e6",
+        "axioms": {
+          "SATArchive.C02.clauses_iff_opposite": [
+            "propext"
+          ],
+          "SATArchive.C02.all_clauses_iff_legal": [
+            "propext"
+          ],
+          "SATArchive.C02.swap_legal": [
+            "propext"
+          ],
+          "SATArchive.C02.transitive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C02.nonempty_closed_selects_all": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C02.no_closed_single_model": [],
+          "SATArchive.C02.invariant_compatible_pin_empty": [],
+          "SATArchive.C02.raw_pin_invariance_iff": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch01/track5/SwapObstruction.lean",
+        "sha256": "cf3b45bbda4972d9ec6900afac4f4e4a569a09c0d62449ece6e0af83343387e6",
+        "axioms": {
+          "SATArchive.C02.clauses_iff_opposite": [
+            "propext"
+          ],
+          "SATArchive.C02.all_clauses_iff_legal": [
+            "propext"
+          ],
+          "SATArchive.C02.swap_legal": [
+            "propext"
+          ],
+          "SATArchive.C02.transitive": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C02.nonempty_closed_selects_all": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATArchive.C02.no_closed_single_model": [],
+          "SATArchive.C02.invariant_compatible_pin_empty": [],
+          "SATArchive.C02.raw_pin_invariance_iff": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "module": "Isolation",
+      "4.8.0": {
+        "path": "sources/Batch01/track6/Isolation.lean",
+        "sha256": "83d28606964fd56467b327ff815f4ae897633248922966b468560ac4c2a443b1",
+        "axioms": {
+          "C75.Isolation.isolated_iff": [
+            "Quot.sound"
+          ],
+          "C75.Isolation.isolated_covered_iff": [
+            "Quot.sound"
+          ],
+          "C75.Isolation.universal_coverage_iff": [
+            "Quot.sound"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch01/track6/Isolation.lean",
+        "sha256": "83d28606964fd56467b327ff815f4ae897633248922966b468560ac4c2a443b1",
+        "axioms": {
+          "C75.Isolation.isolated_iff": [
+            "Quot.sound"
+          ],
+          "C75.Isolation.isolated_covered_iff": [
+            "Quot.sound"
+          ],
+          "C75.Isolation.universal_coverage_iff": [
+            "Quot.sound"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "01",
+      "module": "Signing",
+      "4.8.0": {
+        "path": "sources/Batch01/track6/Signing.lean",
+        "sha256": "8955c0b86dd07f829829fcbc1778120cd498833e9b2a224b5eee251763acb63c",
+        "axioms": {
+          "C75.Signing.prefixTail": [],
+          "C75.Signing.signObstruction": [],
+          "C75.Signing.noCoherentSigning": [
+            "propext"
+          ],
+          "C75.Signing.completeBipartite_no_signing": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch01/track6/Signing.lean",
+        "sha256": "8955c0b86dd07f829829fcbc1778120cd498833e9b2a224b5eee251763acb63c",
+        "axioms": {
+          "C75.Signing.prefixTail": [],
+          "C75.Signing.signObstruction": [],
+          "C75.Signing.noCoherentSigning": [
+            "propext"
+          ],
+          "C75.Signing.completeBipartite_no_signing": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "module": "LocalCharges",
+      "4.8.0": {
+        "path": "sources/Batch02/track5/LocalCharges.lean",
+        "sha256": "90174de1bc210e6c5b326fe8821b04a65e5d436c274183897997d814abd2f310",
+        "axioms": {
+          "Batch02.LocalCharges.total_faces_zero": [],
+          "Batch02.LocalCharges.odd_has_no_global_section": [
+            "Quot.sound"
+          ],
+          "Batch02.LocalCharges.star_solves_off": [
+            "propext"
+          ],
+          "Batch02.LocalCharges.proper_subinstance": [
+            "propext"
+          ],
+          "Batch02.LocalCharges.row_exact": [],
+          "Batch02.LocalCharges.singleton_count": [],
+          "Batch02.LocalCharges.matching_overlap_counts": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch02/track5/LocalCharges.lean",
+        "sha256": "90174de1bc210e6c5b326fe8821b04a65e5d436c274183897997d814abd2f310",
+        "axioms": {
+          "Batch02.LocalCharges.total_faces_zero": [],
+          "Batch02.LocalCharges.odd_has_no_global_section": [
+            "Quot.sound"
+          ],
+          "Batch02.LocalCharges.star_solves_off": [
+            "propext"
+          ],
+          "Batch02.LocalCharges.proper_subinstance": [
+            "propext"
+          ],
+          "Batch02.LocalCharges.row_exact": [],
+          "Batch02.LocalCharges.singleton_count": [],
+          "Batch02.LocalCharges.matching_overlap_counts": []
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "module": "PartialCoherence",
+      "4.8.0": {
+        "path": "sources/Batch02/track5/PartialCoherence.lean",
+        "sha256": "5ce43ada353ca9f2a3ebeed2df643825190e1f2a5d0a8344dc163efe0c4957c0",
+        "axioms": {
+          "Batch02.PartialCoherence.coherent_accepted": [],
+          "Batch02.PartialCoherence.zeros_permitted": [],
+          "Batch02.PartialCoherence.certifies_iff_full": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.parity_append": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.actual_two_pass_accepts": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.masked_trace_exact": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch02/track5/PartialCoherence.lean",
+        "sha256": "5ce43ada353ca9f2a3ebeed2df643825190e1f2a5d0a8344dc163efe0c4957c0",
+        "axioms": {
+          "Batch02.PartialCoherence.coherent_accepted": [],
+          "Batch02.PartialCoherence.zeros_permitted": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.certifies_iff_full": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.parity_append": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.actual_two_pass_accepts": [
+            "propext"
+          ],
+          "Batch02.PartialCoherence.masked_trace_exact": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "module": "EquivariantChoice",
+      "4.8.0": {
+        "path": "sources/Batch02/track6/EquivariantChoice.lean",
+        "sha256": "752fa318490de64813fa5092983e9348a7f72091a7c6bf50a6367befdb1738d3",
+        "axioms": {
+          "Omega.C76.EquivariantChoice.encode_decode": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.bitwords_are_models": [
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.action_preserves_source": [
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.transitivity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.invariant_nonempty_has_all": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.no_fixed_model": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch02/track6/EquivariantChoice.lean",
+        "sha256": "752fa318490de64813fa5092983e9348a7f72091a7c6bf50a6367befdb1738d3",
+        "axioms": {
+          "Omega.C76.EquivariantChoice.encode_decode": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.bitwords_are_models": [
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.action_preserves_source": [
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.transitivity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.invariant_nonempty_has_all": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C76.EquivariantChoice.no_fixed_model": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "module": "OwnerLanguages",
+      "4.8.0": {
+        "path": "sources/Batch02/track6/OwnerLanguages.lean",
+        "sha256": "35819d58bde0c9b85eeae4bc0a35134ae301c0105d0ada91e1d758411acda5ea",
+        "axioms": {
+          "Omega.C69.OwnerLanguages.suffix_unique": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.languages_equal_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.exact_keys_separate_all_patterns": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.asymmetric_same_key_opposite_feasibility": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch02/track6/OwnerLanguages.lean",
+        "sha256": "35819d58bde0c9b85eeae4bc0a35134ae301c0105d0ada91e1d758411acda5ea",
+        "axioms": {
+          "Omega.C69.OwnerLanguages.suffix_unique": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.languages_equal_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.exact_keys_separate_all_patterns": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C69.OwnerLanguages.asymmetric_same_key_opposite_feasibility": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "02",
+      "module": "SharedCatalogue",
+      "4.8.0": {
+        "path": "sources/Batch02/track6/SharedCatalogue.lean",
+        "sha256": "be6f72347769ed2c043193b19e26e232b7dec53f226be7012f40695ba09f4807",
+        "axioms": {
+          "Omega.C64.SharedCatalogue.shared_count_exact": [
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.independent_count_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.ghost_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.coherent_mean_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch02/track6/SharedCatalogue.lean",
+        "sha256": "be6f72347769ed2c043193b19e26e232b7dec53f226be7012f40695ba09f4807",
+        "axioms": {
+          "Omega.C64.SharedCatalogue.shared_count_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.independent_count_exact": [
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.ghost_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "Omega.C64.SharedCatalogue.coherent_mean_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "03",
+      "module": "ContextualRepair",
+      "4.8.0": {
+        "path": "sources/Batch03/track6/ContextualRepair.lean",
+        "sha256": "d7f5abcce893844d88238e8937ca2515132f8da033a1d4af3837d035a5941640",
+        "axioms": {
+          "GSD.SAT.C061.fresh_preserves": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C061.individually_valid": [],
+          "GSD.SAT.C061.stale_fails": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch03/track6/ContextualRepair.lean",
+        "sha256": "d7f5abcce893844d88238e8937ca2515132f8da033a1d4af3837d035a5941640",
+        "axioms": {
+          "GSD.SAT.C061.fresh_preserves": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C061.individually_valid": [
+            "propext"
+          ],
+          "GSD.SAT.C061.stale_fails": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "CycleDescentBarrier",
+      "4.8.0": {
+        "path": "sources/Batch04/track5/CycleDescentBarrier.lean",
+        "sha256": "985bef00ef13d6c709f1020689adabf3a63b9dc704957a62356e83b0a54f21c2",
+        "axioms": {
+          "GSD.SAT.C012.paired_implications_count": [],
+          "GSD.SAT.C012.different_endpoints_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.closed_mixed_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.uniform_cost": [
+            "propext"
+          ],
+          "GSD.SAT.C012.all_zero_and_one_costs": [
+            "propext"
+          ],
+          "GSD.SAT.C012.mixed_strictly_above_start": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.zero_penalty_iff_all_true": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch04/track5/CycleDescentBarrier.lean",
+        "sha256": "985bef00ef13d6c709f1020689adabf3a63b9dc704957a62356e83b0a54f21c2",
+        "axioms": {
+          "GSD.SAT.C012.paired_implications_count": [],
+          "GSD.SAT.C012.different_endpoints_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.closed_mixed_cost": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.uniform_cost": [
+            "propext"
+          ],
+          "GSD.SAT.C012.all_zero_and_one_costs": [
+            "propext"
+          ],
+          "GSD.SAT.C012.mixed_strictly_above_start": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C012.zero_penalty_iff_all_true": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "OrderRetractions",
+      "4.8.0": {
+        "path": "sources/Batch04/track5/OrderRetractions.lean",
+        "sha256": "2fa443d72809f929ee8bf6a179408e39e4abf0cd97a6201ff9d2d7e285e346aa",
+        "axioms": {
+          "GSD.SAT.C011.retraction_produces_internal_join": [],
+          "GSD.SAT.C011.retraction_iff_all_internal_joins": [
+            "Classical.choice"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/modern_sat_overlays/OrderRetractions.lean",
+        "sha256": "a79174cce008c44eb8836bfca732f484e2b75f750fb46f9562f6705dce4af6ce",
+        "axioms": {
+          "GSD.SAT.C011.retraction_produces_internal_join": [],
+          "GSD.SAT.C011.retraction_iff_all_internal_joins": [
+            "Classical.choice"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "ParityShadows",
+      "4.8.0": {
+        "path": "sources/Batch04/track5/ParityShadows.lean",
+        "sha256": "e09a1171c8b424d71404ca83bfb6568cbca8e26c44dd73f156fe715af4c00d9e",
+        "axioms": {
+          "GSD.SAT.C023.toggle_twice": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.hidden_pivot_preserves_shadow": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.toggle_changes_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.same_projected_counts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.every_pattern_extends": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.shared_seam_accepts_iff_zero": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/modern_sat_overlays/ParityShadows.lean",
+        "sha256": "e78c608d9ea7d41259fcdc5b6894fad8af908df75600a6229cabfd5bd81babac",
+        "axioms": {
+          "GSD.SAT.C023.toggle_twice": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.hidden_pivot_preserves_shadow": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.toggle_changes_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.same_projected_counts": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.every_pattern_extends": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.SAT.C023.shared_seam_accepts_iff_zero": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "BranchWork",
+      "4.8.0": {
+        "path": "sources/Batch04/track6/BranchWork.lean",
+        "sha256": "24e3dc972832e2c35733ecd491195ce477677034a1527d1dfee0a6ab9cbe100e",
+        "axioms": {
+          "SATOmega.C71.BranchWork.balanced_depth": [
+            "propext"
+          ],
+          "SATOmega.C71.BranchWork.balanced_leaves": [
+            "propext"
+          ],
+          "SATOmega.C71.BranchWork.policy_at_budget": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch04/track6/BranchWork.lean",
+        "sha256": "24e3dc972832e2c35733ecd491195ce477677034a1527d1dfee0a6ab9cbe100e",
+        "axioms": {
+          "SATOmega.C71.BranchWork.balanced_depth": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C71.BranchWork.balanced_leaves": [
+            "propext"
+          ],
+          "SATOmega.C71.BranchWork.policy_at_budget": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "DelayedCopy",
+      "4.8.0": {
+        "path": "sources/Batch04/track6/DelayedCopy.lean",
+        "sha256": "ea42f7ee0284456b457822374cb7bc1867db7b9cdf088bd52e161d55383008b7",
+        "axioms": {
+          "SATOmega.C60.Copy.success_injective": [],
+          "SATOmega.C60.Copy.successes_le_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C60.Copy.all_prefixes_need_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch04/track6/DelayedCopy.lean",
+        "sha256": "ea42f7ee0284456b457822374cb7bc1867db7b9cdf088bd52e161d55383008b7",
+        "axioms": {
+          "SATOmega.C60.Copy.success_injective": [],
+          "SATOmega.C60.Copy.successes_le_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C60.Copy.all_prefixes_need_states": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "04",
+      "module": "FourCycleBudget",
+      "4.8.0": {
+        "path": "sources/Batch04/track6/FourCycleBudget.lean",
+        "sha256": "4ad5141377f97fd14166bcc4e6845be18ff19acd24b8aedf7f7b133aaa6756df",
+        "axioms": {
+          "SATOmega.C68.FourCycle.legal_iff_all_same": [],
+          "SATOmega.C68.FourCycle.exact_iff_endpoint_cost": [],
+          "SATOmega.C68.FourCycle.budget_one_not_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch04/track6/FourCycleBudget.lean",
+        "sha256": "4ad5141377f97fd14166bcc4e6845be18ff19acd24b8aedf7f7b133aaa6756df",
+        "axioms": {
+          "SATOmega.C68.FourCycle.legal_iff_all_same": [],
+          "SATOmega.C68.FourCycle.exact_iff_endpoint_cost": [],
+          "SATOmega.C68.FourCycle.budget_one_not_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "05",
+      "module": "PrefixImpact",
+      "4.8.0": {
+        "path": "sources/Batch05/track5/PrefixImpact.lean",
+        "sha256": "704cb15fcf0ee0dddb85e249cc9a5e9fead3d39e9b9a9320644a72dbbe452a4e",
+        "axioms": {
+          "GSD.B05.PrefixImpact.tail_cost": [
+            "propext"
+          ],
+          "GSD.B05.PrefixImpact.one_input_change": [
+            "propext"
+          ],
+          "GSD.B05.PrefixImpact.named_output_change": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/track5/PrefixImpact.lean",
+        "sha256": "704cb15fcf0ee0dddb85e249cc9a5e9fead3d39e9b9a9320644a72dbbe452a4e",
+        "axioms": {
+          "GSD.B05.PrefixImpact.tail_cost": [
+            "propext"
+          ],
+          "GSD.B05.PrefixImpact.one_input_change": [
+            "propext"
+          ],
+          "GSD.B05.PrefixImpact.named_output_change": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "05",
+      "module": "RectangularResidual",
+      "4.8.0": {
+        "path": "sources/Batch05/track5/RectangularResidual.lean",
+        "sha256": "eedd57179168a5ee07680eed140b9837da51b6a51e85dff231099eb177249422",
+        "axioms": {
+          "GSD.B05.RectResidual.left_inverse": [],
+          "GSD.B05.RectResidual.projected_pivot": [],
+          "GSD.B05.RectResidual.lifted_pivot_fails": [],
+          "GSD.B05.RectResidual.incompatible_rhs": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/track5/RectangularResidual.lean",
+        "sha256": "eedd57179168a5ee07680eed140b9837da51b6a51e85dff231099eb177249422",
+        "axioms": {
+          "GSD.B05.RectResidual.left_inverse": [],
+          "GSD.B05.RectResidual.projected_pivot": [],
+          "GSD.B05.RectResidual.lifted_pivot_fails": [],
+          "GSD.B05.RectResidual.incompatible_rhs": []
+        }
+      }
+    },
+    {
+      "batch": "05",
+      "module": "TaggedTranslation",
+      "4.8.0": {
+        "path": "sources/Batch05/track5/TaggedTranslation.lean",
+        "sha256": "48b9ded97277c7e0a48f6bb1ef6cf16d5b5e6ad4b06c8b3980ce7e3087c999f4",
+        "axioms": {
+          "GSD.B05.Tagged.both_size_four": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B05.Tagged.no_translation": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B05.Tagged.trivial_periods": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/track5/TaggedTranslation.lean",
+        "sha256": "48b9ded97277c7e0a48f6bb1ef6cf16d5b5e6ad4b06c8b3980ce7e3087c999f4",
+        "axioms": {
+          "GSD.B05.Tagged.both_size_four": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B05.Tagged.no_translation": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B05.Tagged.trivial_periods": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "05",
+      "module": "NegativeCertificates",
+      "4.8.0": {
+        "path": "sources/Batch05/track6/NegativeCertificates.lean",
+        "sha256": "3164ae2e2b1a98703fa75416a6f18edbf6ac92550c06b136e0fd99a68b880b71",
+        "axioms": {
+          "SATOmega.C54.MembershipOnly.uncovered_singleton": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C54.MembershipOnly.negative_transcript_preserves_only_covered": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C63.SwitchQuota.quota_image": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C63.SwitchQuota.interior_lattice_gap": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C72.HistogramEquality.three_vanishing_corners": [
+            "propext"
+          ],
+          "SATOmega.C72.HistogramEquality.point_indicator_not_affine": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch05/modern_sat_overlays/NegativeCertificates.lean",
+        "sha256": "a597cf5b0adc85fee06971152363783a579008ef5d3d77140c2b5e4eb4082880",
+        "axioms": {
+          "SATOmega.C54.MembershipOnly.uncovered_singleton": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C54.MembershipOnly.negative_transcript_preserves_only_covered": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C63.SwitchQuota.quota_image": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C63.SwitchQuota.interior_lattice_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C72.HistogramEquality.three_vanishing_corners": [
+            "propext"
+          ],
+          "SATOmega.C72.HistogramEquality.point_indicator_not_affine": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "module": "FanoShadows",
+      "4.8.0": {
+        "path": "sources/Batch06/track5/FanoShadows.lean",
+        "sha256": "e1bf33e8d22a9320f4026352a033b823065340582931313ca417f8d318ad26b3",
+        "axioms": {
+          "GSD.B06.FanoShadows.line_table_exact": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.FanoShadows.both_pair_shadows_full": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.FanoShadows.joint_empty": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch06/track5/FanoShadows.lean",
+        "sha256": "e1bf33e8d22a9320f4026352a033b823065340582931313ca417f8d318ad26b3",
+        "axioms": {
+          "GSD.B06.FanoShadows.line_table_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.FanoShadows.both_pair_shadows_full": [
+            "propext"
+          ],
+          "GSD.B06.FanoShadows.joint_empty": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "module": "ParityMoments",
+      "4.8.0": {
+        "path": "sources/Batch06/track5/ParityMoments.lean",
+        "sha256": "284a2abd6515dc5a8886d66f0955bddce4a984e379c364410a6b96b8e6426c44",
+        "axioms": {
+          "GSD.B06.ParityMoments.parity_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.diff_coordinate": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.low_differences": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.diagonal_difference": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.lower_raw_moments_equal": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.first_raw_moment_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.parity_population": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch06/track5/ParityMoments.lean",
+        "sha256": "284a2abd6515dc5a8886d66f0955bddce4a984e379c364410a6b96b8e6426c44",
+        "axioms": {
+          "GSD.B06.ParityMoments.parity_gap": [
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.diff_coordinate": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.low_differences": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.diagonal_difference": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.lower_raw_moments_equal": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.first_raw_moment_gap": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B06.ParityMoments.parity_population": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "module": "CountProjections",
+      "4.8.0": {
+        "path": "sources/Batch06/track6/CountProjections.lean",
+        "sha256": "9f8e009fae198ad748dcbdbc191be727159041e02ee15f5504f3a3b9eb2df961",
+        "axioms": {
+          "SATOmega.C74.CountProjections.singleton_attainable": [],
+          "SATOmega.C74.CountProjections.pair_attainable": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C74.CountProjections.penalty_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C74.CountProjections.inequality_iff_no_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch06/track6/CountProjections.lean",
+        "sha256": "9f8e009fae198ad748dcbdbc191be727159041e02ee15f5504f3a3b9eb2df961",
+        "axioms": {
+          "SATOmega.C74.CountProjections.singleton_attainable": [],
+          "SATOmega.C74.CountProjections.pair_attainable": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C74.CountProjections.penalty_zero_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C74.CountProjections.inequality_iff_no_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "module": "FrontierLayer",
+      "4.8.0": {
+        "path": "sources/Batch06/track6/FrontierLayer.lean",
+        "sha256": "a91957e10ebb7247db13060836de0203a52c96d78a25e148dc8888fa1e833461",
+        "axioms": {
+          "SATOmega.C47.FrontierLayer.contains_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.no_distinct_dominance": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.layer_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.count_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.exact_key_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch06/track6/FrontierLayer.lean",
+        "sha256": "a91957e10ebb7247db13060836de0203a52c96d78a25e148dc8888fa1e833461",
+        "axioms": {
+          "SATOmega.C47.FrontierLayer.contains_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.no_distinct_dominance": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.layer_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.count_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C47.FrontierLayer.exact_key_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "06",
+      "module": "ProvenancePairs",
+      "4.8.0": {
+        "path": "sources/Batch06/track6/ProvenancePairs.lean",
+        "sha256": "c378893f1f7fafce3d45f179a3c2cec5ad4c54c9f2c0ec4f361a8908e016cdb8",
+        "axioms": {
+          "SATOmega.C42.ProvenancePairs.conflict_iff_covers": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C42.ProvenancePairs.fiber_minimal": [],
+          "SATOmega.C42.ProvenancePairs.exact_support": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C42.ProvenancePairs.count_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch06/track6/ProvenancePairs.lean",
+        "sha256": "c378893f1f7fafce3d45f179a3c2cec5ad4c54c9f2c0ec4f361a8908e016cdb8",
+        "axioms": {
+          "SATOmega.C42.ProvenancePairs.conflict_iff_covers": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C42.ProvenancePairs.fiber_minimal": [],
+          "SATOmega.C42.ProvenancePairs.exact_support": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C42.ProvenancePairs.count_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "EditInvariant",
+      "4.8.0": {
+        "path": "sources/Batch07/track5/EditInvariant.lean",
+        "sha256": "49b0c24a6f807a4d90ef32f2f8c4f873a9b4eb610b8227c56e55f84b399cb344",
+        "axioms": {
+          "GSD.B07.EditInvariant.word_invariant": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.EditInvariant.reach_iff": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.EditInvariant.exact_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track5/EditInvariant.lean",
+        "sha256": "49b0c24a6f807a4d90ef32f2f8c4f873a9b4eb610b8227c56e55f84b399cb344",
+        "axioms": {
+          "GSD.B07.EditInvariant.word_invariant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.EditInvariant.reach_iff": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.EditInvariant.exact_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "GuardedChain",
+      "4.8.0": {
+        "path": "sources/Batch07/track5/GuardedChain.lean",
+        "sha256": "232a686f003eb9e18b26bc4571e61e8340a96a7654dd2d5195858d7094908a45",
+        "axioms": {
+          "GSD.B07.GuardedChain.full_chain": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.GuardedChain.proper_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.GuardedChain.proper_affine_hull": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track5/GuardedChain.lean",
+        "sha256": "232a686f003eb9e18b26bc4571e61e8340a96a7654dd2d5195858d7094908a45",
+        "axioms": {
+          "GSD.B07.GuardedChain.full_chain": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.GuardedChain.proper_witness": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.GuardedChain.proper_affine_hull": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "NonjointPencil",
+      "4.8.0": {
+        "path": "sources/Batch07/track5/NonjointPencil.lean",
+        "sha256": "fb3bd6f7955a537291bac80a7ef03eb192fa3645d3d548debc795c6cb8379a22",
+        "axioms": {
+          "GSD.B07.NonjointPencil.pointwise_cube_zero": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.NonjointPencil.pencil_bijective": [
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.NonjointPencil.product_formula": [],
+          "GSD.B07.NonjointPencil.no_joint_nilpotence": []
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track5/NonjointPencil.lean",
+        "sha256": "fb3bd6f7955a537291bac80a7ef03eb192fa3645d3d548debc795c6cb8379a22",
+        "axioms": {
+          "GSD.B07.NonjointPencil.pointwise_cube_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.NonjointPencil.pencil_bijective": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "GSD.B07.NonjointPencil.product_formula": [],
+          "GSD.B07.NonjointPencil.no_joint_nilpotence": []
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "CoupledPairs",
+      "4.8.0": {
+        "path": "sources/Batch07/track6/CoupledPairs.lean",
+        "sha256": "b4398d89d4be0af69be45770d729d9efe58b6c2e3d071a8d3418da16eed72ae6",
+        "axioms": {
+          "SATOmega.C67.CoupledPairs.full_projections": [
+            "propext"
+          ],
+          "SATOmega.C67.CoupledPairs.separate_matchings": [
+            "propext"
+          ],
+          "SATOmega.C67.CoupledPairs.no_joint_matching": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track6/CoupledPairs.lean",
+        "sha256": "b4398d89d4be0af69be45770d729d9efe58b6c2e3d071a8d3418da16eed72ae6",
+        "axioms": {
+          "SATOmega.C67.CoupledPairs.full_projections": [
+            "propext"
+          ],
+          "SATOmega.C67.CoupledPairs.separate_matchings": [
+            "propext"
+          ],
+          "SATOmega.C67.CoupledPairs.no_joint_matching": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "CrossingRecords",
+      "4.8.0": {
+        "path": "sources/Batch07/track6/CrossingRecords.lean",
+        "sha256": "fbbac5717762fcc5bcedc66fe089bdd3943542f180e3c8959e229b2ee5067d13",
+        "axioms": {
+          "SATOmega.C66.CrossingRecords.survives": [],
+          "SATOmega.C66.CrossingRecords.exact_language": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C66.CrossingRecords.bijection": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C66.CrossingRecords.exact_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track6/CrossingRecords.lean",
+        "sha256": "fbbac5717762fcc5bcedc66fe089bdd3943542f180e3c8959e229b2ee5067d13",
+        "axioms": {
+          "SATOmega.C66.CrossingRecords.survives": [],
+          "SATOmega.C66.CrossingRecords.exact_language": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C66.CrossingRecords.bijection": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C66.CrossingRecords.exact_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "07",
+      "module": "SingletonProduct",
+      "4.8.0": {
+        "path": "sources/Batch07/track6/SingletonProduct.lean",
+        "sha256": "6def9f09e7b3cb50a0c5c1ab3a339b3425a3b1130e250b28ed6b003a77d6acdd",
+        "axioms": {
+          "SATOmega.C79.SingletonProduct.onto": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.unique_preimage": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.distinct_labels": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.pointwise_unique": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.range_equiv": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.label_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.independent_offsets": [
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch07/track6/SingletonProduct.lean",
+        "sha256": "6def9f09e7b3cb50a0c5c1ab3a339b3425a3b1130e250b28ed6b003a77d6acdd",
+        "axioms": {
+          "SATOmega.C79.SingletonProduct.onto": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.unique_preimage": [
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.distinct_labels": [
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.pointwise_unique": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.range_equiv": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.label_count": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C79.SingletonProduct.independent_offsets": [
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "DroppedSection",
+      "4.8.0": {
+        "path": "sources/Batch08/track5/DroppedSection.lean",
+        "sha256": "a70808b1231891d50640032801c84cee51c913396f3915b4b7bf064f9fb01c7f",
+        "axioms": {
+          "SAT.B08.DroppedSection.original_reaches_target": [],
+          "SAT.B08.DroppedSection.section_right_inverse": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.DroppedSection.section_misses_target": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.DroppedSection.output_not_fiber_constant": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track5/DroppedSection.lean",
+        "sha256": "a70808b1231891d50640032801c84cee51c913396f3915b4b7bf064f9fb01c7f",
+        "axioms": {
+          "SAT.B08.DroppedSection.original_reaches_target": [],
+          "SAT.B08.DroppedSection.section_right_inverse": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.DroppedSection.section_misses_target": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.DroppedSection.output_not_fiber_constant": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "K4LocalGlue",
+      "4.8.0": {
+        "path": "sources/Batch08/track5/K4LocalGlue.lean",
+        "sha256": "326828fec013c9a9c5eb4e43722b0e80cceca90c89735286ec7324b9cec0adcd",
+        "axioms": {
+          "SAT.B08.K4LocalGlue.one_hot_exact": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.K4LocalGlue.triangle_feasible": [],
+          "SAT.B08.K4LocalGlue.k4_no_consistent_glue": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track5/K4LocalGlue.lean",
+        "sha256": "326828fec013c9a9c5eb4e43722b0e80cceca90c89735286ec7324b9cec0adcd",
+        "axioms": {
+          "SAT.B08.K4LocalGlue.one_hot_exact": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.K4LocalGlue.triangle_feasible": [],
+          "SAT.B08.K4LocalGlue.k4_no_consistent_glue": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "QuadraticGuard",
+      "4.8.0": {
+        "path": "sources/Batch08/track5/QuadraticGuard.lean",
+        "sha256": "7c325d0ad8b5814682df0ae6cc6992ab171bb4267d6cb5b6046b6393220e2445",
+        "axioms": {
+          "SAT.B08.QuadraticGuard.feasible_exactly_on_zero_face": [],
+          "SAT.B08.QuadraticGuard.forced_coefficient": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.unavoidable_upper_parity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.quadratic_faces_have_equal_parity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.times_w_not_quadratic": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track5/QuadraticGuard.lean",
+        "sha256": "7c325d0ad8b5814682df0ae6cc6992ab171bb4267d6cb5b6046b6393220e2445",
+        "axioms": {
+          "SAT.B08.QuadraticGuard.feasible_exactly_on_zero_face": [],
+          "SAT.B08.QuadraticGuard.forced_coefficient": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.unavoidable_upper_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.quadratic_faces_have_equal_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SAT.B08.QuadraticGuard.times_w_not_quadratic": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "Countdown",
+      "4.8.0": {
+        "path": "sources/Batch08/track6/Countdown.lean",
+        "sha256": "fa81822494033117e4901399307807af2199f5a1ddaacaf9ecf4eec93f51ce6d",
+        "axioms": {
+          "SATOmega.C45.Countdown.decreases": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.one_step_clock": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.left_after": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.clock_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.exact_hitting_time": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.uniform_one_step": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track6/Countdown.lean",
+        "sha256": "fa81822494033117e4901399307807af2199f5a1ddaacaf9ecf4eec93f51ce6d",
+        "axioms": {
+          "SATOmega.C45.Countdown.decreases": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.one_step_clock": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.left_after": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.clock_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.exact_hitting_time": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C45.Countdown.uniform_one_step": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "ExposureParity",
+      "4.8.0": {
+        "path": "sources/Batch08/track6/ExposureParity.lean",
+        "sha256": "eaacf30ea5745441e37f6ef4c2e570fbcd6930fb4ed6e5e859cd58607e69d3ab",
+        "axioms": {
+          "SATOmega.C62.ExposureParity.from_endpoint_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.same_parity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.triple_switch_impossible": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.budget_exchange": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track6/ExposureParity.lean",
+        "sha256": "eaacf30ea5745441e37f6ef4c2e570fbcd6930fb4ed6e5e859cd58607e69d3ab",
+        "axioms": {
+          "SATOmega.C62.ExposureParity.from_endpoint_pairing": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.same_parity": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.triple_switch_impossible": [
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C62.ExposureParity.budget_exchange": [
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    },
+    {
+      "batch": "08",
+      "module": "WideExclusions",
+      "4.8.0": {
+        "path": "sources/Batch08/track6/WideExclusions.lean",
+        "sha256": "067ec3f499f32cdab54356c9f232316f12381e6c8de0650ff257d7b637edf0f2",
+        "axioms": {
+          "SATOmega.C43.WideExclusions.exclusion_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C43.WideExclusions.cover_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C43.WideExclusions.cube_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      },
+      "4.36.0": {
+        "path": "sources/Batch08/track6/WideExclusions.lean",
+        "sha256": "067ec3f499f32cdab54356c9f232316f12381e6c8de0650ff257d7b637edf0f2",
+        "axioms": {
+          "SATOmega.C43.WideExclusions.exclusion_card": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C43.WideExclusions.cover_bound": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "SATOmega.C43.WideExclusions.cube_lower": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    }
+  ]
+}
